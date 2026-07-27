@@ -47,6 +47,10 @@ $RECYCLE.BIN/
 .Spotlight-V100
 .Trashes
 
+# generated site (build with: uv run build_site.py) — CI rebuilds it on every
+# deploy, so it is never committed
+_site/
+
 # scratch — keep experiments out of the benchmark's evidence
 scratch/
 tmp/

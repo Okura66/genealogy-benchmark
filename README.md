@@ -135,9 +135,12 @@ quality and says nothing about what a given model gains from thinking longer —
 see the open question on thinking length under Method notes.
 
 Full details: [`cards/`](cards/) (per-model cards + paired comparison) and the
-interactive report `cards/study_report.html` — published as this repo's GitHub
-Pages site: **<https://okura66.github.io/genealogy-benchmark/>**
-(open the local file directly if you prefer; it needs no server).
+interactive report `cards/study_report.html`.
+
+📊 **Browse it all online: <https://okura66.github.io/genealogy-benchmark/>** —
+the interactive report, the paired cross-model comparison, and one page per
+model (per-campaign, per-instance and per-run tables). Built from `cards/` by
+`build_site.py`; every local file also opens directly without a server.
 
 ## Repository layout
 
@@ -160,7 +163,8 @@ Pages site: **<https://okura66.github.io/genealogy-benchmark/>**
 | `validate_contribution.py` | Contribution autocheck (schema + traceability + score recomputation). |
 | `score_xl.py`, `genealogy_xl.md` | The original hand-checked XL grid (instance `xl_reference`). The write-up `genealogy_xl.md` is in French; `score_xl.py` is self-contained and stdlib-only. |
 | `.github/workflows/validate.yml` | CI: scorer self-test, run-file validation, score/raw-output integrity, and a staleness check on `cards/`. |
-| `.github/workflows/pages.yml` | Publishes `cards/study_report.html` as the GitHub Pages site (ships only `cards/`, not the 148 MB of raw runs). |
+| `build_site.py` | Builds the GitHub Pages site from `cards/` (`uv run build_site.py` → `_site/`). Renders no new numbers: it only lays out what `model_card.py` generated. |
+| `.github/workflows/pages.yml` | Publishes the site (ships only the rendered `cards/`, not the 148 MB of raw runs). |
 
 ## Run it
 

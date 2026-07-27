@@ -15,6 +15,7 @@ on:
     # only rebuild when the published artifacts actually change
     paths:
       - 'cards/**'
+      - 'build_site.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -43,19 +44,15 @@ jobs:
           # every fork) with "Get Pages site failed".
           enablement: true
 
-      - name: Assemble the site
+      - uses: astral-sh/setup-uv@v5
+
+      # Note the plain `uv run`: build_site.py has a PEP 723 dependency
+      # (markdown), so it must NOT be invoked as `uv run --no-project python`,
+      # which ignores inline script metadata.
+      - name: Build the site
         run: |
-          mkdir -p _site/cards
-          # The report is fully self-contained (data blob inlined, no CDN, no
-          # fonts, no fetch), so serving it is a plain file copy.
-          cp cards/study_report.html _site/index.html
-          cp cards/study_report.html _site/cards/study_report.html
-          # Served alongside so the underlying per-run data is linkable too.
-          cp cards/study_data.json  _site/cards/study_data.json
-          # No Jekyll: nothing here needs templating, and this avoids Jekyll
-          # silently dropping files whose names begin with an underscore.
-          touch _site/.nojekyll
-          ls -lR _site
+          uv run build_site.py
+          ls -R _site
 
       - uses: actions/upload-pages-artifact@v3
         with:
