@@ -136,7 +136,7 @@ see the open question on thinking length under Method notes.
 
 Full details: [`cards/`](cards/) (per-model cards + paired comparison) and the
 interactive report `cards/study_report.html` — published as this repo's GitHub
-Pages site: **<!-- PAGES_URL -->https://USERNAME.github.io/REPO/<!-- /PAGES_URL -->**
+Pages site: **<https://okura66.github.io/genealogy-benchmark/>**
 (open the local file directly if you prefer; it needs no server).
 
 ## Repository layout

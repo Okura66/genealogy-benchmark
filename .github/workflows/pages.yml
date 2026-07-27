@@ -37,6 +37,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        with:
+          # Turn Pages on if it is not already, instead of failing. Without this
+          # the very first run of this workflow fails on a fresh repo (and on
+          # every fork) with "Get Pages site failed".
+          enablement: true
 
       - name: Assemble the site
         run: |
