@@ -1,0 +1,387 @@
+{
+  "id": "gen4b3_s1146",
+  "created": "2026-07-27T10:58:34.045117+00:00",
+  "generator": {
+    "seed": 1146,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 248,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Antonia",
+    "Antonina",
+    "Biancaard",
+    "Brunoel",
+    "Brunoette",
+    "Coraard",
+    "Coraette",
+    "Delphineus",
+    "Emilina",
+    "Felixel",
+    "Felixina",
+    "Freya",
+    "Freyaia",
+    "Gretaette",
+    "Gretako",
+    "Gustavard",
+    "Irisard",
+    "Karlsen",
+    "Leon",
+    "Leonina",
+    "Leonko",
+    "Miraia",
+    "Norasen",
+    "Olgael",
+    "Ottoko",
+    "Petraard",
+    "Piotrette",
+    "Svenia",
+    "Tomasette",
+    "Veraus"
+  ],
+  "clues_text": [
+    "Leonko and Veraus have the same two parents.",
+    "Emilina has exactly 2 children in this list.",
+    "Tomasette is a parent of Coraard or of Brunoel.",
+    "Gretako is an aunt or uncle of Coraard.",
+    "Piotrette has exactly 1 child in this list.",
+    "Coraette and Felixina share at least one parent.",
+    "Antonina has no children in this list.",
+    "Svenia has exactly 1 child in this list.",
+    "Antonina and Norasen have the same two parents.",
+    "Freya has no children in this list.",
+    "Brunoel has exactly 3 children in this list.",
+    "Gretaette is a parent of Biancaard or of Karlsen.",
+    "Antonia has exactly 1 child in this list.",
+    "Coraette has exactly 1 child in this list.",
+    "Antonia is a parent of Irisard or of Felixina.",
+    "Biancaard is a grandparent of Olgael.",
+    "Biancaard and Veraus have the same two parents.",
+    "Felixel is a parent of Miraia or of Norasen.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Felixina has no children in this list.",
+    "Gretako has no children in this list.",
+    "Leonina has no children in this list.",
+    "Biancaard has exactly 3 children in this list.",
+    "Emilina is a grandparent of Miraia.",
+    "Gretaette has exactly 3 children in this list.",
+    "Miraia has no children in this list.",
+    "Brunoette has no children in this list.",
+    "Leonko has no children in this list.",
+    "Coraard has no children in this list.",
+    "Olgael and Ottoko have the same two parents.",
+    "Coraette and Karlsen have the same two parents.",
+    "Freyaia and Ottoko have the same two parents.",
+    "Tomasette has exactly 3 children in this list.",
+    "Felixel has exactly 1 child in this list.",
+    "Veraus has exactly 2 children in this list.",
+    "Irisard has exactly 3 children in this list.",
+    "Norasen has no children in this list.",
+    "Petraard has no children in this list.",
+    "Piotrette is a parent of Felixina or of Gretaette.",
+    "Brunoel is a parent of Biancaard or of Petraard.",
+    "Leon has no children in this list.",
+    "Gustavard has no children in this list.",
+    "Veraus is a parent of Gretako or of Karlsen."
+  ],
+  "clues_structured": [
+    [
+      "sameparents",
+      "Leonko",
+      "Veraus"
+    ],
+    [
+      "n_children",
+      "Emilina",
+      2
+    ],
+    [
+      "or_parent",
+      "Tomasette",
+      "Coraard",
+      "Brunoel"
+    ],
+    [
+      "auncle",
+      "Gretako",
+      "Coraard"
+    ],
+    [
+      "n_children",
+      "Piotrette",
+      1
+    ],
+    [
+      "sibling",
+      "Coraette",
+      "Felixina"
+    ],
+    [
+      "childless",
+      "Antonina"
+    ],
+    [
+      "n_children",
+      "Svenia",
+      1
+    ],
+    [
+      "sameparents",
+      "Antonina",
+      "Norasen"
+    ],
+    [
+      "childless",
+      "Freya"
+    ],
+    [
+      "n_children",
+      "Brunoel",
+      3
+    ],
+    [
+      "or_parent",
+      "Gretaette",
+      "Biancaard",
+      "Karlsen"
+    ],
+    [
+      "n_children",
+      "Antonia",
+      1
+    ],
+    [
+      "n_children",
+      "Coraette",
+      1
+    ],
+    [
+      "or_parent",
+      "Antonia",
+      "Irisard",
+      "Felixina"
+    ],
+    [
+      "grand",
+      "Biancaard",
+      "Olgael"
+    ],
+    [
+      "sameparents",
+      "Biancaard",
+      "Veraus"
+    ],
+    [
+      "or_parent",
+      "Felixel",
+      "Miraia",
+      "Norasen"
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "childless",
+      "Felixina"
+    ],
+    [
+      "childless",
+      "Gretako"
+    ],
+    [
+      "childless",
+      "Leonina"
+    ],
+    [
+      "n_children",
+      "Biancaard",
+      3
+    ],
+    [
+      "grand",
+      "Emilina",
+      "Miraia"
+    ],
+    [
+      "n_children",
+      "Gretaette",
+      3
+    ],
+    [
+      "childless",
+      "Miraia"
+    ],
+    [
+      "childless",
+      "Brunoette"
+    ],
+    [
+      "childless",
+      "Leonko"
+    ],
+    [
+      "childless",
+      "Coraard"
+    ],
+    [
+      "sameparents",
+      "Olgael",
+      "Ottoko"
+    ],
+    [
+      "sameparents",
+      "Coraette",
+      "Karlsen"
+    ],
+    [
+      "sameparents",
+      "Freyaia",
+      "Ottoko"
+    ],
+    [
+      "n_children",
+      "Tomasette",
+      3
+    ],
+    [
+      "n_children",
+      "Felixel",
+      1
+    ],
+    [
+      "n_children",
+      "Veraus",
+      2
+    ],
+    [
+      "n_children",
+      "Irisard",
+      3
+    ],
+    [
+      "childless",
+      "Norasen"
+    ],
+    [
+      "childless",
+      "Petraard"
+    ],
+    [
+      "or_parent",
+      "Piotrette",
+      "Felixina",
+      "Gretaette"
+    ],
+    [
+      "or_parent",
+      "Brunoel",
+      "Biancaard",
+      "Petraard"
+    ],
+    [
+      "childless",
+      "Leon"
+    ],
+    [
+      "childless",
+      "Gustavard"
+    ],
+    [
+      "or_parent",
+      "Veraus",
+      "Gretako",
+      "Karlsen"
+    ]
+  ],
+  "truth": {
+    "Brunoel": [],
+    "Gretaette": [],
+    "Biancaard": [
+      "Brunoel",
+      "Gretaette"
+    ],
+    "Emilina": [],
+    "Veraus": [
+      "Brunoel",
+      "Gretaette"
+    ],
+    "Antonia": [],
+    "Leonko": [
+      "Brunoel",
+      "Gretaette"
+    ],
+    "Coraette": [
+      "Biancaard",
+      "Emilina"
+    ],
+    "Felixel": [],
+    "Karlsen": [
+      "Biancaard",
+      "Emilina"
+    ],
+    "Delphineus": [],
+    "Piotrette": [],
+    "Felixina": [
+      "Biancaard",
+      "Piotrette"
+    ],
+    "Irisard": [
+      "Antonia",
+      "Veraus"
+    ],
+    "Tomasette": [],
+    "Svenia": [],
+    "Gretako": [
+      "Svenia",
+      "Veraus"
+    ],
+    "Miraia": [
+      "Coraette",
+      "Felixel"
+    ],
+    "Freyaia": [
+      "Delphineus",
+      "Karlsen"
+    ],
+    "Leon": [],
+    "Olgael": [
+      "Delphineus",
+      "Karlsen"
+    ],
+    "Leonina": [],
+    "Ottoko": [
+      "Delphineus",
+      "Karlsen"
+    ],
+    "Petraard": [],
+    "Norasen": [
+      "Irisard",
+      "Tomasette"
+    ],
+    "Gustavard": [],
+    "Coraard": [
+      "Irisard",
+      "Tomasette"
+    ],
+    "Brunoette": [],
+    "Antonina": [
+      "Irisard",
+      "Tomasette"
+    ],
+    "Freya": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (30): Antonia, Antonina, Biancaard, Brunoel, Brunoette, Coraard, Coraette, Delphineus, Emilina, Felixel, Felixina, Freya, Freyaia, Gretaette, Gretako, Gustavard, Irisard, Karlsen, Leon, Leonina, Leonko, Miraia, Norasen, Olgael, Ottoko, Petraard, Piotrette, Svenia, Tomasette, Veraus.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Leonko and Veraus have the same two parents.\n  - Emilina has exactly 2 children in this list.\n  - Tomasette is a parent of Coraard or of Brunoel.\n  - Gretako is an aunt or uncle of Coraard.\n  - Piotrette has exactly 1 child in this list.\n  - Coraette and Felixina share at least one parent.\n  - Antonina has no children in this list.\n  - Svenia has exactly 1 child in this list.\n  - Antonina and Norasen have the same two parents.\n  - Freya has no children in this list.\n  - Brunoel has exactly 3 children in this list.\n  - Gretaette is a parent of Biancaard or of Karlsen.\n  - Antonia has exactly 1 child in this list.\n  - Coraette has exactly 1 child in this list.\n  - Antonia is a parent of Irisard or of Felixina.\n  - Biancaard is a grandparent of Olgael.\n  - Biancaard and Veraus have the same two parents.\n  - Felixel is a parent of Miraia or of Norasen.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Felixina has no children in this list.\n  - Gretako has no children in this list.\n  - Leonina has no children in this list.\n  - Biancaard has exactly 3 children in this list.\n  - Emilina is a grandparent of Miraia.\n  - Gretaette has exactly 3 children in this list.\n  - Miraia has no children in this list.\n  - Brunoette has no children in this list.\n  - Leonko has no children in this list.\n  - Coraard has no children in this list.\n  - Olgael and Ottoko have the same two parents.\n  - Coraette and Karlsen have the same two parents.\n  - Freyaia and Ottoko have the same two parents.\n  - Tomasette has exactly 3 children in this list.\n  - Felixel has exactly 1 child in this list.\n  - Veraus has exactly 2 children in this list.\n  - Irisard has exactly 3 children in this list.\n  - Norasen has no children in this list.\n  - Petraard has no children in this list.\n  - Piotrette is a parent of Felixina or of Gretaette.\n  - Brunoel is a parent of Biancaard or of Petraard.\n  - Leon has no children in this list.\n  - Gustavard has no children in this list.\n  - Veraus is a parent of Gretako or of Karlsen.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 30,
+    "n_founders": 15,
+    "n_edges": 30,
+    "n_clues": 43,
+    "n_direct": 0,
+    "n_nonlocal": 26,
+    "n_indirect": 17
+  }
+}

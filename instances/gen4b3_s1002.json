@@ -1,0 +1,336 @@
+{
+  "id": "gen4b3_s1002",
+  "created": "2026-07-27T10:33:07.544591+00:00",
+  "generator": {
+    "seed": 1002,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 258,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Antonus",
+    "Arloko",
+    "Biancaette",
+    "Biancaus",
+    "Brunoko",
+    "Brunosen",
+    "Cyrusard",
+    "Cyrusina",
+    "Dario",
+    "Dariosen",
+    "Darious",
+    "Elsaus",
+    "Emilko",
+    "Emilsen",
+    "Gretaia",
+    "Gretasen",
+    "Ingridko",
+    "Irisia",
+    "Junous",
+    "Karlia",
+    "Lenaette",
+    "Lenasen",
+    "Leonina",
+    "Miraette",
+    "Miraus",
+    "Nadiaard",
+    "Norako",
+    "Ottoel",
+    "Rafaelov",
+    "Rafaelsen",
+    "Svenus",
+    "Veraov"
+  ],
+  "clues_text": [
+    "Dariosen has exactly 1 child in this list.",
+    "Rafaelov is a parent of Karlia or of Norako.",
+    "Brunoko is a parent of Veraov or of Darious.",
+    "Biancaette and Emilsen have the same two parents.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Antonus and Lenaette have the same two parents.",
+    "Miraus is a parent of Lenasen or of Karlia.",
+    "Irisia is a grandparent of Antonus.",
+    "Norako is NOT a parent of Lenasen.",
+    "Darious is a grandparent of Lenaette.",
+    "Gretaia has exactly 2 children in this list.",
+    "Darious and Miraus have the same two parents.",
+    "Norako has exactly 3 children in this list.",
+    "Arloko has exactly 1 child in this list.",
+    "Biancaus and Brunosen have the same two parents.",
+    "Cyrusard and Norako have the same two parents.",
+    "Emilsen is a parent of Biancaus or of Cyrusard.",
+    "Rafaelov has exactly 1 child in this list.",
+    "Elsaus and Veraov have the same two parents.",
+    "Leonina is a grandparent of Elsaus.",
+    "Arloko is a parent of Dario or of Lenaette.",
+    "Nadiaard has exactly 2 children in this list.",
+    "Irisia is NOT a parent of Brunosen.",
+    "Darious is a grandparent of Karlia.",
+    "Miraette is a parent of Miraus or of Leonina.",
+    "Biancaette has exactly 1 child in this list.",
+    "Darious is a parent of Nadiaard or of Brunosen.",
+    "Rafaelsen is a parent of Lenaette or of Gretaia.",
+    "Emilko is a grandparent of Norako.",
+    "Irisia has exactly 3 children in this list.",
+    "Darious is an aunt or uncle of Norako."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Dariosen",
+      1
+    ],
+    [
+      "or_parent",
+      "Rafaelov",
+      "Karlia",
+      "Norako"
+    ],
+    [
+      "or_parent",
+      "Brunoko",
+      "Veraov",
+      "Darious"
+    ],
+    [
+      "sameparents",
+      "Biancaette",
+      "Emilsen"
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "sameparents",
+      "Antonus",
+      "Lenaette"
+    ],
+    [
+      "or_parent",
+      "Miraus",
+      "Lenasen",
+      "Karlia"
+    ],
+    [
+      "grand",
+      "Irisia",
+      "Antonus"
+    ],
+    [
+      "notparent",
+      "Norako",
+      "Lenasen"
+    ],
+    [
+      "grand",
+      "Darious",
+      "Lenaette"
+    ],
+    [
+      "n_children",
+      "Gretaia",
+      2
+    ],
+    [
+      "sameparents",
+      "Darious",
+      "Miraus"
+    ],
+    [
+      "n_children",
+      "Norako",
+      3
+    ],
+    [
+      "n_children",
+      "Arloko",
+      1
+    ],
+    [
+      "sameparents",
+      "Biancaus",
+      "Brunosen"
+    ],
+    [
+      "sameparents",
+      "Cyrusard",
+      "Norako"
+    ],
+    [
+      "or_parent",
+      "Emilsen",
+      "Biancaus",
+      "Cyrusard"
+    ],
+    [
+      "n_children",
+      "Rafaelov",
+      1
+    ],
+    [
+      "sameparents",
+      "Elsaus",
+      "Veraov"
+    ],
+    [
+      "grand",
+      "Leonina",
+      "Elsaus"
+    ],
+    [
+      "or_parent",
+      "Arloko",
+      "Dario",
+      "Lenaette"
+    ],
+    [
+      "n_children",
+      "Nadiaard",
+      2
+    ],
+    [
+      "notparent",
+      "Irisia",
+      "Brunosen"
+    ],
+    [
+      "grand",
+      "Darious",
+      "Karlia"
+    ],
+    [
+      "or_parent",
+      "Miraette",
+      "Miraus",
+      "Leonina"
+    ],
+    [
+      "n_children",
+      "Biancaette",
+      1
+    ],
+    [
+      "or_parent",
+      "Darious",
+      "Nadiaard",
+      "Brunosen"
+    ],
+    [
+      "or_parent",
+      "Rafaelsen",
+      "Lenaette",
+      "Gretaia"
+    ],
+    [
+      "grand",
+      "Emilko",
+      "Norako"
+    ],
+    [
+      "n_children",
+      "Irisia",
+      3
+    ],
+    [
+      "auncle",
+      "Darious",
+      "Norako"
+    ]
+  ],
+  "truth": {
+    "Emilko": [],
+    "Miraette": [],
+    "Darious": [
+      "Emilko",
+      "Miraette"
+    ],
+    "Irisia": [],
+    "Miraus": [
+      "Emilko",
+      "Miraette"
+    ],
+    "Leonina": [],
+    "Biancaette": [
+      "Darious",
+      "Irisia"
+    ],
+    "Rafaelov": [],
+    "Nadiaard": [
+      "Darious",
+      "Irisia"
+    ],
+    "Rafaelsen": [],
+    "Emilsen": [
+      "Darious",
+      "Irisia"
+    ],
+    "Gretaia": [],
+    "Cyrusard": [
+      "Leonina",
+      "Miraus"
+    ],
+    "Norako": [
+      "Leonina",
+      "Miraus"
+    ],
+    "Brunoko": [],
+    "Dariosen": [],
+    "Lenasen": [
+      "Dariosen",
+      "Miraus"
+    ],
+    "Karlia": [
+      "Biancaette",
+      "Rafaelov"
+    ],
+    "Ingridko": [],
+    "Lenaette": [
+      "Nadiaard",
+      "Rafaelsen"
+    ],
+    "Svenus": [],
+    "Antonus": [
+      "Nadiaard",
+      "Rafaelsen"
+    ],
+    "Junous": [],
+    "Brunosen": [
+      "Emilsen",
+      "Gretaia"
+    ],
+    "Gretasen": [],
+    "Biancaus": [
+      "Emilsen",
+      "Gretaia"
+    ],
+    "Ottoel": [],
+    "Elsaus": [
+      "Brunoko",
+      "Norako"
+    ],
+    "Cyrusina": [],
+    "Veraov": [
+      "Brunoko",
+      "Norako"
+    ],
+    "Arloko": [],
+    "Dario": [
+      "Arloko",
+      "Norako"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (32): Antonus, Arloko, Biancaette, Biancaus, Brunoko, Brunosen, Cyrusard, Cyrusina, Dario, Dariosen, Darious, Elsaus, Emilko, Emilsen, Gretaia, Gretasen, Ingridko, Irisia, Junous, Karlia, Lenaette, Lenasen, Leonina, Miraette, Miraus, Nadiaard, Norako, Ottoel, Rafaelov, Rafaelsen, Svenus, Veraov.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Dariosen has exactly 1 child in this list.\n  - Rafaelov is a parent of Karlia or of Norako.\n  - Brunoko is a parent of Veraov or of Darious.\n  - Biancaette and Emilsen have the same two parents.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Antonus and Lenaette have the same two parents.\n  - Miraus is a parent of Lenasen or of Karlia.\n  - Irisia is a grandparent of Antonus.\n  - Norako is NOT a parent of Lenasen.\n  - Darious is a grandparent of Lenaette.\n  - Gretaia has exactly 2 children in this list.\n  - Darious and Miraus have the same two parents.\n  - Norako has exactly 3 children in this list.\n  - Arloko has exactly 1 child in this list.\n  - Biancaus and Brunosen have the same two parents.\n  - Cyrusard and Norako have the same two parents.\n  - Emilsen is a parent of Biancaus or of Cyrusard.\n  - Rafaelov has exactly 1 child in this list.\n  - Elsaus and Veraov have the same two parents.\n  - Leonina is a grandparent of Elsaus.\n  - Arloko is a parent of Dario or of Lenaette.\n  - Nadiaard has exactly 2 children in this list.\n  - Irisia is NOT a parent of Brunosen.\n  - Darious is a grandparent of Karlia.\n  - Miraette is a parent of Miraus or of Leonina.\n  - Biancaette has exactly 1 child in this list.\n  - Darious is a parent of Nadiaard or of Brunosen.\n  - Rafaelsen is a parent of Lenaette or of Gretaia.\n  - Emilko is a grandparent of Norako.\n  - Irisia has exactly 3 children in this list.\n  - Darious is an aunt or uncle of Norako.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 32,
+    "n_founders": 16,
+    "n_edges": 32,
+    "n_clues": 31,
+    "n_direct": 0,
+    "n_nonlocal": 9,
+    "n_indirect": 22
+  }
+}

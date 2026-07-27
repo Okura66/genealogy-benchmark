@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:42.033982+00:00",
+  "instance_id": "gen4b3_s1206",
+  "instance_file": "instances\\gen4b3_s1206.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 3.1,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [\"Darioard\", \"Luciaette\"],\n    \"Arloov\": [\"Ingridsen\", \"Svenko\"],\n    \"Brunoard\": [\"Ingridsen\", \"Svenko\"],\n    \"Corael\": [],\n    \"Coraina\": [\"Rafaelard\", \"Sofiasen\"],\n    \"Darioard\": [],\n    \"Felix\": [\"Ingridsen\", \"Svenko\"],\n    \"Felixko\": [\"Gretaia\", \"Gustav\"],\n    \"Freyasen\": [\"Gretaia\", \"Gustav\"],\n    \"Gretaia\": [\"Ingridko\", \"Marcoette\"],\n    \"Gustav\": [],\n    \"Hugoia\": [],\n    \"Ingridina\": [],\n    \"Ingridko\": [],\n    \"Ingridsen\": [\"Freyasen\", \"Lucia\"],\n    \"Ivan\": [],\n    \"Leon\": [],\n    \"Lucia\": [\"Sofiasen\", \"Leon\"],\n    \"Luciaette\": [],\n    \"Marcoette\": [],\n    \"Marcoov\": [\"Corael\", \"Ingridko\"],\n    \"Miraus\": [],\n    \"Norael\": [],\n    \"Norasen\": [],\n    \"Olgael\": [],\n    \"Olgaus\": [],\n    \"Petrako\": [\"Rafaelard\", \"Sofiasen\"],\n    \"Piotrette\": [\"Darioard\", \"Luciaette\"],\n    \"Rafaelard\": [\"Corael\", \"Ingridko\"],\n    \"Sofiasen\": [\"Gretaia\", \"Gustav\"],\n    \"Svenko\": [\"Coraina\", \"Petrako\"]\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 668,
+    "output_tokens": 383,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 383,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 668,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 668
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1051,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [\"Darioard\", \"Luciaette\"],\n    \"Arloov\": [\"Ingridsen\", \"Svenko\"],\n    \"Brunoard\": [\"Ingridsen\", \"Svenko\"],\n    \"Corael\": [],\n    \"Coraina\": [\"Rafaelard\", \"Sofiasen\"],\n    \"Darioard\": [],\n    \"Felix\": [\"Ingridsen\", \"Svenko\"],\n    \"Felixko\": [\"Gretaia\", \"Gustav\"],\n    \"Freyasen\": [\"Gretaia\", \"Gustav\"],\n    \"Gretaia\": [\"Ingridko\", \"Marcoette\"],\n    \"Gustav\": [],\n    \"Hugoia\": [],\n    \"Ingridina\": [],\n    \"Ingridko\": [],\n    \"Ingridsen\": [\"Freyasen\", \"Lucia\"],\n    \"Ivan\": [],\n    \"Leon\": [],\n    \"Lucia\": [\"Sofiasen\", \"Leon\"],\n    \"Luciaette\": [],\n    \"Marcoette\": [],\n    \"Marcoov\": [\"Corael\", \"Ingridko\"],\n    \"Miraus\": [],\n    \"Norael\": [],\n    \"Norasen\": [],\n    \"Olgael\": [],\n    \"Olgaus\": [],\n    \"Petrako\": [\"Rafaelard\", \"Sofiasen\"],\n    \"Piotrette\": [\"Darioard\", \"Luciaette\"],\n    \"Rafaelard\": [\"Corael\", \"Ingridko\"],\n    \"Sofiasen\": [\"Gretaia\", \"Gustav\"],\n    \"Svenko\": [\"Coraina\", \"Petrako\"]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b\"\\x124\\n2\\x01\\x11M2\\x0fv\\x94\\xab\\xaa\\xcc\\xc4\\xac\\xf5\\xfbS9)\\xc5\\xed\\x89\\xe0\\x0f'\\xac3\\n\\x90\\xb1\\xe3\\x05\\x92\\x8eA\\xcd\\xf3J\\t\\xed\\xa1\\x8f\\xf3\\x7f\\xcb\\xb6q*|\\xc5\\x8d\\xdd\"",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "vopnaqDCC8G6xN8PkLSWUA",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.312,
+    "correct": 10,
+    "missing": 22,
+    "wrong": 22,
+    "total": 32,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Svenko 2"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

@@ -1,0 +1,448 @@
+{
+  "id": "gen4b3_s1165",
+  "created": "2026-07-27T10:59:54.191343+00:00",
+  "generator": {
+    "seed": 1165,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 260,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukel",
+    "Anoukko",
+    "Antonov",
+    "Arloia",
+    "Biancasen",
+    "Bruno",
+    "Brunoard",
+    "Corasen",
+    "Coraus",
+    "Darioel",
+    "Dariosen",
+    "Delphineel",
+    "Delphinesen",
+    "Felix",
+    "Felixard",
+    "Felixette",
+    "Gretael",
+    "Gretako",
+    "Halimaette",
+    "Ingridko",
+    "Ivanov",
+    "Junoko",
+    "Karlia",
+    "Lenaette",
+    "Lenasen",
+    "Leonette",
+    "Norasen",
+    "Ottous",
+    "Petraette",
+    "Rafaelsen",
+    "Viktorel",
+    "Viktorsen"
+  ],
+  "clues_text": [
+    "Rafaelsen has exactly 3 children in this list.",
+    "Ottous has exactly 1 child in this list.",
+    "Viktorel has no children in this list.",
+    "Halimaette has exactly 2 children in this list.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Gretako has no children in this list.",
+    "Ingridko has exactly 3 children in this list.",
+    "Lenasen is a grandparent of Anoukel.",
+    "Norasen has no children in this list.",
+    "Leonette has no children in this list.",
+    "Arloia has exactly 1 child in this list.",
+    "Anoukel has no children in this list.",
+    "Felix has no children in this list.",
+    "Felixard has exactly 2 children in this list.",
+    "Biancasen has no children in this list.",
+    "Arloia is NOT a parent of Gretako.",
+    "Anoukko has exactly 2 children in this list.",
+    "Gretael has exactly 3 children in this list.",
+    "Viktorsen has exactly 2 children in this list.",
+    "Felixard is a grandparent of Felix.",
+    "Biancasen and Norasen share at least one parent.",
+    "Gretael is a grandparent of Gretako.",
+    "Corasen has no children in this list.",
+    "Ivanov has no children in this list.",
+    "Lenasen has exactly 3 children in this list.",
+    "Felixette has no children in this list.",
+    "Petraette and Viktorel have the same two parents.",
+    "Corasen and Lenasen have the same two parents.",
+    "Junoko and Lenasen have the same two parents.",
+    "Petraette has no children in this list.",
+    "Halimaette is a parent of Petraette or of Ottous.",
+    "Bruno is an aunt or uncle of Norasen.",
+    "Antonov is a parent of Felix or of Lenaette.",
+    "Anoukko is an aunt or uncle of Darioel.",
+    "Delphineel is a parent of Biancasen or of Bruno.",
+    "Darioel has no children in this list.",
+    "Bruno has exactly 3 children in this list.",
+    "Anoukel and Darioel have the same two parents.",
+    "Coraus has no children in this list.",
+    "Leonette is an aunt or uncle of Petraette.",
+    "Karlia has no children in this list.",
+    "Junoko has exactly 2 children in this list.",
+    "Ottous is a parent of Viktorsen or of Felixette.",
+    "Dariosen has no children in this list.",
+    "Lenaette has no children in this list.",
+    "Gretako is an aunt or uncle of Felix.",
+    "Anoukel and Ivanov have the same two parents.",
+    "Felixard is a grandparent of Darioel.",
+    "Delphinesen has no children in this list.",
+    "Rafaelsen is a grandparent of Gretako.",
+    "Delphineel has exactly 1 child in this list.",
+    "Junoko is a parent of Leonette or of Anoukel.",
+    "Antonov has exactly 3 children in this list."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Rafaelsen",
+      3
+    ],
+    [
+      "n_children",
+      "Ottous",
+      1
+    ],
+    [
+      "childless",
+      "Viktorel"
+    ],
+    [
+      "n_children",
+      "Halimaette",
+      2
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "childless",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Ingridko",
+      3
+    ],
+    [
+      "grand",
+      "Lenasen",
+      "Anoukel"
+    ],
+    [
+      "childless",
+      "Norasen"
+    ],
+    [
+      "childless",
+      "Leonette"
+    ],
+    [
+      "n_children",
+      "Arloia",
+      1
+    ],
+    [
+      "childless",
+      "Anoukel"
+    ],
+    [
+      "childless",
+      "Felix"
+    ],
+    [
+      "n_children",
+      "Felixard",
+      2
+    ],
+    [
+      "childless",
+      "Biancasen"
+    ],
+    [
+      "notparent",
+      "Arloia",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Anoukko",
+      2
+    ],
+    [
+      "n_children",
+      "Gretael",
+      3
+    ],
+    [
+      "n_children",
+      "Viktorsen",
+      2
+    ],
+    [
+      "grand",
+      "Felixard",
+      "Felix"
+    ],
+    [
+      "sibling",
+      "Biancasen",
+      "Norasen"
+    ],
+    [
+      "grand",
+      "Gretael",
+      "Gretako"
+    ],
+    [
+      "childless",
+      "Corasen"
+    ],
+    [
+      "childless",
+      "Ivanov"
+    ],
+    [
+      "n_children",
+      "Lenasen",
+      3
+    ],
+    [
+      "childless",
+      "Felixette"
+    ],
+    [
+      "sameparents",
+      "Petraette",
+      "Viktorel"
+    ],
+    [
+      "sameparents",
+      "Corasen",
+      "Lenasen"
+    ],
+    [
+      "sameparents",
+      "Junoko",
+      "Lenasen"
+    ],
+    [
+      "childless",
+      "Petraette"
+    ],
+    [
+      "or_parent",
+      "Halimaette",
+      "Petraette",
+      "Ottous"
+    ],
+    [
+      "auncle",
+      "Bruno",
+      "Norasen"
+    ],
+    [
+      "or_parent",
+      "Antonov",
+      "Felix",
+      "Lenaette"
+    ],
+    [
+      "auncle",
+      "Anoukko",
+      "Darioel"
+    ],
+    [
+      "or_parent",
+      "Delphineel",
+      "Biancasen",
+      "Bruno"
+    ],
+    [
+      "childless",
+      "Darioel"
+    ],
+    [
+      "n_children",
+      "Bruno",
+      3
+    ],
+    [
+      "sameparents",
+      "Anoukel",
+      "Darioel"
+    ],
+    [
+      "childless",
+      "Coraus"
+    ],
+    [
+      "auncle",
+      "Leonette",
+      "Petraette"
+    ],
+    [
+      "childless",
+      "Karlia"
+    ],
+    [
+      "n_children",
+      "Junoko",
+      2
+    ],
+    [
+      "or_parent",
+      "Ottous",
+      "Viktorsen",
+      "Felixette"
+    ],
+    [
+      "childless",
+      "Dariosen"
+    ],
+    [
+      "childless",
+      "Lenaette"
+    ],
+    [
+      "auncle",
+      "Gretako",
+      "Felix"
+    ],
+    [
+      "sameparents",
+      "Anoukel",
+      "Ivanov"
+    ],
+    [
+      "grand",
+      "Felixard",
+      "Darioel"
+    ],
+    [
+      "childless",
+      "Delphinesen"
+    ],
+    [
+      "grand",
+      "Rafaelsen",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Delphineel",
+      1
+    ],
+    [
+      "or_parent",
+      "Junoko",
+      "Leonette",
+      "Anoukel"
+    ],
+    [
+      "n_children",
+      "Antonov",
+      3
+    ]
+  ],
+  "truth": {
+    "Rafaelsen": [],
+    "Gretael": [],
+    "Junoko": [
+      "Gretael",
+      "Rafaelsen"
+    ],
+    "Ottous": [],
+    "Corasen": [
+      "Gretael",
+      "Rafaelsen"
+    ],
+    "Lenasen": [
+      "Gretael",
+      "Rafaelsen"
+    ],
+    "Felixard": [],
+    "Viktorsen": [
+      "Junoko",
+      "Ottous"
+    ],
+    "Halimaette": [],
+    "Arloia": [],
+    "Leonette": [
+      "Arloia",
+      "Junoko"
+    ],
+    "Anoukko": [
+      "Felixard",
+      "Lenasen"
+    ],
+    "Antonov": [],
+    "Bruno": [
+      "Felixard",
+      "Lenasen"
+    ],
+    "Ingridko": [],
+    "Brunoard": [],
+    "Gretako": [
+      "Brunoard",
+      "Lenasen"
+    ],
+    "Viktorel": [
+      "Halimaette",
+      "Viktorsen"
+    ],
+    "Petraette": [
+      "Halimaette",
+      "Viktorsen"
+    ],
+    "Karlia": [],
+    "Norasen": [
+      "Anoukko",
+      "Antonov"
+    ],
+    "Felixette": [],
+    "Felix": [
+      "Anoukko",
+      "Antonov"
+    ],
+    "Coraus": [],
+    "Delphineel": [],
+    "Biancasen": [
+      "Antonov",
+      "Delphineel"
+    ],
+    "Anoukel": [
+      "Bruno",
+      "Ingridko"
+    ],
+    "Dariosen": [],
+    "Ivanov": [
+      "Bruno",
+      "Ingridko"
+    ],
+    "Lenaette": [],
+    "Darioel": [
+      "Bruno",
+      "Ingridko"
+    ],
+    "Delphinesen": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (32): Anoukel, Anoukko, Antonov, Arloia, Biancasen, Bruno, Brunoard, Corasen, Coraus, Darioel, Dariosen, Delphineel, Delphinesen, Felix, Felixard, Felixette, Gretael, Gretako, Halimaette, Ingridko, Ivanov, Junoko, Karlia, Lenaette, Lenasen, Leonette, Norasen, Ottous, Petraette, Rafaelsen, Viktorel, Viktorsen.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Rafaelsen has exactly 3 children in this list.\n  - Ottous has exactly 1 child in this list.\n  - Viktorel has no children in this list.\n  - Halimaette has exactly 2 children in this list.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Gretako has no children in this list.\n  - Ingridko has exactly 3 children in this list.\n  - Lenasen is a grandparent of Anoukel.\n  - Norasen has no children in this list.\n  - Leonette has no children in this list.\n  - Arloia has exactly 1 child in this list.\n  - Anoukel has no children in this list.\n  - Felix has no children in this list.\n  - Felixard has exactly 2 children in this list.\n  - Biancasen has no children in this list.\n  - Arloia is NOT a parent of Gretako.\n  - Anoukko has exactly 2 children in this list.\n  - Gretael has exactly 3 children in this list.\n  - Viktorsen has exactly 2 children in this list.\n  - Felixard is a grandparent of Felix.\n  - Biancasen and Norasen share at least one parent.\n  - Gretael is a grandparent of Gretako.\n  - Corasen has no children in this list.\n  - Ivanov has no children in this list.\n  - Lenasen has exactly 3 children in this list.\n  - Felixette has no children in this list.\n  - Petraette and Viktorel have the same two parents.\n  - Corasen and Lenasen have the same two parents.\n  - Junoko and Lenasen have the same two parents.\n  - Petraette has no children in this list.\n  - Halimaette is a parent of Petraette or of Ottous.\n  - Bruno is an aunt or uncle of Norasen.\n  - Antonov is a parent of Felix or of Lenaette.\n  - Anoukko is an aunt or uncle of Darioel.\n  - Delphineel is a parent of Biancasen or of Bruno.\n  - Darioel has no children in this list.\n  - Bruno has exactly 3 children in this list.\n  - Anoukel and Darioel have the same two parents.\n  - Coraus has no children in this list.\n  - Leonette is an aunt or uncle of Petraette.\n  - Karlia has no children in this list.\n  - Junoko has exactly 2 children in this list.\n  - Ottous is a parent of Viktorsen or of Felixette.\n  - Dariosen has no children in this list.\n  - Lenaette has no children in this list.\n  - Gretako is an aunt or uncle of Felix.\n  - Anoukel and Ivanov have the same two parents.\n  - Felixard is a grandparent of Darioel.\n  - Delphinesen has no children in this list.\n  - Rafaelsen is a grandparent of Gretako.\n  - Delphineel has exactly 1 child in this list.\n  - Junoko is a parent of Leonette or of Anoukel.\n  - Antonov has exactly 3 children in this list.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 32,
+    "n_founders": 16,
+    "n_edges": 32,
+    "n_clues": 53,
+    "n_direct": 0,
+    "n_nonlocal": 32,
+    "n_indirect": 21
+  }
+}

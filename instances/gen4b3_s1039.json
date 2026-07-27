@@ -1,0 +1,373 @@
+{
+  "id": "gen4b3_s1039",
+  "created": "2026-07-27T10:47:55.923224+00:00",
+  "generator": {
+    "seed": 1039,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 275,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukard",
+    "Anoukov",
+    "Antonel",
+    "Antonov",
+    "Brunoina",
+    "Brunoov",
+    "Coraard",
+    "Cyrusia",
+    "Dario",
+    "Elsaia",
+    "Emilia",
+    "Gretaov",
+    "Gustav",
+    "Halimasen",
+    "Ivan",
+    "Lenaia",
+    "Lenako",
+    "Leonel",
+    "Leonov",
+    "Leonsen",
+    "Marcosen",
+    "Miraard",
+    "Nadiaus",
+    "Nilsette",
+    "Nilsia",
+    "Ottoov",
+    "Petrako",
+    "Petraov",
+    "Piotrov",
+    "Piotrsen",
+    "Sofiaette",
+    "Tomassen"
+  ],
+  "clues_text": [
+    "Dario and Piotrsen share exactly one parent (half-siblings).",
+    "Cyrusia has exactly 2 children in this list.",
+    "Petraov has exactly 4 children in this list.",
+    "Lenaia is a parent of Marcosen or of Elsaia.",
+    "Coraard has exactly 1 child in this list.",
+    "Lenako is a parent of Leonel or of Anoukard.",
+    "Emilia is a parent of Leonov or of Nadiaus.",
+    "Halimasen is an aunt or uncle of Elsaia.",
+    "Leonov has exactly 3 children in this list.",
+    "Emilia is a parent of Cyrusia or of Tomassen.",
+    "Anoukard and Coraard share exactly one parent (half-siblings).",
+    "Piotrov is a parent of Nilsia or of Petrako.",
+    "Ottoov is a parent of Elsaia or of Petrako.",
+    "Gustav is a parent of Gretaov or of Brunoov.",
+    "Brunoov is a parent of Leonel or of Nilsia.",
+    "Lenaia has exactly 3 children in this list.",
+    "Petrako has exactly 3 children in this list.",
+    "Gretaov and Tomassen have the same two parents.",
+    "Brunoov has exactly 2 children in this list.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Sofiaette is a parent of Piotrsen or of Tomassen.",
+    "Halimasen has exactly 1 child in this list.",
+    "Brunoina is an aunt or uncle of Dario.",
+    "Gustav has exactly 4 children in this list.",
+    "Miraard is a grandparent of Coraard.",
+    "Anoukard and Halimasen share exactly one parent (half-siblings).",
+    "Piotrov has exactly 1 child in this list.",
+    "Emilia is a grandparent of Marcosen.",
+    "Antonov is a parent of Brunoina or of Nilsette.",
+    "Cyrusia and Nilsia share at least one parent.",
+    "Cyrusia is a grandparent of Piotrsen.",
+    "Miraard is a parent of Nilsia or of Ottoov.",
+    "Coraard and Leonsen have the same two parents.",
+    "Ivan is a parent of Anoukard or of Nilsette.",
+    "Dario and Gretaov have the same two parents.",
+    "Leonov is a grandparent of Antonel."
+  ],
+  "clues_structured": [
+    [
+      "halfsib",
+      "Dario",
+      "Piotrsen"
+    ],
+    [
+      "n_children",
+      "Cyrusia",
+      2
+    ],
+    [
+      "n_children",
+      "Petraov",
+      4
+    ],
+    [
+      "or_parent",
+      "Lenaia",
+      "Marcosen",
+      "Elsaia"
+    ],
+    [
+      "n_children",
+      "Coraard",
+      1
+    ],
+    [
+      "or_parent",
+      "Lenako",
+      "Leonel",
+      "Anoukard"
+    ],
+    [
+      "or_parent",
+      "Emilia",
+      "Leonov",
+      "Nadiaus"
+    ],
+    [
+      "auncle",
+      "Halimasen",
+      "Elsaia"
+    ],
+    [
+      "n_children",
+      "Leonov",
+      3
+    ],
+    [
+      "or_parent",
+      "Emilia",
+      "Cyrusia",
+      "Tomassen"
+    ],
+    [
+      "halfsib",
+      "Anoukard",
+      "Coraard"
+    ],
+    [
+      "or_parent",
+      "Piotrov",
+      "Nilsia",
+      "Petrako"
+    ],
+    [
+      "or_parent",
+      "Ottoov",
+      "Elsaia",
+      "Petrako"
+    ],
+    [
+      "or_parent",
+      "Gustav",
+      "Gretaov",
+      "Brunoov"
+    ],
+    [
+      "or_parent",
+      "Brunoov",
+      "Leonel",
+      "Nilsia"
+    ],
+    [
+      "n_children",
+      "Lenaia",
+      3
+    ],
+    [
+      "n_children",
+      "Petrako",
+      3
+    ],
+    [
+      "sameparents",
+      "Gretaov",
+      "Tomassen"
+    ],
+    [
+      "n_children",
+      "Brunoov",
+      2
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "or_parent",
+      "Sofiaette",
+      "Piotrsen",
+      "Tomassen"
+    ],
+    [
+      "n_children",
+      "Halimasen",
+      1
+    ],
+    [
+      "auncle",
+      "Brunoina",
+      "Dario"
+    ],
+    [
+      "n_children",
+      "Gustav",
+      4
+    ],
+    [
+      "grand",
+      "Miraard",
+      "Coraard"
+    ],
+    [
+      "halfsib",
+      "Anoukard",
+      "Halimasen"
+    ],
+    [
+      "n_children",
+      "Piotrov",
+      1
+    ],
+    [
+      "grand",
+      "Emilia",
+      "Marcosen"
+    ],
+    [
+      "or_parent",
+      "Antonov",
+      "Brunoina",
+      "Nilsette"
+    ],
+    [
+      "sibling",
+      "Cyrusia",
+      "Nilsia"
+    ],
+    [
+      "grand",
+      "Cyrusia",
+      "Piotrsen"
+    ],
+    [
+      "or_parent",
+      "Miraard",
+      "Nilsia",
+      "Ottoov"
+    ],
+    [
+      "sameparents",
+      "Coraard",
+      "Leonsen"
+    ],
+    [
+      "or_parent",
+      "Ivan",
+      "Anoukard",
+      "Nilsette"
+    ],
+    [
+      "sameparents",
+      "Dario",
+      "Gretaov"
+    ],
+    [
+      "grand",
+      "Leonov",
+      "Antonel"
+    ]
+  ],
+  "truth": {
+    "Emilia": [],
+    "Miraard": [],
+    "Cyrusia": [
+      "Emilia",
+      "Miraard"
+    ],
+    "Lenaia": [],
+    "Leonov": [
+      "Emilia",
+      "Miraard"
+    ],
+    "Petraov": [],
+    "Piotrov": [],
+    "Nilsia": [
+      "Miraard",
+      "Piotrov"
+    ],
+    "Marcosen": [
+      "Cyrusia",
+      "Lenaia"
+    ],
+    "Gustav": [
+      "Cyrusia",
+      "Lenaia"
+    ],
+    "Petrako": [],
+    "Antonov": [],
+    "Brunoina": [
+      "Antonov",
+      "Lenaia"
+    ],
+    "Leonsen": [
+      "Leonov",
+      "Petraov"
+    ],
+    "Coraard": [
+      "Leonov",
+      "Petraov"
+    ],
+    "Ottoov": [],
+    "Halimasen": [
+      "Leonov",
+      "Petraov"
+    ],
+    "Brunoov": [],
+    "Ivan": [],
+    "Anoukard": [
+      "Ivan",
+      "Petraov"
+    ],
+    "Tomassen": [
+      "Gustav",
+      "Petrako"
+    ],
+    "Dario": [
+      "Gustav",
+      "Petrako"
+    ],
+    "Nadiaus": [],
+    "Gretaov": [
+      "Gustav",
+      "Petrako"
+    ],
+    "Sofiaette": [],
+    "Piotrsen": [
+      "Gustav",
+      "Sofiaette"
+    ],
+    "Elsaia": [
+      "Coraard",
+      "Ottoov"
+    ],
+    "Nilsette": [],
+    "Antonel": [
+      "Brunoov",
+      "Halimasen"
+    ],
+    "Anoukov": [],
+    "Lenako": [],
+    "Leonel": [
+      "Brunoov",
+      "Lenako"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (32): Anoukard, Anoukov, Antonel, Antonov, Brunoina, Brunoov, Coraard, Cyrusia, Dario, Elsaia, Emilia, Gretaov, Gustav, Halimasen, Ivan, Lenaia, Lenako, Leonel, Leonov, Leonsen, Marcosen, Miraard, Nadiaus, Nilsette, Nilsia, Ottoov, Petrako, Petraov, Piotrov, Piotrsen, Sofiaette, Tomassen.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Dario and Piotrsen share exactly one parent (half-siblings).\n  - Cyrusia has exactly 2 children in this list.\n  - Petraov has exactly 4 children in this list.\n  - Lenaia is a parent of Marcosen or of Elsaia.\n  - Coraard has exactly 1 child in this list.\n  - Lenako is a parent of Leonel or of Anoukard.\n  - Emilia is a parent of Leonov or of Nadiaus.\n  - Halimasen is an aunt or uncle of Elsaia.\n  - Leonov has exactly 3 children in this list.\n  - Emilia is a parent of Cyrusia or of Tomassen.\n  - Anoukard and Coraard share exactly one parent (half-siblings).\n  - Piotrov is a parent of Nilsia or of Petrako.\n  - Ottoov is a parent of Elsaia or of Petrako.\n  - Gustav is a parent of Gretaov or of Brunoov.\n  - Brunoov is a parent of Leonel or of Nilsia.\n  - Lenaia has exactly 3 children in this list.\n  - Petrako has exactly 3 children in this list.\n  - Gretaov and Tomassen have the same two parents.\n  - Brunoov has exactly 2 children in this list.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Sofiaette is a parent of Piotrsen or of Tomassen.\n  - Halimasen has exactly 1 child in this list.\n  - Brunoina is an aunt or uncle of Dario.\n  - Gustav has exactly 4 children in this list.\n  - Miraard is a grandparent of Coraard.\n  - Anoukard and Halimasen share exactly one parent (half-siblings).\n  - Piotrov has exactly 1 child in this list.\n  - Emilia is a grandparent of Marcosen.\n  - Antonov is a parent of Brunoina or of Nilsette.\n  - Cyrusia and Nilsia share at least one parent.\n  - Cyrusia is a grandparent of Piotrsen.\n  - Miraard is a parent of Nilsia or of Ottoov.\n  - Coraard and Leonsen have the same two parents.\n  - Ivan is a parent of Anoukard or of Nilsette.\n  - Dario and Gretaov have the same two parents.\n  - Leonov is a grandparent of Antonel.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 32,
+    "n_founders": 15,
+    "n_edges": 34,
+    "n_clues": 36,
+    "n_direct": 0,
+    "n_nonlocal": 11,
+    "n_indirect": 25
+  }
+}

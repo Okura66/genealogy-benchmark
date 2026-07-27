@@ -1,0 +1,331 @@
+{
+  "id": "gen4b3_s1206",
+  "created": "2026-07-27T11:03:36.795224+00:00",
+  "generator": {
+    "seed": 1206,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 259,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anouk",
+    "Arloov",
+    "Brunoard",
+    "Corael",
+    "Coraina",
+    "Darioard",
+    "Felix",
+    "Felixko",
+    "Freyasen",
+    "Gretaia",
+    "Gustav",
+    "Hugoia",
+    "Ingridina",
+    "Ingridko",
+    "Ingridsen",
+    "Ivan",
+    "Leon",
+    "Lucia",
+    "Luciaette",
+    "Marcoette",
+    "Marcoov",
+    "Miraus",
+    "Norael",
+    "Norasen",
+    "Olgael",
+    "Olgaus",
+    "Petrako",
+    "Piotrette",
+    "Rafaelard",
+    "Sofiasen",
+    "Svenko"
+  ],
+  "clues_text": [
+    "Rafaelard is a parent of Petrako or of Hugoia.",
+    "Svenko has exactly 2 children in this list.",
+    "Miraus has exactly 1 child in this list.",
+    "Gretaia has exactly 4 children in this list.",
+    "Anouk and Piotrette have the same two parents.",
+    "Ingridko is a grandparent of Svenko.",
+    "Freyasen and Gretaia share at least one parent.",
+    "Arloov and Felix have the same two parents.",
+    "Marcoette is a grandparent of Ingridsen.",
+    "Rafaelard has exactly 3 children in this list.",
+    "Marcoov is an aunt or uncle of Olgael.",
+    "Ingridko has exactly 3 children in this list.",
+    "Leon is a parent of Marcoov or of Rafaelard.",
+    "Sofiasen is a parent of Lucia or of Gustav.",
+    "Brunoard and Felix have the same two parents.",
+    "Ingridsen has exactly 3 children in this list.",
+    "Anouk has no children in this list.",
+    "Coraina and Petrako have the same two parents.",
+    "Olgaus has no children in this list.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Luciaette is a parent of Ingridsen or of Anouk.",
+    "Freyasen is a grandparent of Lucia.",
+    "Felixko and Freyasen have the same two parents.",
+    "Darioard is a parent of Anouk or of Ingridina.",
+    "Leon has exactly 1 child in this list.",
+    "Petrako and Svenko have the same two parents.",
+    "Marcoette is a grandparent of Svenko.",
+    "Svenko is a parent of Olgaus or of Arloov.",
+    "Gustav has exactly 3 children in this list.",
+    "Freyasen has exactly 2 children in this list.",
+    "Corael is a parent of Olgael or of Rafaelard."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Rafaelard",
+      "Petrako",
+      "Hugoia"
+    ],
+    [
+      "n_children",
+      "Svenko",
+      2
+    ],
+    [
+      "n_children",
+      "Miraus",
+      1
+    ],
+    [
+      "n_children",
+      "Gretaia",
+      4
+    ],
+    [
+      "sameparents",
+      "Anouk",
+      "Piotrette"
+    ],
+    [
+      "grand",
+      "Ingridko",
+      "Svenko"
+    ],
+    [
+      "sibling",
+      "Freyasen",
+      "Gretaia"
+    ],
+    [
+      "sameparents",
+      "Arloov",
+      "Felix"
+    ],
+    [
+      "grand",
+      "Marcoette",
+      "Ingridsen"
+    ],
+    [
+      "n_children",
+      "Rafaelard",
+      3
+    ],
+    [
+      "auncle",
+      "Marcoov",
+      "Olgael"
+    ],
+    [
+      "n_children",
+      "Ingridko",
+      3
+    ],
+    [
+      "or_parent",
+      "Leon",
+      "Marcoov",
+      "Rafaelard"
+    ],
+    [
+      "or_parent",
+      "Sofiasen",
+      "Lucia",
+      "Gustav"
+    ],
+    [
+      "sameparents",
+      "Brunoard",
+      "Felix"
+    ],
+    [
+      "n_children",
+      "Ingridsen",
+      3
+    ],
+    [
+      "childless",
+      "Anouk"
+    ],
+    [
+      "sameparents",
+      "Coraina",
+      "Petrako"
+    ],
+    [
+      "childless",
+      "Olgaus"
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "or_parent",
+      "Luciaette",
+      "Ingridsen",
+      "Anouk"
+    ],
+    [
+      "grand",
+      "Freyasen",
+      "Lucia"
+    ],
+    [
+      "sameparents",
+      "Felixko",
+      "Freyasen"
+    ],
+    [
+      "or_parent",
+      "Darioard",
+      "Anouk",
+      "Ingridina"
+    ],
+    [
+      "n_children",
+      "Leon",
+      1
+    ],
+    [
+      "sameparents",
+      "Petrako",
+      "Svenko"
+    ],
+    [
+      "grand",
+      "Marcoette",
+      "Svenko"
+    ],
+    [
+      "or_parent",
+      "Svenko",
+      "Olgaus",
+      "Arloov"
+    ],
+    [
+      "n_children",
+      "Gustav",
+      3
+    ],
+    [
+      "n_children",
+      "Freyasen",
+      2
+    ],
+    [
+      "or_parent",
+      "Corael",
+      "Olgael",
+      "Rafaelard"
+    ]
+  ],
+  "truth": {
+    "Marcoette": [],
+    "Ingridko": [],
+    "Felixko": [
+      "Ingridko",
+      "Marcoette"
+    ],
+    "Luciaette": [],
+    "Gretaia": [
+      "Ingridko",
+      "Marcoette"
+    ],
+    "Rafaelard": [],
+    "Freyasen": [
+      "Ingridko",
+      "Marcoette"
+    ],
+    "Darioard": [],
+    "Ingridsen": [
+      "Felixko",
+      "Luciaette"
+    ],
+    "Gustav": [],
+    "Svenko": [
+      "Gretaia",
+      "Rafaelard"
+    ],
+    "Miraus": [],
+    "Petrako": [
+      "Gretaia",
+      "Rafaelard"
+    ],
+    "Coraina": [
+      "Gretaia",
+      "Rafaelard"
+    ],
+    "Leon": [],
+    "Marcoov": [
+      "Gretaia",
+      "Leon"
+    ],
+    "Anouk": [
+      "Darioard",
+      "Freyasen"
+    ],
+    "Piotrette": [
+      "Darioard",
+      "Freyasen"
+    ],
+    "Sofiasen": [],
+    "Brunoard": [
+      "Gustav",
+      "Ingridsen"
+    ],
+    "Ingridina": [],
+    "Felix": [
+      "Gustav",
+      "Ingridsen"
+    ],
+    "Norael": [],
+    "Arloov": [
+      "Gustav",
+      "Ingridsen"
+    ],
+    "Norasen": [],
+    "Olgaus": [
+      "Miraus",
+      "Svenko"
+    ],
+    "Hugoia": [],
+    "Corael": [],
+    "Olgael": [
+      "Corael",
+      "Svenko"
+    ],
+    "Lucia": [
+      "Piotrette",
+      "Sofiasen"
+    ],
+    "Ivan": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (31): Anouk, Arloov, Brunoard, Corael, Coraina, Darioard, Felix, Felixko, Freyasen, Gretaia, Gustav, Hugoia, Ingridina, Ingridko, Ingridsen, Ivan, Leon, Lucia, Luciaette, Marcoette, Marcoov, Miraus, Norael, Norasen, Olgael, Olgaus, Petrako, Piotrette, Rafaelard, Sofiasen, Svenko.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Rafaelard is a parent of Petrako or of Hugoia.\n  - Svenko has exactly 2 children in this list.\n  - Miraus has exactly 1 child in this list.\n  - Gretaia has exactly 4 children in this list.\n  - Anouk and Piotrette have the same two parents.\n  - Ingridko is a grandparent of Svenko.\n  - Freyasen and Gretaia share at least one parent.\n  - Arloov and Felix have the same two parents.\n  - Marcoette is a grandparent of Ingridsen.\n  - Rafaelard has exactly 3 children in this list.\n  - Marcoov is an aunt or uncle of Olgael.\n  - Ingridko has exactly 3 children in this list.\n  - Leon is a parent of Marcoov or of Rafaelard.\n  - Sofiasen is a parent of Lucia or of Gustav.\n  - Brunoard and Felix have the same two parents.\n  - Ingridsen has exactly 3 children in this list.\n  - Anouk has no children in this list.\n  - Coraina and Petrako have the same two parents.\n  - Olgaus has no children in this list.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Luciaette is a parent of Ingridsen or of Anouk.\n  - Freyasen is a grandparent of Lucia.\n  - Felixko and Freyasen have the same two parents.\n  - Darioard is a parent of Anouk or of Ingridina.\n  - Leon has exactly 1 child in this list.\n  - Petrako and Svenko have the same two parents.\n  - Marcoette is a grandparent of Svenko.\n  - Svenko is a parent of Olgaus or of Arloov.\n  - Gustav has exactly 3 children in this list.\n  - Freyasen has exactly 2 children in this list.\n  - Corael is a parent of Olgael or of Rafaelard.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 31,
+    "n_founders": 15,
+    "n_edges": 32,
+    "n_clues": 31,
+    "n_direct": 0,
+    "n_nonlocal": 12,
+    "n_indirect": 19
+  }
+}

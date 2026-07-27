@@ -1,0 +1,359 @@
+{
+  "id": "gen4b3_s1114",
+  "created": "2026-07-27T10:54:24.319882+00:00",
+  "generator": {
+    "seed": 1114,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 268,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukina",
+    "Anouksen",
+    "Arloel",
+    "Arloette",
+    "Arloina",
+    "Arloko",
+    "Biancaov",
+    "Cyrusus",
+    "Darious",
+    "Delphineko",
+    "Elsa",
+    "Felixard",
+    "Felixina",
+    "Freya",
+    "Freyaette",
+    "Gretasen",
+    "Gustavina",
+    "Iris",
+    "Junous",
+    "Karlia",
+    "Luciaus",
+    "Marco",
+    "Marcoia",
+    "Miraard",
+    "Nilsina",
+    "Nilsko",
+    "Olgaus",
+    "Ottoard",
+    "Ottoel",
+    "Sofiaard",
+    "Sofiaette",
+    "Veraov",
+    "Viktoria"
+  ],
+  "clues_text": [
+    "Felixard is a parent of Biancaov or of Gustavina.",
+    "Anoukina and Gustavina share at least one parent.",
+    "Viktoria has exactly 1 child in this list.",
+    "Darious is a parent of Sofiaette or of Ottoel.",
+    "Biancaov is an aunt or uncle of Ottoel.",
+    "Cyrusus has no children in this list.",
+    "Arloina and Arloko share exactly one parent (half-siblings).",
+    "Marcoia is a parent of Sofiaard or of Delphineko.",
+    "Anouksen is a grandparent of Arloette.",
+    "Biancaov has exactly 3 children in this list.",
+    "Miraard is an aunt or uncle of Veraov.",
+    "Exactly 17 of the people listed have no parents in this list.",
+    "Iris and Veraov have the same two parents.",
+    "Darious has exactly 3 children in this list.",
+    "Viktoria is NOT a parent of Miraard.",
+    "Miraard has no children in this list.",
+    "Anouksen and Gustavina share at least one parent.",
+    "Anoukina is a grandparent of Sofiaette.",
+    "Anoukina has exactly 2 children in this list.",
+    "Arloko and Cyrusus have the same two parents.",
+    "Viktoria is a parent of Gustavina or of Miraard.",
+    "Nilsko is a grandparent of Biancaov.",
+    "Junous and Sofiaard have the same two parents.",
+    "Nilsina has exactly 3 children in this list.",
+    "Freya has exactly 1 child in this list.",
+    "Anouksen is a parent of Arloko or of Miraard.",
+    "Gretasen has exactly 1 child in this list.",
+    "Olgaus is a parent of Anouksen or of Veraov.",
+    "Gretasen is NOT a parent of Miraard.",
+    "Ottoel and Sofiaard have the same two parents.",
+    "Anouksen has exactly 2 children in this list.",
+    "Luciaus is a parent of Arloina or of Ottoel.",
+    "Nilsko is a grandparent of Arloko.",
+    "Biancaov and Freyaette have the same two parents.",
+    "Nilsko has exactly 2 children in this list."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Felixard",
+      "Biancaov",
+      "Gustavina"
+    ],
+    [
+      "sibling",
+      "Anoukina",
+      "Gustavina"
+    ],
+    [
+      "n_children",
+      "Viktoria",
+      1
+    ],
+    [
+      "or_parent",
+      "Darious",
+      "Sofiaette",
+      "Ottoel"
+    ],
+    [
+      "auncle",
+      "Biancaov",
+      "Ottoel"
+    ],
+    [
+      "childless",
+      "Cyrusus"
+    ],
+    [
+      "halfsib",
+      "Arloina",
+      "Arloko"
+    ],
+    [
+      "or_parent",
+      "Marcoia",
+      "Sofiaard",
+      "Delphineko"
+    ],
+    [
+      "grand",
+      "Anouksen",
+      "Arloette"
+    ],
+    [
+      "n_children",
+      "Biancaov",
+      3
+    ],
+    [
+      "auncle",
+      "Miraard",
+      "Veraov"
+    ],
+    [
+      "n_founders",
+      17
+    ],
+    [
+      "sameparents",
+      "Iris",
+      "Veraov"
+    ],
+    [
+      "n_children",
+      "Darious",
+      3
+    ],
+    [
+      "notparent",
+      "Viktoria",
+      "Miraard"
+    ],
+    [
+      "childless",
+      "Miraard"
+    ],
+    [
+      "sibling",
+      "Anouksen",
+      "Gustavina"
+    ],
+    [
+      "grand",
+      "Anoukina",
+      "Sofiaette"
+    ],
+    [
+      "n_children",
+      "Anoukina",
+      2
+    ],
+    [
+      "sameparents",
+      "Arloko",
+      "Cyrusus"
+    ],
+    [
+      "or_parent",
+      "Viktoria",
+      "Gustavina",
+      "Miraard"
+    ],
+    [
+      "grand",
+      "Nilsko",
+      "Biancaov"
+    ],
+    [
+      "sameparents",
+      "Junous",
+      "Sofiaard"
+    ],
+    [
+      "n_children",
+      "Nilsina",
+      3
+    ],
+    [
+      "n_children",
+      "Freya",
+      1
+    ],
+    [
+      "or_parent",
+      "Anouksen",
+      "Arloko",
+      "Miraard"
+    ],
+    [
+      "n_children",
+      "Gretasen",
+      1
+    ],
+    [
+      "or_parent",
+      "Olgaus",
+      "Anouksen",
+      "Veraov"
+    ],
+    [
+      "notparent",
+      "Gretasen",
+      "Miraard"
+    ],
+    [
+      "sameparents",
+      "Ottoel",
+      "Sofiaard"
+    ],
+    [
+      "n_children",
+      "Anouksen",
+      2
+    ],
+    [
+      "or_parent",
+      "Luciaus",
+      "Arloina",
+      "Ottoel"
+    ],
+    [
+      "grand",
+      "Nilsko",
+      "Arloko"
+    ],
+    [
+      "sameparents",
+      "Biancaov",
+      "Freyaette"
+    ],
+    [
+      "n_children",
+      "Nilsko",
+      2
+    ]
+  ],
+  "truth": {
+    "Nilsko": [],
+    "Olgaus": [],
+    "Anoukina": [
+      "Nilsko",
+      "Olgaus"
+    ],
+    "Felixard": [],
+    "Anouksen": [
+      "Nilsko",
+      "Olgaus"
+    ],
+    "Nilsina": [],
+    "Viktoria": [],
+    "Gustavina": [
+      "Olgaus",
+      "Viktoria"
+    ],
+    "Biancaov": [
+      "Anoukina",
+      "Felixard"
+    ],
+    "Darious": [],
+    "Freyaette": [
+      "Anoukina",
+      "Felixard"
+    ],
+    "Marcoia": [],
+    "Freya": [],
+    "Miraard": [
+      "Felixard",
+      "Freya"
+    ],
+    "Cyrusus": [
+      "Anouksen",
+      "Nilsina"
+    ],
+    "Arloko": [
+      "Anouksen",
+      "Nilsina"
+    ],
+    "Gretasen": [],
+    "Luciaus": [],
+    "Arloina": [
+      "Luciaus",
+      "Nilsina"
+    ],
+    "Veraov": [
+      "Biancaov",
+      "Darious"
+    ],
+    "Marco": [],
+    "Sofiaette": [
+      "Biancaov",
+      "Darious"
+    ],
+    "Ottoard": [],
+    "Iris": [
+      "Biancaov",
+      "Darious"
+    ],
+    "Karlia": [],
+    "Sofiaard": [
+      "Freyaette",
+      "Marcoia"
+    ],
+    "Felixina": [],
+    "Ottoel": [
+      "Freyaette",
+      "Marcoia"
+    ],
+    "Delphineko": [],
+    "Junous": [
+      "Freyaette",
+      "Marcoia"
+    ],
+    "Arloel": [],
+    "Arloette": [
+      "Arloko",
+      "Gretasen"
+    ],
+    "Elsa": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (33): Anoukina, Anouksen, Arloel, Arloette, Arloina, Arloko, Biancaov, Cyrusus, Darious, Delphineko, Elsa, Felixard, Felixina, Freya, Freyaette, Gretasen, Gustavina, Iris, Junous, Karlia, Luciaus, Marco, Marcoia, Miraard, Nilsina, Nilsko, Olgaus, Ottoard, Ottoel, Sofiaard, Sofiaette, Veraov, Viktoria.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Felixard is a parent of Biancaov or of Gustavina.\n  - Anoukina and Gustavina share at least one parent.\n  - Viktoria has exactly 1 child in this list.\n  - Darious is a parent of Sofiaette or of Ottoel.\n  - Biancaov is an aunt or uncle of Ottoel.\n  - Cyrusus has no children in this list.\n  - Arloina and Arloko share exactly one parent (half-siblings).\n  - Marcoia is a parent of Sofiaard or of Delphineko.\n  - Anouksen is a grandparent of Arloette.\n  - Biancaov has exactly 3 children in this list.\n  - Miraard is an aunt or uncle of Veraov.\n  - Exactly 17 of the people listed have no parents in this list.\n  - Iris and Veraov have the same two parents.\n  - Darious has exactly 3 children in this list.\n  - Viktoria is NOT a parent of Miraard.\n  - Miraard has no children in this list.\n  - Anouksen and Gustavina share at least one parent.\n  - Anoukina is a grandparent of Sofiaette.\n  - Anoukina has exactly 2 children in this list.\n  - Arloko and Cyrusus have the same two parents.\n  - Viktoria is a parent of Gustavina or of Miraard.\n  - Nilsko is a grandparent of Biancaov.\n  - Junous and Sofiaard have the same two parents.\n  - Nilsina has exactly 3 children in this list.\n  - Freya has exactly 1 child in this list.\n  - Anouksen is a parent of Arloko or of Miraard.\n  - Gretasen has exactly 1 child in this list.\n  - Olgaus is a parent of Anouksen or of Veraov.\n  - Gretasen is NOT a parent of Miraard.\n  - Ottoel and Sofiaard have the same two parents.\n  - Anouksen has exactly 2 children in this list.\n  - Luciaus is a parent of Arloina or of Ottoel.\n  - Nilsko is a grandparent of Arloko.\n  - Biancaov and Freyaette have the same two parents.\n  - Nilsko has exactly 2 children in this list.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 33,
+    "n_founders": 17,
+    "n_edges": 32,
+    "n_clues": 35,
+    "n_direct": 0,
+    "n_nonlocal": 12,
+    "n_indirect": 23
+  }
+}

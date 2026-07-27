@@ -1,0 +1,55 @@
+# local env & secrets. The SDKs read API keys straight from the environment
+# (ANTHROPIC_API_KEY / OPENAI_API_KEY / GEMINI_API_KEY); nothing here loads a
+# .env file, so export them in your shell. These patterns exist so that a key
+# parked in a file cannot be committed by accident.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# tool caches (uv, ruff, mypy, pytest)
+.uv-cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# agent / editor / IDE state — local to one machine, never shared
+.claude/
+CLAUDE.local.md
+.cursor/
+.aider*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS cruft (Windows / macOS / Linux)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# scratch — keep experiments out of the benchmark's evidence
+scratch/
+tmp/
+*.tmp
+*.log
+*.bak

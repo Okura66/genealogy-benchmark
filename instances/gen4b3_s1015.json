@@ -1,0 +1,342 @@
+{
+  "id": "gen4b3_s1015",
+  "created": "2026-07-27T10:42:54.916863+00:00",
+  "generator": {
+    "seed": 1015,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 263,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Antonus",
+    "Arlous",
+    "Biancaia",
+    "Biancako",
+    "Brunoel",
+    "Cora",
+    "Cyrusard",
+    "Cyrusina",
+    "Darioia",
+    "Delphineard",
+    "Delphineia",
+    "Felixko",
+    "Freyaette",
+    "Freyaia",
+    "Gustavko",
+    "Halimael",
+    "Hugo",
+    "Hugoina",
+    "Hugoko",
+    "Ingridia",
+    "Ivansen",
+    "Nadiasen",
+    "Nilsel",
+    "Olgaard",
+    "Olgako",
+    "Petraia",
+    "Sofiael",
+    "Svenia",
+    "Tomasard",
+    "Verasen",
+    "Viktorard"
+  ],
+  "clues_text": [
+    "Felixko is an aunt or uncle of Gustavko.",
+    "Petraia is a parent of Arlous or of Hugoko.",
+    "Hugoina has exactly 2 children in this list.",
+    "Biancaia has exactly 3 children in this list.",
+    "Olgaard is a parent of Antonus or of Sofiael.",
+    "Petraia is a parent of Delphineia or of Hugo.",
+    "Olgako is an aunt or uncle of Delphineia.",
+    "Tomasard and Verasen have the same two parents.",
+    "Verasen has exactly 1 child in this list.",
+    "Biancako is a grandparent of Delphineard.",
+    "Olgako has no children in this list.",
+    "Antonus and Hugo share at least one parent.",
+    "Darioia is a parent of Cora or of Tomasard.",
+    "Darioia is a parent of Freyaia or of Verasen.",
+    "Ingridia and Olgaard have the same two parents.",
+    "Tomasard has exactly 3 children in this list.",
+    "Brunoel has exactly 3 children in this list.",
+    "Freyaette is a parent of Felixko or of Ivansen.",
+    "Nilsel is a parent of Gustavko or of Hugo.",
+    "Biancako has exactly 4 children in this list.",
+    "Brunoel and Ingridia have the same two parents.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Cyrusard has exactly 1 child in this list.",
+    "Sofiael and Verasen have the same two parents.",
+    "Ivansen has exactly 4 children in this list.",
+    "Nadiasen is a parent of Hugo or of Sofiael.",
+    "Olgaard is an aunt or uncle of Arlous.",
+    "Brunoel is a parent of Delphineia or of Freyaette.",
+    "Ingridia is a parent of Freyaia or of Delphineia.",
+    "Olgaard is an aunt or uncle of Cora.",
+    "Brunoel is NOT a parent of Cora.",
+    "Petraia is a parent of Delphineard or of Halimael."
+  ],
+  "clues_structured": [
+    [
+      "auncle",
+      "Felixko",
+      "Gustavko"
+    ],
+    [
+      "or_parent",
+      "Petraia",
+      "Arlous",
+      "Hugoko"
+    ],
+    [
+      "n_children",
+      "Hugoina",
+      2
+    ],
+    [
+      "n_children",
+      "Biancaia",
+      3
+    ],
+    [
+      "or_parent",
+      "Olgaard",
+      "Antonus",
+      "Sofiael"
+    ],
+    [
+      "or_parent",
+      "Petraia",
+      "Delphineia",
+      "Hugo"
+    ],
+    [
+      "auncle",
+      "Olgako",
+      "Delphineia"
+    ],
+    [
+      "sameparents",
+      "Tomasard",
+      "Verasen"
+    ],
+    [
+      "n_children",
+      "Verasen",
+      1
+    ],
+    [
+      "grand",
+      "Biancako",
+      "Delphineard"
+    ],
+    [
+      "childless",
+      "Olgako"
+    ],
+    [
+      "sibling",
+      "Antonus",
+      "Hugo"
+    ],
+    [
+      "or_parent",
+      "Darioia",
+      "Cora",
+      "Tomasard"
+    ],
+    [
+      "or_parent",
+      "Darioia",
+      "Freyaia",
+      "Verasen"
+    ],
+    [
+      "sameparents",
+      "Ingridia",
+      "Olgaard"
+    ],
+    [
+      "n_children",
+      "Tomasard",
+      3
+    ],
+    [
+      "n_children",
+      "Brunoel",
+      3
+    ],
+    [
+      "or_parent",
+      "Freyaette",
+      "Felixko",
+      "Ivansen"
+    ],
+    [
+      "or_parent",
+      "Nilsel",
+      "Gustavko",
+      "Hugo"
+    ],
+    [
+      "n_children",
+      "Biancako",
+      4
+    ],
+    [
+      "sameparents",
+      "Brunoel",
+      "Ingridia"
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "n_children",
+      "Cyrusard",
+      1
+    ],
+    [
+      "sameparents",
+      "Sofiael",
+      "Verasen"
+    ],
+    [
+      "n_children",
+      "Ivansen",
+      4
+    ],
+    [
+      "or_parent",
+      "Nadiasen",
+      "Hugo",
+      "Sofiael"
+    ],
+    [
+      "auncle",
+      "Olgaard",
+      "Arlous"
+    ],
+    [
+      "or_parent",
+      "Brunoel",
+      "Delphineia",
+      "Freyaette"
+    ],
+    [
+      "or_parent",
+      "Ingridia",
+      "Freyaia",
+      "Delphineia"
+    ],
+    [
+      "auncle",
+      "Olgaard",
+      "Cora"
+    ],
+    [
+      "notparent",
+      "Brunoel",
+      "Cora"
+    ],
+    [
+      "or_parent",
+      "Petraia",
+      "Delphineard",
+      "Halimael"
+    ]
+  ],
+  "truth": {
+    "Ivansen": [],
+    "Biancaia": [],
+    "Verasen": [
+      "Biancaia",
+      "Ivansen"
+    ],
+    "Nilsel": [],
+    "Tomasard": [
+      "Biancaia",
+      "Ivansen"
+    ],
+    "Biancako": [],
+    "Sofiael": [
+      "Biancaia",
+      "Ivansen"
+    ],
+    "Freyaette": [],
+    "Felixko": [
+      "Freyaette",
+      "Ivansen"
+    ],
+    "Gustavko": [
+      "Nilsel",
+      "Verasen"
+    ],
+    "Brunoel": [
+      "Biancako",
+      "Tomasard"
+    ],
+    "Petraia": [],
+    "Ingridia": [
+      "Biancako",
+      "Tomasard"
+    ],
+    "Darioia": [],
+    "Olgaard": [
+      "Biancako",
+      "Tomasard"
+    ],
+    "Hugoina": [],
+    "Cyrusard": [],
+    "Olgako": [
+      "Biancako",
+      "Cyrusard"
+    ],
+    "Delphineia": [
+      "Brunoel",
+      "Petraia"
+    ],
+    "Cyrusina": [],
+    "Arlous": [
+      "Brunoel",
+      "Petraia"
+    ],
+    "Halimael": [],
+    "Delphineard": [
+      "Brunoel",
+      "Petraia"
+    ],
+    "Svenia": [],
+    "Cora": [
+      "Darioia",
+      "Ingridia"
+    ],
+    "Viktorard": [],
+    "Freyaia": [
+      "Darioia",
+      "Ingridia"
+    ],
+    "Hugoko": [],
+    "Antonus": [
+      "Hugoina",
+      "Olgaard"
+    ],
+    "Nadiasen": [],
+    "Hugo": [
+      "Hugoina",
+      "Nadiasen"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (31): Antonus, Arlous, Biancaia, Biancako, Brunoel, Cora, Cyrusard, Cyrusina, Darioia, Delphineard, Delphineia, Felixko, Freyaette, Freyaia, Gustavko, Halimael, Hugo, Hugoina, Hugoko, Ingridia, Ivansen, Nadiasen, Nilsel, Olgaard, Olgako, Petraia, Sofiael, Svenia, Tomasard, Verasen, Viktorard.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Felixko is an aunt or uncle of Gustavko.\n  - Petraia is a parent of Arlous or of Hugoko.\n  - Hugoina has exactly 2 children in this list.\n  - Biancaia has exactly 3 children in this list.\n  - Olgaard is a parent of Antonus or of Sofiael.\n  - Petraia is a parent of Delphineia or of Hugo.\n  - Olgako is an aunt or uncle of Delphineia.\n  - Tomasard and Verasen have the same two parents.\n  - Verasen has exactly 1 child in this list.\n  - Biancako is a grandparent of Delphineard.\n  - Olgako has no children in this list.\n  - Antonus and Hugo share at least one parent.\n  - Darioia is a parent of Cora or of Tomasard.\n  - Darioia is a parent of Freyaia or of Verasen.\n  - Ingridia and Olgaard have the same two parents.\n  - Tomasard has exactly 3 children in this list.\n  - Brunoel has exactly 3 children in this list.\n  - Freyaette is a parent of Felixko or of Ivansen.\n  - Nilsel is a parent of Gustavko or of Hugo.\n  - Biancako has exactly 4 children in this list.\n  - Brunoel and Ingridia have the same two parents.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Cyrusard has exactly 1 child in this list.\n  - Sofiael and Verasen have the same two parents.\n  - Ivansen has exactly 4 children in this list.\n  - Nadiasen is a parent of Hugo or of Sofiael.\n  - Olgaard is an aunt or uncle of Arlous.\n  - Brunoel is a parent of Delphineia or of Freyaette.\n  - Ingridia is a parent of Freyaia or of Delphineia.\n  - Olgaard is an aunt or uncle of Cora.\n  - Brunoel is NOT a parent of Cora.\n  - Petraia is a parent of Delphineard or of Halimael.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 31,
+    "n_founders": 15,
+    "n_edges": 32,
+    "n_clues": 32,
+    "n_direct": 0,
+    "n_nonlocal": 10,
+    "n_indirect": 22
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T14:24:18.072093+00:00",
+  "instance_id": "gen4b3_s1144",
+  "instance_file": "instances\\gen4b3_s1144.json",
+  "run_index": 0,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "effort": "max",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 193.3,
+  "thinking_param": {
+    "thinking_budget": -1
+  },
+  "output_text": "Here's the reconstructed family tree in JSON format, based on logical deductions from the clues.\n\n```json\n{\n  \"parents\": {\n    \"Anoukina\": [\"Juno\", \"Darioina\"],\n    \"Anton\": [\"Darioel\", \"Ivanette\"],\n    \"Arloko\": [],\n    \"Brunoko\": [\"Arloko\", \"Olgaette\"],\n    \"Cyrus\": [],\n    \"Darioel\": [],\n    \"Darioina\": [\"Halima\", \"Elsaia\"],\n    \"Elsaia\": [],\n    \"Emilsen\": [\"Brunoko\", \"Halimaov\"],\n    \"Felixko\": [],\n    \"Felixov\": [\"Felixko\", \"Marcoko\"],\n    \"Freyako\": [\"Verasen\", \"Gretaus\"],\n    \"Gretaus\": [],\n    \"Halima\": [],\n    \"Halimaette\": [\"Darioel\", \"Ivanette\"],\n    \"Halimaov\": [],\n    \"Hugous\": [\"Brunoko\", \"Halimaov\"],\n    \"Ingridus\": [\"Arloko\", \"Olgaette\"],\n    \"Ivanette\": [],\n    \"Juno\": [\"Freyako\", \"Cyrus\"],\n    \"Luciaette\": [\"Freyako\", \"Marcoko\"],\n    \"Marcoko\": [],\n    \"Mirael\": [\"Ingridus\", \"Freyako\"],\n    \"Nilsette\": [],\n    \"Olgaette\": [],\n    \"Otto\": [],\n    \"Ottoina\": [\"Mirael\", \"Otto\"],\n    \"Ottoov\": [\"Mirael\", \"Tomasov\"],\n    \"Tomasov\": [\"Brunoko\", \"Halimaov\"],\n    \"Verasen\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 723,
+    "output_tokens": 383,
+    "reasoning_tokens": 44261
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 383,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 723,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 723
+      }
+    ],
+    "thoughts_token_count": 44261,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 45367,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Here's the reconstructed family tree in JSON format, based on logical deductions from the clues.\n\n```json\n{\n  \"parents\": {\n    \"Anoukina\": [\"Juno\", \"Darioina\"],\n    \"Anton\": [\"Darioel\", \"Ivanette\"],\n    \"Arloko\": [],\n    \"Brunoko\": [\"Arloko\", \"Olgaette\"],\n    \"Cyrus\": [],\n    \"Darioel\": [],\n    \"Darioina\": [\"Halima\", \"Elsaia\"],\n    \"Elsaia\": [],\n    \"Emilsen\": [\"Brunoko\", \"Halimaov\"],\n    \"Felixko\": [],\n    \"Felixov\": [\"Felixko\", \"Marcoko\"],\n    \"Freyako\": [\"Verasen\", \"Gretaus\"],\n    \"Gretaus\": [],\n    \"Halima\": [],\n    \"Halimaette\": [\"Darioel\", \"Ivanette\"],\n    \"Halimaov\": [],\n    \"Hugous\": [\"Brunoko\", \"Halimaov\"],\n    \"Ingridus\": [\"Arloko\", \"Olgaette\"],\n    \"Ivanette\": [],\n    \"Juno\": [\"Freyako\", \"Cyrus\"],\n    \"Luciaette\": [\"Freyako\", \"Marcoko\"],\n    \"Marcoko\": [],\n    \"Mirael\": [\"Ingridus\", \"Freyako\"],\n    \"Nilsette\": [],\n    \"Olgaette\": [],\n    \"Otto\": [],\n    \"Ottoina\": [\"Mirael\", \"Otto\"],\n    \"Ottoov\": [\"Mirael\", \"Tomasov\"],\n    \"Tomasov\": [\"Brunoko\", \"Halimaov\"],\n    \"Verasen\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": null,
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-2.5-flash",
+  "request_id": "EmpnatTFDdS1kdUPpdWU2AQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.233,
+    "correct": 7,
+    "missing": 23,
+    "wrong": 25,
+    "total": 30,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Otto 3"
+  },
+  "batch_id": "20260727_135610",
+  "tag": "gen25"
+}

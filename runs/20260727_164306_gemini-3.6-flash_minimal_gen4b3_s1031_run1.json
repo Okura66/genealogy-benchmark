@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:14.709302+00:00",
+  "instance_id": "gen4b3_s1031",
+  "instance_file": "instances\\gen4b3_s1031.json",
+  "run_index": 1,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 3.0,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anoukette\": [\n      \"Halimaina\",\n      \"Petraette\"\n    ],\n    \"Antonia\": [],\n    \"Arlo\": [],\n    \"Arloard\": [\n      \"Anouk\",\n      \"Arlo\"\n    ],\n    \"Biancaov\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Biancaus\": [\n      \"Antonia\",\n      \"Ottous\"\n    ],\n    \"Coraov\": [\n      \"Biancaus\",\n      \"Ivanus\"\n    ],\n    \"Cyrus\": [\n      \"Arlo\",\n      \"Nadiaette\"\n    ],\n    \"Delphineina\": [\n      \"Arlo\",\n      \"Halimaina\"\n    ],\n    \"Freyaus\": [\n      \"Ivanus\",\n      \"Nora\"\n    ],\n    \"Halimaina\": [],\n    \"Ingridia\": [],\n    \"Ingridko\": [\n      \"Ingridia\",\n      \"Piotr\"\n    ],\n    \"Ingridsen\": [\n      \"Ingridia\",\n      \"Ottous\"\n    ],\n    \"Irisia\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Ivanus\": [],\n    \"Karlette\": [\n      \"Halimaina\",\n      \"Petraette\"\n    ],\n    \"Lenaov\": [\n      \"Ingridia\",\n      \"Petraette\"\n    ],\n    \"Nadiaette\": [\n      \"Antonia\",\n      \"Ottous\"\n    ],\n    \"Nilsette\": [\n      \"Arlo\",\n      \"Nadiaette\"\n    ],\n    \"Nora\": [],\n    \"Ottoette\": [],\n    \"Ottoia\": [\n      \"Ivanus\",\n      \"Nora\"\n    ],\n    \"Ottoina\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Ottous\": [],\n    \"Petraette\": [],\n    \"Piotr\": [\n      \"Ottoette\",\n      \"Petraette\"\n    ],\n    \"Rafaelina\": [\n      \"Nadiaette\",\n      \"Ottoette\"\n    ],\n    \"Viktorina\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 722,
+    "output_tokens": 538,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 538,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 722,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 722
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1260,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anoukette\": [\n      \"Halimaina\",\n      \"Petraette\"\n    ],\n    \"Antonia\": [],\n    \"Arlo\": [],\n    \"Arloard\": [\n      \"Anouk\",\n      \"Arlo\"\n    ],\n    \"Biancaov\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Biancaus\": [\n      \"Antonia\",\n      \"Ottous\"\n    ],\n    \"Coraov\": [\n      \"Biancaus\",\n      \"Ivanus\"\n    ],\n    \"Cyrus\": [\n      \"Arlo\",\n      \"Nadiaette\"\n    ],\n    \"Delphineina\": [\n      \"Arlo\",\n      \"Halimaina\"\n    ],\n    \"Freyaus\": [\n      \"Ivanus\",\n      \"Nora\"\n    ],\n    \"Halimaina\": [],\n    \"Ingridia\": [],\n    \"Ingridko\": [\n      \"Ingridia\",\n      \"Piotr\"\n    ],\n    \"Ingridsen\": [\n      \"Ingridia\",\n      \"Ottous\"\n    ],\n    \"Irisia\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Ivanus\": [],\n    \"Karlette\": [\n      \"Halimaina\",\n      \"Petraette\"\n    ],\n    \"Lenaov\": [\n      \"Ingridia\",\n      \"Petraette\"\n    ],\n    \"Nadiaette\": [\n      \"Antonia\",\n      \"Ottous\"\n    ],\n    \"Nilsette\": [\n      \"Arlo\",\n      \"Nadiaette\"\n    ],\n    \"Nora\": [],\n    \"Ottoette\": [],\n    \"Ottoia\": [\n      \"Ivanus\",\n      \"Nora\"\n    ],\n    \"Ottoina\": [\n      \"Karlette\",\n      \"Ottoette\"\n    ],\n    \"Ottous\": [],\n    \"Petraette\": [],\n    \"Piotr\": [\n      \"Ottoette\",\n      \"Petraette\"\n    ],\n    \"Rafaelina\": [\n      \"Nadiaette\",\n      \"Ottoette\"\n    ],\n    \"Viktorina\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x124\\n2\\x01\\x11M2\\x0f\\xb8\\xe4l\\x84\\x04\\xa9\\xf7\\xb9f=~?\\xb6\\x8cC\\x08\\x0b_e&P\\xb7@\\xdc\\x8a\\x1f\\xfe\\x1b\\xc0f&_\\xc7\\xe9\\x00\\xde\\x1e\\x16\\x8eG\\xc4\\xd5\\xf4\\x84\\xff'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "oopnasyMNbn4nsEP2_DiwAQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.382,
+    "correct": 13,
+    "missing": 21,
+    "wrong": 25,
+    "total": 34,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Halimaina 2"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

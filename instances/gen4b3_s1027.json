@@ -1,0 +1,324 @@
+{
+  "id": "gen4b3_s1027",
+  "created": "2026-07-27T10:43:35.354563+00:00",
+  "generator": {
+    "seed": 1027,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 250,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anouk",
+    "Anouksen",
+    "Brunoia",
+    "Coraina",
+    "Darious",
+    "Delphinesen",
+    "Freyaina",
+    "Freyaus",
+    "Gretako",
+    "Iris",
+    "Karl",
+    "Lena",
+    "Luciaard",
+    "Marco",
+    "Marcoina",
+    "Marcoko",
+    "Nilsko",
+    "Noraard",
+    "Norako",
+    "Noraov",
+    "Olgaia",
+    "Ottosen",
+    "Petrasen",
+    "Rafaelov",
+    "Sofiael",
+    "Sven",
+    "Svensen",
+    "Viktoria",
+    "Viktorko"
+  ],
+  "clues_text": [
+    "Anouksen has exactly 3 children in this list.",
+    "Freyaina and Noraard have the same two parents.",
+    "Brunoia has no children in this list.",
+    "Ottosen has exactly 2 children in this list.",
+    "Anouk is a grandparent of Sofiael.",
+    "Norako is a parent of Delphinesen or of Viktorko.",
+    "Brunoia and Sven share exactly one parent (half-siblings).",
+    "Coraina and Sofiael have the same two parents.",
+    "Iris and Noraov have the same two parents.",
+    "Iris has exactly 1 child in this list.",
+    "Luciaard and Sofiael have the same two parents.",
+    "Petrasen is a parent of Coraina or of Noraov.",
+    "Marco is a grandparent of Freyaina.",
+    "Brunoia and Viktoria share at least one parent.",
+    "Rafaelov has exactly 3 children in this list.",
+    "Svensen is a grandparent of Karl.",
+    "Svensen is an aunt or uncle of Gretako.",
+    "Gretako has exactly 4 children in this list.",
+    "Delphinesen and Gretako share exactly one parent (half-siblings).",
+    "Olgaia and Sven share exactly one parent (half-siblings).",
+    "Viktoria has no children in this list.",
+    "Freyaina has exactly 1 child in this list.",
+    "Ottosen is a grandparent of Sven.",
+    "Anouksen is a grandparent of Gretako.",
+    "Marcoko has exactly 3 children in this list.",
+    "Nilsko has exactly 1 child in this list.",
+    "Anouksen is a grandparent of Freyaina.",
+    "Viktorko is a parent of Karl or of Noraard.",
+    "Marco is a parent of Iris or of Marcoko.",
+    "Exactly 13 of the people listed have no parents in this list.",
+    "Marcoko and Noraard have the same two parents."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Anouksen",
+      3
+    ],
+    [
+      "sameparents",
+      "Freyaina",
+      "Noraard"
+    ],
+    [
+      "childless",
+      "Brunoia"
+    ],
+    [
+      "n_children",
+      "Ottosen",
+      2
+    ],
+    [
+      "grand",
+      "Anouk",
+      "Sofiael"
+    ],
+    [
+      "or_parent",
+      "Norako",
+      "Delphinesen",
+      "Viktorko"
+    ],
+    [
+      "halfsib",
+      "Brunoia",
+      "Sven"
+    ],
+    [
+      "sameparents",
+      "Coraina",
+      "Sofiael"
+    ],
+    [
+      "sameparents",
+      "Iris",
+      "Noraov"
+    ],
+    [
+      "n_children",
+      "Iris",
+      1
+    ],
+    [
+      "sameparents",
+      "Luciaard",
+      "Sofiael"
+    ],
+    [
+      "or_parent",
+      "Petrasen",
+      "Coraina",
+      "Noraov"
+    ],
+    [
+      "grand",
+      "Marco",
+      "Freyaina"
+    ],
+    [
+      "sibling",
+      "Brunoia",
+      "Viktoria"
+    ],
+    [
+      "n_children",
+      "Rafaelov",
+      3
+    ],
+    [
+      "grand",
+      "Svensen",
+      "Karl"
+    ],
+    [
+      "auncle",
+      "Svensen",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Gretako",
+      4
+    ],
+    [
+      "halfsib",
+      "Delphinesen",
+      "Gretako"
+    ],
+    [
+      "halfsib",
+      "Olgaia",
+      "Sven"
+    ],
+    [
+      "childless",
+      "Viktoria"
+    ],
+    [
+      "n_children",
+      "Freyaina",
+      1
+    ],
+    [
+      "grand",
+      "Ottosen",
+      "Sven"
+    ],
+    [
+      "grand",
+      "Anouksen",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Marcoko",
+      3
+    ],
+    [
+      "n_children",
+      "Nilsko",
+      1
+    ],
+    [
+      "grand",
+      "Anouksen",
+      "Freyaina"
+    ],
+    [
+      "or_parent",
+      "Viktorko",
+      "Karl",
+      "Noraard"
+    ],
+    [
+      "or_parent",
+      "Marco",
+      "Iris",
+      "Marcoko"
+    ],
+    [
+      "n_founders",
+      13
+    ],
+    [
+      "sameparents",
+      "Marcoko",
+      "Noraard"
+    ]
+  ],
+  "truth": {
+    "Marco": [],
+    "Anouksen": [],
+    "Noraov": [
+      "Anouksen",
+      "Marco"
+    ],
+    "Svensen": [
+      "Anouksen",
+      "Marco"
+    ],
+    "Anouk": [],
+    "Iris": [
+      "Anouksen",
+      "Marco"
+    ],
+    "Ottosen": [],
+    "Noraard": [
+      "Anouk",
+      "Svensen"
+    ],
+    "Freyaina": [
+      "Anouk",
+      "Svensen"
+    ],
+    "Viktorko": [],
+    "Marcoko": [
+      "Anouk",
+      "Svensen"
+    ],
+    "Petrasen": [],
+    "Gretako": [
+      "Iris",
+      "Ottosen"
+    ],
+    "Rafaelov": [],
+    "Norako": [],
+    "Delphinesen": [
+      "Norako",
+      "Ottosen"
+    ],
+    "Karl": [
+      "Freyaina",
+      "Viktorko"
+    ],
+    "Lena": [],
+    "Luciaard": [
+      "Marcoko",
+      "Petrasen"
+    ],
+    "Darious": [],
+    "Coraina": [
+      "Marcoko",
+      "Petrasen"
+    ],
+    "Sofiael": [
+      "Marcoko",
+      "Petrasen"
+    ],
+    "Viktoria": [
+      "Gretako",
+      "Rafaelov"
+    ],
+    "Freyaus": [],
+    "Olgaia": [
+      "Gretako",
+      "Rafaelov"
+    ],
+    "Marcoina": [],
+    "Brunoia": [
+      "Gretako",
+      "Rafaelov"
+    ],
+    "Nilsko": [],
+    "Sven": [
+      "Gretako",
+      "Nilsko"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (29): Anouk, Anouksen, Brunoia, Coraina, Darious, Delphinesen, Freyaina, Freyaus, Gretako, Iris, Karl, Lena, Luciaard, Marco, Marcoina, Marcoko, Nilsko, Noraard, Norako, Noraov, Olgaia, Ottosen, Petrasen, Rafaelov, Sofiael, Sven, Svensen, Viktoria, Viktorko.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Anouksen has exactly 3 children in this list.\n  - Freyaina and Noraard have the same two parents.\n  - Brunoia has no children in this list.\n  - Ottosen has exactly 2 children in this list.\n  - Anouk is a grandparent of Sofiael.\n  - Norako is a parent of Delphinesen or of Viktorko.\n  - Brunoia and Sven share exactly one parent (half-siblings).\n  - Coraina and Sofiael have the same two parents.\n  - Iris and Noraov have the same two parents.\n  - Iris has exactly 1 child in this list.\n  - Luciaard and Sofiael have the same two parents.\n  - Petrasen is a parent of Coraina or of Noraov.\n  - Marco is a grandparent of Freyaina.\n  - Brunoia and Viktoria share at least one parent.\n  - Rafaelov has exactly 3 children in this list.\n  - Svensen is a grandparent of Karl.\n  - Svensen is an aunt or uncle of Gretako.\n  - Gretako has exactly 4 children in this list.\n  - Delphinesen and Gretako share exactly one parent (half-siblings).\n  - Olgaia and Sven share exactly one parent (half-siblings).\n  - Viktoria has no children in this list.\n  - Freyaina has exactly 1 child in this list.\n  - Ottosen is a grandparent of Sven.\n  - Anouksen is a grandparent of Gretako.\n  - Marcoko has exactly 3 children in this list.\n  - Nilsko has exactly 1 child in this list.\n  - Anouksen is a grandparent of Freyaina.\n  - Viktorko is a parent of Karl or of Noraard.\n  - Marco is a parent of Iris or of Marcoko.\n  - Exactly 13 of the people listed have no parents in this list.\n  - Marcoko and Noraard have the same two parents.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 29,
+    "n_founders": 13,
+    "n_edges": 32,
+    "n_clues": 31,
+    "n_direct": 0,
+    "n_nonlocal": 11,
+    "n_indirect": 20
+  }
+}

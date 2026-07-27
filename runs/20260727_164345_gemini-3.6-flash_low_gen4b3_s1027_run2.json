@@ -1,0 +1,114 @@
+{
+  "timestamp": "2026-07-27T16:45:09.394001+00:00",
+  "instance_id": "gen4b3_s1027",
+  "instance_file": "instances\\gen4b3_s1027.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "low",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 7.7,
+  "thinking_param": {
+    "thinking_level": "LOW"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anouksen\": [],\n    \"Brunoia\": [\n      \"Freyaus\",\n      \"Rafaelov\"\n    ],\n    \"Coraina\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Darious\": [],\n    \"Delphinesen\": [\n      \"Anouksen\",\n      \"Lena\"\n    ],\n    \"Freyaina\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Freyaus\": [],\n    \"Gretako\": [\n      \"Anouksen\",\n      \"Lena\"\n    ],\n    \"Iris\": [\n      \"Darious\",\n      \"Marco\"\n    ],\n    \"Karl\": [\n      \"Marcoina\",\n      \"Viktorko\"\n    ],\n    \"Lena\": [],\n    \"Luciaard\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Marco\": [],\n    \"Marcoina\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Marcoko\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Nilsko\": [],\n    \"Noraard\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Norako\": [],\n    \"Noraov\": [\n      \"Darious\",\n      \"Marco\"\n    ],\n    \"Olgaia\": [\n      \"Freyaus\",\n      \"Nilsko\"\n    ],\n    \"Ottosen\": [],\n    \"Petrasen\": [],\n    \"Rafaelov\": [],\n    \"Sofiael\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Sven\": [\n      \"Rafaelov\",\n      \"Svensen\"\n    ],\n    \"Svensen\": [],\n    \"Viktoria\": [\n      \"Svensen\",\n      \"Viktorko\"\n    ],\n    \"Viktorko\": [\n      \"Gretako\",\n      \"Norako\"\n    ]\n  }\n}\n```",
+  "reasoning_text": "**Reconstructing the Family Tree: A Systematic Approach**\n\nAlright, let's dive into this family tree puzzle. I see we have 29 individuals and several clues to untangle their relationships. My first instinct is always to break it down and organize the information.\n\nFirst, I'll group the siblings based on the clues about shared parents. That gives us these sibling sets: {Freyaina, Noraard, Marcoko}, {Coraina, Sofiael, Luciaard}, and {Iris, Noraov}. That's a good starting point.\n\nNow for the clues that reveal parent-child relationships. The clues \"Anouksen is a grandparent of Freyaina\" and \"Marco is a grandparent of Freyaina\" are critical. Since Freyaina, Noraard, and Marcoko are siblings, they must share parents, call them P1 and P2. We know one of P1's parents is Anouksen, and one of P2's parents is Marco. So far so good.\n\nNow, let's use the additional clues about how many children each individual has in the list. \"Marcoko has exactly 3 children,\" \"Freyaina has exactly 1 child,\" and the siblings {Freyaina, Noraard, Marcoko} share the same parents, X and Y. Now to figure out who X and Y are. \"Marco is a parent of Iris or of Marcoko.\" If Marco were a parent of Marcoko, that would make Marco a *parent* of Freyaina, but the clue says Marco is a *grandparent*. Thus, Marco is *not* a parent of Marcoko. Therefore, Marco must be a parent of Iris. So {Iris, Noraov} are children of Marco.\n\nSince \"Marco is a grandparent of Freyaina\", one of the children of Marco, namely, Iris or Noraov, must be a parent of Freyaina. However, it also states that \"Iris has exactly 1 child in this list\". This implies that one of Iris or Noraov is a parent of Freyaina, Noraard, and Marcoko.\n\nNext, I need to consider \"Anouksen is a grandparent of Gretako\" and \"Anouksen has exactly 3 children\". I need to keep track of this.\n\nThis is where I'll need to go through the clues systematically, keeping track of all the derived relationships to build the full picture. Let's see if we can resolve the full tree.\n\n\n",
+  "usage": {
+    "input_tokens": 661,
+    "output_tokens": 499,
+    "reasoning_tokens": 761
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 499,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 661,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 661
+      }
+    ],
+    "thoughts_token_count": 761,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1921,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "**Reconstructing the Family Tree: A Systematic Approach**\n\nAlright, let's dive into this family tree puzzle. I see we have 29 individuals and several clues to untangle their relationships. My first instinct is always to break it down and organize the information.\n\nFirst, I'll group the siblings based on the clues about shared parents. That gives us these sibling sets: {Freyaina, Noraard, Marcoko}, {Coraina, Sofiael, Luciaard}, and {Iris, Noraov}. That's a good starting point.\n\nNow for the clues that reveal parent-child relationships. The clues \"Anouksen is a grandparent of Freyaina\" and \"Marco is a grandparent of Freyaina\" are critical. Since Freyaina, Noraard, and Marcoko are siblings, they must share parents, call them P1 and P2. We know one of P1's parents is Anouksen, and one of P2's parents is Marco. So far so good.\n\nNow, let's use the additional clues about how many children each individual has in the list. \"Marcoko has exactly 3 children,\" \"Freyaina has exactly 1 child,\" and the siblings {Freyaina, Noraard, Marcoko} share the same parents, X and Y. Now to figure out who X and Y are. \"Marco is a parent of Iris or of Marcoko.\" If Marco were a parent of Marcoko, that would make Marco a *parent* of Freyaina, but the clue says Marco is a *grandparent*. Thus, Marco is *not* a parent of Marcoko. Therefore, Marco must be a parent of Iris. So {Iris, Noraov} are children of Marco.\n\nSince \"Marco is a grandparent of Freyaina\", one of the children of Marco, namely, Iris or Noraov, must be a parent of Freyaina. However, it also states that \"Iris has exactly 1 child in this list\". This implies that one of Iris or Noraov is a parent of Freyaina, Noraard, and Marcoko.\n\nNext, I need to consider \"Anouksen is a grandparent of Gretako\" and \"Anouksen has exactly 3 children\". I need to keep track of this.\n\nThis is where I'll need to go through the clues systematically, keeping track of all the derived relationships to build the full picture. Let's see if we can resolve the full tree.\n\n\n",
+            "thought": true,
+            "thought_signature": null,
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          },
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anouksen\": [],\n    \"Brunoia\": [\n      \"Freyaus\",\n      \"Rafaelov\"\n    ],\n    \"Coraina\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Darious\": [],\n    \"Delphinesen\": [\n      \"Anouksen\",\n      \"Lena\"\n    ],\n    \"Freyaina\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Freyaus\": [],\n    \"Gretako\": [\n      \"Anouksen\",\n      \"Lena\"\n    ],\n    \"Iris\": [\n      \"Darious\",\n      \"Marco\"\n    ],\n    \"Karl\": [\n      \"Marcoina\",\n      \"Viktorko\"\n    ],\n    \"Lena\": [],\n    \"Luciaard\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Marco\": [],\n    \"Marcoina\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Marcoko\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Nilsko\": [],\n    \"Noraard\": [\n      \"Anouksen\",\n      \"Iris\"\n    ],\n    \"Norako\": [],\n    \"Noraov\": [\n      \"Darious\",\n      \"Marco\"\n    ],\n    \"Olgaia\": [\n      \"Freyaus\",\n      \"Nilsko\"\n    ],\n    \"Ottosen\": [],\n    \"Petrasen\": [],\n    \"Rafaelov\": [],\n    \"Sofiael\": [\n      \"Freyaina\",\n      \"Petrasen\"\n    ],\n    \"Sven\": [\n      \"Rafaelov\",\n      \"Svensen\"\n    ],\n    \"Svensen\": [],\n    \"Viktoria\": [\n      \"Svensen\",\n      \"Viktorko\"\n    ],\n    \"Viktorko\": [\n      \"Gretako\",\n      \"Norako\"\n    ]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x12\\xe6\\x14\\n\\xe3\\x14\\x01\\x11M2\\x0f\\xccn\\xe2\\xf3\\xc7yp/u\\xcfz\\xa5Y\\\\9\\x03,\\xdd\\x005\\x8e\\xd9\\xaf\\xa3B\\x0bi\\x92\\xf6YV}k/\\x8507D\\xcc\\xa0o\\xeb\\xed\\x7f\\xc6G \\x062S\\x88\\x00\\xce6\\x02MT\\x02\\x85\\xdd\\xe4\\xd9\\xd4ZB/\\r$>S\\xf9\\xcf&\\x8e;e\\x05\\x1a\\x13\\x9a\\xcb\\x95\\xf1\\'}\\xa1~\\xd1\\xe2\\xb7\\x07[\\xea\\x9a\"w\\xfd[\\xc3a\\x02\\xfc\\xea\\xc7\\x8d^\\xbc\\x13\\x87\\xde2(\\x7f\\x95\\xde~\\x01\\x11\\xaf\\xbd\\x7f\\xc2\\xfbP\\xcd\\x96I\\xdc%bZ\\x86V\\x05(hx\\x9c\\xb8\\x93\\x0e;\\xe4\\x89|\\xa4`(\\xa2\\x17\\x83NuO\\xdbA\\xe4\\xb9\\xea6\\xd3\\xf1\\xd3\\xc5\\x14pVT\\xc5\\xb4\\xdf8x!\\x1c\\xe6\\x14\\xb3F\\n\\xd6\\x0c\\x87\\x83<$\\xbf\\xed\\x9b\"\\x01-\\xa0A\\x80\\x93#\\xb6rt\\x8c\\xab\\xafAW\\x0e\\xd4\\xebW\\xd6B0\\x020^\\xc4W\\xa4NTDo\\xba_\\'O\\r}\\xfeQz\\xc7\\xdb,\\xecO@\\xdav:L|r\\n\\xe0,\\xa1\\x0ecX9\\x80\\xa2\\x87\\x9d\\xb8^^)\\xc9;\\xfd\\xe1R\\xe6\\xc4\\xd8\\n\\xaa\\x85{\\x11g<PK\\xf0\\xdcv\\xe4\\x82\\xc6iK\\xe2\\xebD&#\\xbd\\xa7JJe\\xc1\\xfa\\xa9:\\x9dcA\\xdd\\x02\\xb8\\xd7\\xc9\\xf6K\\x13\\xa2o\\x10\\'\\xa6\\xbb\\xde\\xa5\\xe48\\xe8\\xb6\\xb4\\x93\\xcb\\xeb\\x8f>\\xeaS\\xcf\\x9a\\t\\x9e\\xe1\\xa6\\x0bX\\xaf\\\\\\xd1\\xf2\\x19W\\xd6\\x10\\x9e\\xd6\\xd53\\x89w\\x7f%;\\xfe\\x994\\xa6\\x05\\x9f\\x94\\x0e\\x02\\x1f\\xa5\\x1b22\\x19\\xcd\\x02\\xcdg\\xff\\x04\\x17\\xfac\\xa9\\xe2\\\\T\\x90?\"\\xc7apx\\xa1\\xc2\\xde\\xab\\x8d\\xd8~v\\xe7`\\xdf\\x1bP\\x01\\x06\\xf18j(\\xef\\xcaQF\\xcd^\\xce}\\xc1\\x19/\\x8be\\x1e8<FY\\xd8\\x8a\\xf5\\x8cZ\\xf7XR>\\xe0)\\xc6\\x0b-\\xe1\\xf7\\xafa\\x1fa\\xba\\x07\\x05\\xe0\\xd7d\\xd4\\xe5\\xf1\\x96\\xfc\\xcb+\\x11)&\\xf6\\x0f\\xc2\\x80\\xbb?\\xe2\\xcf\\xdc\\xa5iX>(\\xb6\\x8c\\xa6oE\\x02\\x7f\\x9b\\x9a\\x83\\xabe\\x85\\xfe\\xa8.\\x9d\\x83>\\xd4/~\\xfa\\xd0\\xca~\\x07\\xad\\x13<B\\x95\\x95\\xfd\\xb8\\xe4\\xb1\\xde\\xa1by\\xc0o-\\x849\\xf9\\xc1\\x85<\\x8d\\x06\\x1a>/O\\x922P\\x07\\x9eK\\xb8\\x14\\xe0\\xd4\\x96\\xa4\\xa43M\\x07\\x01h\\xdf\\xc7#\\x89\\x1c\\xd6h\\xb8&&\\x9d\\xd7j5\\xbf\\xcf\"\\xcd\\xb1\\xa4<z\\x13\\xe5\\x16B\\n!\\xbc\\xdf\\x9b\\\\\\xf1\\xfa\\xd1&<6\\xd4\\x81\\x80\\x82z.&)26\\n\\xc2i\\\\\\x17$@y\\x97!\\\\\\xf0|a\\xb8\\xb1Q\\x01\\xe0{\"\\xf0O\\xfe\\xe2\\xb8\\x86V\\xef\\x993u\\xdeMw\\xcd\\xb9|\\x8a\\xbd\\x87\\xedh\\xad\\x9c\\x98)]\\xa1\\xb4\\x8e\\x0eo\\x8fq\\x88\\xb9\\xd5\\x88\\xd7o\\xbd\\xb2~\\x99\\xf3^m\\x90\\x8a0\\x12%\\xcf\\x1c]\\xab\\x83\\xba\\xc1d\\xde\\xd7\\xabb:N\\xab\\xc2\\xe7\\xdf\\xe5f1\\x9b\\x14Q%\\x8f\\x94~\\xbf2\\xa2\"0\\xee\\xd1\\x90\\xd2 ^\\x88\\x16\\x99ND\\xf5\\xbc\\xbf\\x9dE-x\\xfaA\\xbbo\\xe0\\xb0Y\\xc8\\xf6\\x93,\\x8e\\xd4\\xc3\\x99\\x039\\xbe\\xd4\\n\\xf1_\\xcd\\xc1\\xf8qH\\xecN\\x81}\\x06\\x90\\xf8\\xb9\\x1f\\xa7\\x94Qr]\\xb4E\\xben\\xc6\\x16\\x85\\xd1\\x85;LN\\x81\\xdf$\\xb6\\xb2T?{\\x1e\\xd0\\x07\\xc7\\xf2\\xae:El\\x85=\\xe9\\x9c\\'t|\\x04D\\xdf\\xd9\\xf2G\\x11%T\\xd7\\xca\\x10Jh\\xec\\xcd\\x93Wai\\xa5\\xfb\\x8c\\xc3)2\\x85yk$\\xd1n\\xe1\\xc2=_bP\\xbe<\\xad\\xeeR\\xf8\\x16\\xeb\\xd9\\xcd\\xcb)\\xd4\\xcc\\xbd\\x89\\xa10s \\n\\x02X\\xd4(\\x1d\\xb89hv\\x8a\\x02[I\\xdd\\x99\\xca\\xab%\\xab\\xec\\xc3\\xe5f\\x99x\\xdcyd\\x1e\\x98\\xf7p\\xf7\\xbau!\\xea\\x1e\\xb0\\x8abA\\xc1\\xf3F\\xf9\\x97\\xc1\\xc2!P\\xf0\\x0e\\xba\\xa3\\xe1*iU\\xd1\\xd9-\\xf4V\\x08A9\\x01c\\xed\\x81\\xd5\\x13\\x91\\\\n\\xa70\\xf5\\xa0-\\x18\\xb8\\nN\\x86Ea\\x14\\xd2\\x0b\\xd8Dz\\r\\x0c\\xca\\xa37\\x04\\xc7U\\x97\\xbc\\xa1[\\xc5\\x82\\x0b\\xe6\\xfc\\x1b\\x06\\xea\\x95\\x08,\\x0b\\x18\\xaaC3#\\x07\"\\xd8\\xdb\\xb5U\\x1c\\xa5\\x9e#x\\x0eA \\xe1\\xcfz\\x80\\x1b?\\xeb\\xe3b\\x9dC\\xa4\\xc5\\x90\\xa4\\x83]\\x91|\\x8f\\x1a(%\\xbf\\xbbH\\t\\x04\\xb5OdJ$_\\x82\\xbd\\xc8IJ\\xbdj\\xff)t\\xecc\\x00\\x8a\\x16\"\\x91$\\xe3lE\\xcc1g\\xfb\\xb6j\\xcf\\xd2YY^,\\x0c\\xddNr\\xae\\xe6@\\xc2\\x8f\\xb6\\xd0F\\x9c\\x9e\\xa5p\\x8d\\x9e\\x04Z\\x9b\\xc4U\\xe9\\xc7\\x88\\x81\\xb1\\x93\\xa7\\x91i\\xc3\\xbf\\xa5a_C\\xfc\\xaeP\\xdc\\xd6\\xab>\\xa7\\x11\\xe3\\xf4\\xdf\\xb9\\xd2\\xb0\\xa1\\xfc(\\xef\\xbd[\\xa8\\xc8\\xbc\\xcc\\x0e\\xb2P\\\\\\xc5\\r\\xb9\\xe2!\\x89\\x8f\\xc9_6x9\\x90\\xcc_\\x95\\x85\\x17s\\x12\\xbd\\x88\\xbey :\\x15\\x1e&:\\x82`\\xf3\\xba\\x1c\\xf9\\xa4\\xdb\\xe4~$2x1\\n\\x94\\xf9\\xc9\\xb4(\\xf0\\x96A\\x96\\xa0\\xd5\\x88B3f\\x06\\xc1\\xec\\x8a\\xd9;bYG\\xa5\\x01\\xea\\x18\\x8f\\x90\\x9c\\xdd\\xf1\\xf3\\xd2S\\xc6F\\xc7yD\\xeb\\xaf\\xa8)b\\xbf\\x0f\\xdc\\xd1\\xf1\\xb6k\\x14.%\\xf6\\x16\\xa1_\\xd03\\x0f3\\xe8\\x01\\xca\\xd6=7\\xa6\\xb5\\x13\\x90\\xea\\xb2YO\\xd8\\xa8\\x90\\xe3J.\\xd1\\xea\\xec\\xd1F\\x196Y\\x9f_F\\xac\\x98\\xa4S\\x90 \\xa6\\x06\\x02\\xabK\\xa1\\xa9KKw\\xd7\\xdf\\x03\\x92[\\'h\\xdb\\xc3\\x82\\xc2\\xffI\\x96\\xb2\\xb2Z\\xf8\\xe6\\xebcN|\\xc2\\x83\\x14\\x8d\\xfd\\xf6c\\x11\\xe2\\x18w\\x0f7\\x14~\\xc3u\\xe37\\xf4Pi\\xcd\\xefyf\\xbb\\xf2\\x95\\x9d\\xf4K\\xe4\\x90\\x1c\\xd1\\xf1\\xd1N\\xd7\\xd5|\\x11}\\x08E\\x14\\xbe\\x18\\xb7\\xae$\\xc3\\xa6\\xe1\\xc47Pc\\xd2\\x88:\\xf6\\x07\\x1f\\xee\\x1b\\t6}\\xffM#E>\\xa9l\\xd70\\xd7\\xbeH\\xccp\\r{i\\xa6\\xffYi\\xf6\\xfd\\x80\\xcb\\x16\\x8dc\\xa3M\\xf9Z\\xd9\\xf9q\\xeb\\x97<&\\x1f\\r.\\xbd!a\\xaft\\x88\\xf1\\xb7B\\x92g\\x8c\\xe1\\x8a\\x10\\x94G\\xed^\\xc6\\x03\\xdb\\xb9\\xafG9\\x1d\\x8b\\xe7[\\x06h\\x85\\x88\\xab\\x97\\x0b\\xc4\\xd8\\xcb\\x0e\\xa2\\xf6B\\x1f%-0T\\x8b$\\x86\\xe7\\xa4\\xb8`]\\xc1\\x9d\\xd2\\xdf\\xa3W`\\x05*\\x97\\x1c\\xf6\\x98\\xfa\\xae`\\xe3Y\\x8f3\\x88\\xf3\\xaf4\\x13\\x95ks3\\x92\\x9dvV\\xd1\\xb5\\xab\\xbf\\x1d\\xa6.\\x9c+<\\xb5\\xc6\\x0b\\x85\\x84\\xf7`\\x95\\xec\\xd1\\x97\\xca\\x15\\xc0\\xebQ\\xd87~\\xbb\\x1f\\xfc\\xb8\\x8b\\x10Z\\x1cJ\\x94g\\xc8\\x81\\x9e\\xb1\\x04w\\x8f\\xef\\xee\\x8f-\\x1a\\xf2b!\\xfa\\xe4\\x1a\\x80N+/Q\\xc1\\xc2Q\\x03m`3\\x05~\\xee\\xf1\\xed\\xa2\\x15z\\xd9\\xda\\x1c\\xfe\\xcas\\x00\\xb7F\\xd6c\\xfd\\xc52;V\\x18-\\xd5\\x08H\\x8e\\xe5Uy\\xef\\x8f\\xec\\n\\x8d\\xe6\\x7f\\n31TV\\x98\\x0ci\\x00\\x90-\\xdbd\\';\\xde\\xe9\\x1b\\xae\\x11yu\\xf5U\\xf2\\x05\\xcf \\x13\\x1f\\xa1Dx\\xdaO\\xf8\\xc9\\x04\\xda\\x88\\xfe\\xc2<K\\xc9`I\"\\xf6\\xeb\\xa5\\xcd\\x0c\\x11/\\xc4\\xd8<\\xbb6\\xdd\\x1fh\\xc6@2~\\xae\\x17\\xdcE\\xa44\\x17\\x93R\\xdf\\xe3 iVO\\x0f\\x8d\\xd1f\\xebLn\\x14\\xb2I@n^\\x0e\\xeaX\\x97E\\x8e\\xf0\\xda\\x00d\\xa1\\x0b\\xd8F\\x1f\\xd8oi\\xc1X\\xd1>\\x0e\\xf8l\\xafl \\xcb\\'l\\x83n\\xc6*\\x0e\\x81\\xc6\\xe5\\xea\\x06\\xb6\\x975l~\\xd4D\\xf3\\xc7\\xa7\\x0b\\xf3\\xd3\\x01\\x9b\\xab\\xc4\\xe9\\x1b9\\xf9}\\x03\\x9cQ\\x90\"8\\x17\\xbfpU\\xf7l\\x8d6\\x9f\\xd06\\xdeH\\xc5I\\xab=\\x05>\\x8c\\xac\\xd0\\xfa\\x0f4\\xc9\\x18[P\\x17\\xfe*\\x1e\\xeb\\x9d\\x1d\\xb7\\xc3fD\\x8d\\xbe$\\xf5\\xb2R\\xfeC\\xc7\\xecI\\xef!5\\x0en\\xf1\\xf8&\\xdb\\x88P\\xe8\\xbb\\x9d=,#\\xbaDI\\xf3\\xb2\\\\\\x19\\x9e\\x9c\\x00T\\x18\\xe6\\xb6\\x95h^t\\xcd\\x00\\x83\\xf0:\\xfb\\xb1\\xf5\\xb9\\xa3R\\xa0/\\xfc$x\\'\\xf5\\xd6\\xafa\\x8f\\x8e\\x17z\\x90T\\x1fv\\xf2\\xa3\\xb0\\xa7q\\xfc?\\x98a;\\x81!\\x8a\\x1b\\\\\\xf9\\xa9\\xd0\\xa7\\x92\\xe7\\x7f\\x85%J\\x8bu2\\x99\\xa8L\\xe9\\x07\\'x\\xd8\\x10\\xd1\\x99\\x99\\x8d\\x0cZC\\xcaT9\\x8d\\x1a\\x9ccS\\xcf\\xe9\\xa64\\x8d\\xf5b\\x0c\\n<\\xaf\\x8f7\\x83\\x1e\\x1fQ\\x12\\xbf\\xe9\\xe9 fd[q\\xfc\\xd9J\\x98+*\\x10@\\x91\\xac\\x98(\\xbf\\xdb\\x19\\x84\\x13!\\xab\\xf6X*Jp\\xf2\\x9e\\xd4\\xfa\\x08\\x118\\xb4\\x93\\xa9\\xab\\x9d)a\\xf0\\xd4\\xb4\\x07\\xa6\\x9aF\\xa1-+\\x16\\x00\\xe7v\\x89R\\xca\\xbd&x\\xf0\\x95\\xe3n\\xb8>\\xf3\\x83H\\xed\\x0b a%\\x88\\x97d\\xeb\\xee\\xeb\\xf1_W\\xa5\\x14\\xe4\\x83\\xc4S\\xb2\\x83\\tL\\x88\\xeb\\xd9\\x16]{\\x19T\\x93\\xa9\\x96\\x9c\\x08\\xe3\\x86\\xa76_\\x87\\x9b\\xfa\\xde\\xbb+\\xce\\x98\\xc9\\xa7\\x94Ahh\\xcbh\\n\\xf6\\x95\\xa7\\xdfR3\\xa0,\\xf7\\xb0\\xa1\\x10\\xd1\\x06\\x90we\\x96\\x92H\\n\\xa8B\\x12\\xf5\\x95R\\x9c\\x1a\\xbf\\x84\\x86u\\r\\xf9\\x0e\\x85\\x92\\xbb\\x1b\\xe4V\\x8a\\xa9\\xf53\\xc6\\x1b\\x86\\xa5\\xe6\\xc8\\xd9\\xb7\\x14\\x12\\x91\\x17\\x11\\x0f\\xfc\\xd8\\xc5w\\x9e0NS\\xe9\\xbbC\"\\x91\\xac\\xa8\\x00\\x87\\x17_n\\xe9\\x0e\\xe8\\x0c\\xa6I*F\\xa0\\xc7hf\\x85\\x0cIx\\xc4\\xd1!\\xfdt\\xfa\\x16>\\xb2y\\xf0d,i#\\xbe?g$)\\x0b\\xe2\\xb8F\\xa6\\x9a)\\x92\\x0c-\\xd2\\x87\\xe5\\xc78\\x85*\\xf5O\\xa1\\x81\\x94\\xfcn\\x1b]\\x94\\x8b\\xb4\\x1a\\xe8\\x875\\xfeY\\xf8\\xc4v\\x83@\\xb92\\xf8o\\xf8q\\xbe\\xde\\xe8\\x19\\xe4|o\\xc4\\xee\\x0f\\n\\x14\\x9e\\x9d\\xb9\\xd0\\'\\x98\\\\\\x07D\\xf4\\\\\\x10\\x97y\\xd5\\xda\\xee\\xf7\\xc5\\xe1%\\xce\\xc5\\x83\\x9a\\xca\\x00s\\xbclF\\xdc\\xdc\\xec\\x1d\\xa0u\\x0ew\\xd1\\x1d\\xbaHMvB\\x01\\x1e\\xfa3a~\\xf5\\x92l\\xfe \\xcb\\xce\\xba\\xc5^\\xb4x\\xd8;\\xe0\\x87D\\x84\\xa7\\xaa\\xd8\\x83\\xcf^\\x8e\\xe7\\xfc\\x89\\x9c\\xa8ta\\xcd\\x03Y:\\x08u\\xe1C\\x9c3\\x82?\\x86\\xde\\xeb\\xff\\xcc\\x7f\\xa3\\xbf\\xeef\\x92\\x84V\\x9d\\xe8\\xec!\\x95=\\x9d\\xb8\\x92\\xb1+\\xaa \\xb3\\xbb\\x98H\\xa6\\xdb\\x19\\x96\\xc0\\x8b3\\x07\\xfe\\x93\\xa1K^\\xb27M\\x1d\\x97\\xb7t?\\x11\\x81\\xf2M\\nps\\'3\\xab\\xb7\\x9a\\xfc\\xdc\\xd5/vL\\xb6\\xb0\\xb4\\x0b\\x94-2=$\\x1a\\x94\\x88V\"\\x95\\xa3\\x1a\\xfeK)\\x0b\\x07\\t\\x9f\\xaa\\xa3\\xe1\\x9d\\xd5\\x8au\\xf7O\\xf4y$L\\x99\\xc7\\xa0\\x1cLfrh\\xbfE\\xbc\\x03\\xd0\\xbc\\xd6I#\\x08b\\xabk\\x05\\x04\\x8c:h=\\xb9b\\xc9)\\xfa\\xb1\\x85\\x97\\x83\\xca\\x95\\x1d\\xa0\\\\\\x0b2\\xb1\\x0f\\xa0\\xea\\xfa\\xae\\xc8\\xd4\\t\\x18\\n\\xd4!\\x96\\x04\\xba\\xab\\xdb$\\xb0\\x98N6/_\\xd3+\\x14\\x875\\xd6\\xa6\\xda\\xbd\\x06\\x16\\xaby]i<\\xbf\\xa1\\xfa\\xc0\\x81\\x80}\\xb5\\xc75(Om\\xf5\\xe5b\\xa8\\x8c\\x02`\\x03\\x7f\\x9a\\xd2\\xdc\\x9b\\xf8\\xdf\\xf2\"\\xdci\\x02f\\x028\\x02G9\\xad\\\\Ab\\xd7*i\\xfeor\\xe6\\xda\\xbd#e\\n\\xb5\\x05\\xefZ\\xdd\\xb3\\xfaE\\xbd\\xd3\\x94\\xdaCl\\x02\\xc0&\\xeb\\xfbX\\x98\\x04\\x95\\x0bb\\xad\\xac\\x00,\\xba\\x15\\x811\\xb9t\\xbc'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "FYtnaub7JtWpnsEPho-8qAk",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.219,
+    "correct": 7,
+    "missing": 25,
+    "wrong": 27,
+    "total": 32,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Anouksen 3"
+  },
+  "batch_id": "20260727_164345",
+  "tag": "sweep36"
+}

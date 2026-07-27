@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:31.643422+00:00",
+  "instance_id": "gen4b3_s1144",
+  "instance_file": "instances\\gen4b3_s1144.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 2.6,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anoukina\": [\"Darioel\", \"Elsaia\"],\n    \"Anton\": [\"Halima\", \"Nilsette\"],\n    \"Arloko\": [\"Brunoko\", \"Freyako\"],\n    \"Brunoko\": [\"Darioina\", \"Gretaus\"],\n    \"Cyrus\": [\"Darioel\", \"Felixko\"],\n    \"Darioel\": [],\n    \"Darioina\": [\"Felixov\", \"Otto\"],\n    \"Elsaia\": [],\n    \"Emilsen\": [\"Otto\", \"Ottoov\"],\n    \"Felixko\": [],\n    \"Felixov\": [\"Halimaov\", \"Mirael\"],\n    \"Freyako\": [],\n    \"Gretaus\": [],\n    \"Halima\": [\"Arloko\", \"Ivanette\"],\n    \"Halimaette\": [\"Halima\", \"Nilsette\"],\n    \"Halimaov\": [],\n    \"Hugous\": [\"Otto\", \"Ottoov\"],\n    \"Ingridus\": [\"Darioina\", \"Gretaus\"],\n    \"Ivanette\": [],\n    \"Juno\": [\"Darioel\", \"Verasen\"],\n    \"Luciaette\": [\"Halimaov\", \"Marcoko\"],\n    \"Marcoko\": [\"Freyako\", \"Verasen\"],\n    \"Mirael\": [],\n    \"Nilsette\": [],\n    \"Olgaette\": [\"Emilsen\", \"Mirael\"],\n    \"Otto\": [\"Freyako\", \"Mirael\"],\n    \"Ottoina\": [\"Emilsen\", \"Ingridus\"],\n    \"Ottoov\": [\"Brunoko\", \"Cyrus\"],\n    \"Tomasov\": [\"Emilsen\", \"Mirael\"],\n    \"Verasen\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 723,
+    "output_tokens": 393,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 393,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 723,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 723
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1116,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anoukina\": [\"Darioel\", \"Elsaia\"],\n    \"Anton\": [\"Halima\", \"Nilsette\"],\n    \"Arloko\": [\"Brunoko\", \"Freyako\"],\n    \"Brunoko\": [\"Darioina\", \"Gretaus\"],\n    \"Cyrus\": [\"Darioel\", \"Felixko\"],\n    \"Darioel\": [],\n    \"Darioina\": [\"Felixov\", \"Otto\"],\n    \"Elsaia\": [],\n    \"Emilsen\": [\"Otto\", \"Ottoov\"],\n    \"Felixko\": [],\n    \"Felixov\": [\"Halimaov\", \"Mirael\"],\n    \"Freyako\": [],\n    \"Gretaus\": [],\n    \"Halima\": [\"Arloko\", \"Ivanette\"],\n    \"Halimaette\": [\"Halima\", \"Nilsette\"],\n    \"Halimaov\": [],\n    \"Hugous\": [\"Otto\", \"Ottoov\"],\n    \"Ingridus\": [\"Darioina\", \"Gretaus\"],\n    \"Ivanette\": [],\n    \"Juno\": [\"Darioel\", \"Verasen\"],\n    \"Luciaette\": [\"Halimaov\", \"Marcoko\"],\n    \"Marcoko\": [\"Freyako\", \"Verasen\"],\n    \"Mirael\": [],\n    \"Nilsette\": [],\n    \"Olgaette\": [\"Emilsen\", \"Mirael\"],\n    \"Otto\": [\"Freyako\", \"Mirael\"],\n    \"Ottoina\": [\"Emilsen\", \"Ingridus\"],\n    \"Ottoov\": [\"Brunoko\", \"Cyrus\"],\n    \"Tomasov\": [\"Emilsen\", \"Mirael\"],\n    \"Verasen\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b\"\\x124\\n2\\x01\\x11M2\\x0f\\xd5\\xff\\x88\\x07\\xedZ\\x8d\\x1e\\x1cS\\xea\\xa81/\\x89\\x1c\\x84\\xc2\\xa3\\xc1\\xe6\\x91'O\\xbcQ\\xe6\\xb4\\x82\\xb0\\x0e\\xf8\\xf5)\\xc7z\\xa17W{m\\xe1G\\xf3g\"",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "s4pnaojWMM2exN8PwdjikAk",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.067,
+    "correct": 2,
+    "missing": 28,
+    "wrong": 38,
+    "total": 30,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Halima 1"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

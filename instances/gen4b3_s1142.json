@@ -1,0 +1,338 @@
+{
+  "id": "gen4b3_s1142",
+  "created": "2026-07-27T10:57:20.008078+00:00",
+  "generator": {
+    "seed": 1142,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 252,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Antonard",
+    "Arloia",
+    "Biancako",
+    "Brunous",
+    "Elsaette",
+    "Elsaina",
+    "Emilel",
+    "Felixina",
+    "Freyael",
+    "Freyasen",
+    "Gretael",
+    "Gustavko",
+    "Gustavov",
+    "Halimako",
+    "Iris",
+    "Irisina",
+    "Junous",
+    "Lena",
+    "Lenako",
+    "Lucia",
+    "Luciaette",
+    "Luciasen",
+    "Marco",
+    "Marcous",
+    "Miraina",
+    "Nadiasen",
+    "Nilsov",
+    "Petraia",
+    "Tomas",
+    "Tomasard",
+    "Viktorel",
+    "Viktorov"
+  ],
+  "clues_text": [
+    "Freyael has exactly 1 child in this list.",
+    "Irisina is a grandparent of Emilel.",
+    "Antonard is a grandparent of Lena.",
+    "Iris is a grandparent of Miraina.",
+    "Viktorel has exactly 1 child in this list.",
+    "Luciaette is an aunt or uncle of Viktorel.",
+    "Elsaette and Gretael share at least one parent.",
+    "Elsaette has no children in this list.",
+    "Gustavov is a grandparent of Emilel.",
+    "Brunous is a parent of Marco or of Iris.",
+    "Halimako and Nilsov have the same two parents.",
+    "Luciaette has exactly 1 child in this list.",
+    "Elsaina and Luciaette have the same two parents.",
+    "Felixina is a parent of Viktorov or of Miraina.",
+    "Iris is a grandparent of Gretael.",
+    "Tomasard has exactly 2 children in this list.",
+    "Arloia is NOT a parent of Lenako.",
+    "Lucia is a parent of Elsaette or of Felixina.",
+    "Arloia has exactly 2 children in this list.",
+    "Antonard has exactly 4 children in this list.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Biancako and Gretael have the same two parents.",
+    "Lenako is an aunt or uncle of Marco.",
+    "Tomas is a parent of Luciaette or of Luciasen.",
+    "Junous is a parent of Lenako or of Gustavov.",
+    "Emilel and Viktorov have the same two parents.",
+    "Luciasen has exactly 1 child in this list.",
+    "Gustavov is an aunt or uncle of Brunous.",
+    "Gretael is an aunt or uncle of Nilsov.",
+    "Luciasen is NOT a parent of Marco.",
+    "Elsaina has exactly 3 children in this list.",
+    "Gustavov and Luciaette have the same two parents."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Freyael",
+      1
+    ],
+    [
+      "grand",
+      "Irisina",
+      "Emilel"
+    ],
+    [
+      "grand",
+      "Antonard",
+      "Lena"
+    ],
+    [
+      "grand",
+      "Iris",
+      "Miraina"
+    ],
+    [
+      "n_children",
+      "Viktorel",
+      1
+    ],
+    [
+      "auncle",
+      "Luciaette",
+      "Viktorel"
+    ],
+    [
+      "sibling",
+      "Elsaette",
+      "Gretael"
+    ],
+    [
+      "childless",
+      "Elsaette"
+    ],
+    [
+      "grand",
+      "Gustavov",
+      "Emilel"
+    ],
+    [
+      "or_parent",
+      "Brunous",
+      "Marco",
+      "Iris"
+    ],
+    [
+      "sameparents",
+      "Halimako",
+      "Nilsov"
+    ],
+    [
+      "n_children",
+      "Luciaette",
+      1
+    ],
+    [
+      "sameparents",
+      "Elsaina",
+      "Luciaette"
+    ],
+    [
+      "or_parent",
+      "Felixina",
+      "Viktorov",
+      "Miraina"
+    ],
+    [
+      "grand",
+      "Iris",
+      "Gretael"
+    ],
+    [
+      "n_children",
+      "Tomasard",
+      2
+    ],
+    [
+      "notparent",
+      "Arloia",
+      "Lenako"
+    ],
+    [
+      "or_parent",
+      "Lucia",
+      "Elsaette",
+      "Felixina"
+    ],
+    [
+      "n_children",
+      "Arloia",
+      2
+    ],
+    [
+      "n_children",
+      "Antonard",
+      4
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "sameparents",
+      "Biancako",
+      "Gretael"
+    ],
+    [
+      "auncle",
+      "Lenako",
+      "Marco"
+    ],
+    [
+      "or_parent",
+      "Tomas",
+      "Luciaette",
+      "Luciasen"
+    ],
+    [
+      "or_parent",
+      "Junous",
+      "Lenako",
+      "Gustavov"
+    ],
+    [
+      "sameparents",
+      "Emilel",
+      "Viktorov"
+    ],
+    [
+      "n_children",
+      "Luciasen",
+      1
+    ],
+    [
+      "auncle",
+      "Gustavov",
+      "Brunous"
+    ],
+    [
+      "auncle",
+      "Gretael",
+      "Nilsov"
+    ],
+    [
+      "notparent",
+      "Luciasen",
+      "Marco"
+    ],
+    [
+      "n_children",
+      "Elsaina",
+      3
+    ],
+    [
+      "sameparents",
+      "Gustavov",
+      "Luciaette"
+    ]
+  ],
+  "truth": {
+    "Tomas": [],
+    "Iris": [],
+    "Gustavov": [
+      "Iris",
+      "Tomas"
+    ],
+    "Irisina": [],
+    "Elsaina": [
+      "Iris",
+      "Tomas"
+    ],
+    "Antonard": [],
+    "Luciaette": [
+      "Iris",
+      "Tomas"
+    ],
+    "Tomasard": [],
+    "Miraina": [
+      "Gustavov",
+      "Irisina"
+    ],
+    "Felixina": [],
+    "Gretael": [
+      "Antonard",
+      "Elsaina"
+    ],
+    "Viktorel": [
+      "Antonard",
+      "Elsaina"
+    ],
+    "Luciasen": [],
+    "Biancako": [
+      "Antonard",
+      "Elsaina"
+    ],
+    "Arloia": [],
+    "Lucia": [],
+    "Elsaette": [
+      "Antonard",
+      "Lucia"
+    ],
+    "Brunous": [
+      "Luciaette",
+      "Tomasard"
+    ],
+    "Freyael": [],
+    "Junous": [],
+    "Lenako": [
+      "Junous",
+      "Tomasard"
+    ],
+    "Emilel": [
+      "Felixina",
+      "Miraina"
+    ],
+    "Petraia": [],
+    "Viktorov": [
+      "Felixina",
+      "Miraina"
+    ],
+    "Nadiasen": [],
+    "Lena": [
+      "Luciasen",
+      "Viktorel"
+    ],
+    "Gustavko": [],
+    "Halimako": [
+      "Arloia",
+      "Biancako"
+    ],
+    "Marcous": [],
+    "Nilsov": [
+      "Arloia",
+      "Biancako"
+    ],
+    "Marco": [
+      "Brunous",
+      "Freyael"
+    ],
+    "Freyasen": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (32): Antonard, Arloia, Biancako, Brunous, Elsaette, Elsaina, Emilel, Felixina, Freyael, Freyasen, Gretael, Gustavko, Gustavov, Halimako, Iris, Irisina, Junous, Lena, Lenako, Lucia, Luciaette, Luciasen, Marco, Marcous, Miraina, Nadiasen, Nilsov, Petraia, Tomas, Tomasard, Viktorel, Viktorov.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Freyael has exactly 1 child in this list.\n  - Irisina is a grandparent of Emilel.\n  - Antonard is a grandparent of Lena.\n  - Iris is a grandparent of Miraina.\n  - Viktorel has exactly 1 child in this list.\n  - Luciaette is an aunt or uncle of Viktorel.\n  - Elsaette and Gretael share at least one parent.\n  - Elsaette has no children in this list.\n  - Gustavov is a grandparent of Emilel.\n  - Brunous is a parent of Marco or of Iris.\n  - Halimako and Nilsov have the same two parents.\n  - Luciaette has exactly 1 child in this list.\n  - Elsaina and Luciaette have the same two parents.\n  - Felixina is a parent of Viktorov or of Miraina.\n  - Iris is a grandparent of Gretael.\n  - Tomasard has exactly 2 children in this list.\n  - Arloia is NOT a parent of Lenako.\n  - Lucia is a parent of Elsaette or of Felixina.\n  - Arloia has exactly 2 children in this list.\n  - Antonard has exactly 4 children in this list.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Biancako and Gretael have the same two parents.\n  - Lenako is an aunt or uncle of Marco.\n  - Tomas is a parent of Luciaette or of Luciasen.\n  - Junous is a parent of Lenako or of Gustavov.\n  - Emilel and Viktorov have the same two parents.\n  - Luciasen has exactly 1 child in this list.\n  - Gustavov is an aunt or uncle of Brunous.\n  - Gretael is an aunt or uncle of Nilsov.\n  - Luciasen is NOT a parent of Marco.\n  - Elsaina has exactly 3 children in this list.\n  - Gustavov and Luciaette have the same two parents.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 32,
+    "n_founders": 16,
+    "n_edges": 32,
+    "n_clues": 32,
+    "n_direct": 0,
+    "n_nonlocal": 10,
+    "n_indirect": 22
+  }
+}

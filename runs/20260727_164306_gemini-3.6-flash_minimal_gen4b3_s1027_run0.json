@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:12.155630+00:00",
+  "instance_id": "gen4b3_s1027",
+  "instance_file": "instances\\gen4b3_s1027.json",
+  "run_index": 0,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 2.9,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anouksen\": [],\n    \"Brunoia\": [\n      \"Freyaus\",\n      \"Ottosen\"\n    ],\n    \"Coraina\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Darious\": [],\n    \"Delphinesen\": [\n      \"Anouksen\",\n      \"Norako\"\n    ],\n    \"Freyaina\": [\n      \"Marcoko\",\n      \"Nilsko\"\n    ],\n    \"Freyaus\": [],\n    \"Gretako\": [\n      \"Anouksen\",\n      \"Darious\"\n    ],\n    \"Iris\": [\n      \"Marco\",\n      \"Petrasen\"\n    ],\n    \"Karl\": [\n      \"Gretako\",\n      \"Viktorko\"\n    ],\n    \"Lena\": [\n      \"Gretako\",\n      \"Svensen\"\n    ],\n    \"Luciaard\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Marco\": [],\n    \"Marcoina\": [\n      \"Gretako\",\n      \"Rafaelov\"\n    ],\n    \"Marcoko\": [\n      \"Anouk\",\n      \"Marco\"\n    ],\n    \"Nilsko\": [],\n    \"Noraard\": [\n      \"Marcoko\",\n      \"Nilsko\"\n    ],\n    \"Norako\": [],\n    \"Noraov\": [\n      \"Marco\",\n      \"Petrasen\"\n    ],\n    \"Olgaia\": [\n      \"Freyaus\",\n      \"Svensen\"\n    ],\n    \"Ottosen\": [],\n    \"Petrasen\": [],\n    \"Rafaelov\": [],\n    \"Sofiael\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Sven\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Svensen\": [\n      \"Anouksen\",\n      \"Marco\"\n    ],\n    \"Viktoria\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Viktorko\": [\n      \"Gretako\",\n      \"Marco\"\n    ]\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 661,
+    "output_tokens": 530,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 530,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 661,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 661
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1191,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Anouksen\": [],\n    \"Brunoia\": [\n      \"Freyaus\",\n      \"Ottosen\"\n    ],\n    \"Coraina\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Darious\": [],\n    \"Delphinesen\": [\n      \"Anouksen\",\n      \"Norako\"\n    ],\n    \"Freyaina\": [\n      \"Marcoko\",\n      \"Nilsko\"\n    ],\n    \"Freyaus\": [],\n    \"Gretako\": [\n      \"Anouksen\",\n      \"Darious\"\n    ],\n    \"Iris\": [\n      \"Marco\",\n      \"Petrasen\"\n    ],\n    \"Karl\": [\n      \"Gretako\",\n      \"Viktorko\"\n    ],\n    \"Lena\": [\n      \"Gretako\",\n      \"Svensen\"\n    ],\n    \"Luciaard\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Marco\": [],\n    \"Marcoina\": [\n      \"Gretako\",\n      \"Rafaelov\"\n    ],\n    \"Marcoko\": [\n      \"Anouk\",\n      \"Marco\"\n    ],\n    \"Nilsko\": [],\n    \"Noraard\": [\n      \"Marcoko\",\n      \"Nilsko\"\n    ],\n    \"Norako\": [],\n    \"Noraov\": [\n      \"Marco\",\n      \"Petrasen\"\n    ],\n    \"Olgaia\": [\n      \"Freyaus\",\n      \"Svensen\"\n    ],\n    \"Ottosen\": [],\n    \"Petrasen\": [],\n    \"Rafaelov\": [],\n    \"Sofiael\": [\n      \"Freyaina\",\n      \"Rafaelov\"\n    ],\n    \"Sven\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Svensen\": [\n      \"Anouksen\",\n      \"Marco\"\n    ],\n    \"Viktoria\": [\n      \"Ottosen\",\n      \"Svensen\"\n    ],\n    \"Viktorko\": [\n      \"Gretako\",\n      \"Marco\"\n    ]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x124\\n2\\x01\\x11M2\\x0f\\x16r\\xec\\x8a\\xbf\\x0b\\xa2-@\\xa4\\xda\\x8f;\\xc5\\xefo\\xce\\xee\\xf6\\xf9\\x95i\\xc9\\nO\\xc8\\xcch\\xdd\\x854bL\\xcdSi\\xe2C[\\xfe\\x91\\x9eF:\\xf4'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "oIpnasHBEqvHnsEPxNvf4QE",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.219,
+    "correct": 7,
+    "missing": 25,
+    "wrong": 31,
+    "total": 32,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Ottosen 2"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T15:02:07.203361+00:00",
+  "instance_id": "gen4b3_s1112",
+  "instance_file": "instances\\gen4b3_s1112.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-2.5-pro",
+    "effort": "max",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 240.3,
+  "thinking_param": {
+    "thinking_budget": -1
+  },
+  "output_text": "An elegant solution to a complex logic puzzle, where relationships are deduced and woven together to reveal the complete family structure.\n\n```json\n{\n  \"parents\": {\n    \"Anoukia\": [],\n    \"Arloina\": [],\n    \"Biancasen\": [\n      \"Marcoette\",\n      \"Nilsette\"\n    ],\n    \"Corael\": [\n      \"Gustavko\",\n      \"Viktor\"\n    ],\n    \"Coraia\": [\n      \"Corael\",\n      \"Irissen\"\n    ],\n    \"Coraina\": [],\n    \"Corasen\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Darioard\": [],\n    \"Darioel\": [\n      \"Anoukia\",\n      \"Hugoov\"\n    ],\n    \"Delphine\": [\n      \"Halimael\",\n      \"Nilsette\"\n    ],\n    \"Delphinesen\": [],\n    \"Elsaov\": [],\n    \"Felixus\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Gustavko\": [],\n    \"Halimael\": [],\n    \"Hugoov\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Irissen\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Marcoard\": [],\n    \"Marcoel\": [\n      \"Arloina\",\n      \"Elsaov\"\n    ],\n    \"Marcoette\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Nadiaia\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Nadiaov\": [],\n    \"Nilsette\": [\n      \"Arloina\",\n      \"Petraov\"\n    ],\n    \"Noraov\": [],\n    \"Norasen\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Petraov\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Piotr\": [\n      \"Gustavko\",\n      \"Viktor\"\n    ],\n    \"Sofia\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Sofiako\": [],\n    \"Tomas\": [\n      \"Arloina\",\n      \"Petraov\"\n    ],\n    \"Viktor\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 709,
+    "output_tokens": 570,
+    "reasoning_tokens": 33559
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 570,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 709,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 709
+      }
+    ],
+    "thoughts_token_count": 33559,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 34838,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "An elegant solution to a complex logic puzzle, where relationships are deduced and woven together to reveal the complete family structure.\n\n```json\n{\n  \"parents\": {\n    \"Anoukia\": [],\n    \"Arloina\": [],\n    \"Biancasen\": [\n      \"Marcoette\",\n      \"Nilsette\"\n    ],\n    \"Corael\": [\n      \"Gustavko\",\n      \"Viktor\"\n    ],\n    \"Coraia\": [\n      \"Corael\",\n      \"Irissen\"\n    ],\n    \"Coraina\": [],\n    \"Corasen\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Darioard\": [],\n    \"Darioel\": [\n      \"Anoukia\",\n      \"Hugoov\"\n    ],\n    \"Delphine\": [\n      \"Halimael\",\n      \"Nilsette\"\n    ],\n    \"Delphinesen\": [],\n    \"Elsaov\": [],\n    \"Felixus\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Gustavko\": [],\n    \"Halimael\": [],\n    \"Hugoov\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Irissen\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Marcoard\": [],\n    \"Marcoel\": [\n      \"Arloina\",\n      \"Elsaov\"\n    ],\n    \"Marcoette\": [\n      \"Delphinesen\",\n      \"Sofiako\"\n    ],\n    \"Nadiaia\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Nadiaov\": [],\n    \"Nilsette\": [\n      \"Arloina\",\n      \"Petraov\"\n    ],\n    \"Noraov\": [],\n    \"Norasen\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Petraov\": [\n      \"Coraina\",\n      \"Darioard\"\n    ],\n    \"Piotr\": [\n      \"Gustavko\",\n      \"Viktor\"\n    ],\n    \"Sofia\": [\n      \"Corael\",\n      \"Nadiaov\"\n    ],\n    \"Sofiako\": [],\n    \"Tomas\": [\n      \"Arloina\",\n      \"Petraov\"\n    ],\n    \"Viktor\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": null,
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-2.5-pro",
+  "request_id": "73Jnav22FoOunsEPzYTDqQk",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.219,
+    "correct": 7,
+    "missing": 25,
+    "wrong": 29,
+    "total": 32,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "grand Marcoard Biancasen"
+  },
+  "batch_id": "20260727_144159",
+  "tag": "gen25"
+}

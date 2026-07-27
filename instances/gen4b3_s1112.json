@@ -1,0 +1,346 @@
+{
+  "id": "gen4b3_s1112",
+  "created": "2026-07-27T10:53:41.202762+00:00",
+  "generator": {
+    "seed": 1112,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 255,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukia",
+    "Arloina",
+    "Biancasen",
+    "Corael",
+    "Coraia",
+    "Coraina",
+    "Corasen",
+    "Darioard",
+    "Darioel",
+    "Delphine",
+    "Delphinesen",
+    "Elsaov",
+    "Felixus",
+    "Gustavko",
+    "Halimael",
+    "Hugoov",
+    "Irissen",
+    "Marcoard",
+    "Marcoel",
+    "Marcoette",
+    "Nadiaia",
+    "Nadiaov",
+    "Nilsette",
+    "Noraov",
+    "Norasen",
+    "Petraov",
+    "Piotr",
+    "Sofia",
+    "Sofiako",
+    "Tomas",
+    "Viktor"
+  ],
+  "clues_text": [
+    "Marcoel and Tomas share at least one parent.",
+    "Marcoard is a grandparent of Biancasen.",
+    "Nadiaia and Sofia have the same two parents.",
+    "Darioel has exactly 3 children in this list.",
+    "Delphinesen has exactly 3 children in this list.",
+    "Arloina is a parent of Noraov or of Tomas.",
+    "Marcoel is an aunt or uncle of Nadiaov.",
+    "Piotr is an aunt or uncle of Sofia.",
+    "Arloina has exactly 2 children in this list.",
+    "Halimael is a parent of Delphine or of Tomas.",
+    "Corasen has exactly 2 children in this list.",
+    "Darioard is a parent of Corasen or of Sofiako.",
+    "Norasen and Petraov have the same two parents.",
+    "Petraov has exactly 2 children in this list.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Coraia has exactly 1 child in this list.",
+    "Irissen has exactly 1 child in this list.",
+    "Viktor is a grandparent of Felixus.",
+    "Petraov is a parent of Tomas or of Noraov.",
+    "Elsaov is a parent of Marcoel or of Delphinesen.",
+    "Darioard has exactly 3 children in this list.",
+    "Darioard is a parent of Norasen or of Noraov.",
+    "Anoukia is a parent of Biancasen or of Elsaov.",
+    "Biancasen and Sofiako share at least one parent.",
+    "Delphine and Sofiako have the same two parents.",
+    "Delphinesen is a grandparent of Darioel.",
+    "Felixus and Sofia have the same two parents.",
+    "Delphinesen is a grandparent of Coraia.",
+    "Marcoard has exactly 3 children in this list.",
+    "Gustavko is a parent of Piotr or of Viktor.",
+    "Coraina has exactly 3 children in this list.",
+    "Tomas has exactly 3 children in this list.",
+    "Petraov is a grandparent of Biancasen."
+  ],
+  "clues_structured": [
+    [
+      "sibling",
+      "Marcoel",
+      "Tomas"
+    ],
+    [
+      "grand",
+      "Marcoard",
+      "Biancasen"
+    ],
+    [
+      "sameparents",
+      "Nadiaia",
+      "Sofia"
+    ],
+    [
+      "n_children",
+      "Darioel",
+      3
+    ],
+    [
+      "n_children",
+      "Delphinesen",
+      3
+    ],
+    [
+      "or_parent",
+      "Arloina",
+      "Noraov",
+      "Tomas"
+    ],
+    [
+      "auncle",
+      "Marcoel",
+      "Nadiaov"
+    ],
+    [
+      "auncle",
+      "Piotr",
+      "Sofia"
+    ],
+    [
+      "n_children",
+      "Arloina",
+      2
+    ],
+    [
+      "or_parent",
+      "Halimael",
+      "Delphine",
+      "Tomas"
+    ],
+    [
+      "n_children",
+      "Corasen",
+      2
+    ],
+    [
+      "or_parent",
+      "Darioard",
+      "Corasen",
+      "Sofiako"
+    ],
+    [
+      "sameparents",
+      "Norasen",
+      "Petraov"
+    ],
+    [
+      "n_children",
+      "Petraov",
+      2
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "n_children",
+      "Coraia",
+      1
+    ],
+    [
+      "n_children",
+      "Irissen",
+      1
+    ],
+    [
+      "grand",
+      "Viktor",
+      "Felixus"
+    ],
+    [
+      "or_parent",
+      "Petraov",
+      "Tomas",
+      "Noraov"
+    ],
+    [
+      "or_parent",
+      "Elsaov",
+      "Marcoel",
+      "Delphinesen"
+    ],
+    [
+      "n_children",
+      "Darioard",
+      3
+    ],
+    [
+      "or_parent",
+      "Darioard",
+      "Norasen",
+      "Noraov"
+    ],
+    [
+      "or_parent",
+      "Anoukia",
+      "Biancasen",
+      "Elsaov"
+    ],
+    [
+      "sibling",
+      "Biancasen",
+      "Sofiako"
+    ],
+    [
+      "sameparents",
+      "Delphine",
+      "Sofiako"
+    ],
+    [
+      "grand",
+      "Delphinesen",
+      "Darioel"
+    ],
+    [
+      "sameparents",
+      "Felixus",
+      "Sofia"
+    ],
+    [
+      "grand",
+      "Delphinesen",
+      "Coraia"
+    ],
+    [
+      "n_children",
+      "Marcoard",
+      3
+    ],
+    [
+      "or_parent",
+      "Gustavko",
+      "Piotr",
+      "Viktor"
+    ],
+    [
+      "n_children",
+      "Coraina",
+      3
+    ],
+    [
+      "n_children",
+      "Tomas",
+      3
+    ],
+    [
+      "grand",
+      "Petraov",
+      "Biancasen"
+    ]
+  ],
+  "truth": {
+    "Darioard": [],
+    "Delphinesen": [],
+    "Corasen": [
+      "Darioard",
+      "Delphinesen"
+    ],
+    "Viktor": [],
+    "Petraov": [
+      "Darioard",
+      "Delphinesen"
+    ],
+    "Marcoard": [],
+    "Norasen": [
+      "Darioard",
+      "Delphinesen"
+    ],
+    "Darioel": [
+      "Corasen",
+      "Viktor"
+    ],
+    "Coraina": [],
+    "Gustavko": [],
+    "Piotr": [
+      "Corasen",
+      "Gustavko"
+    ],
+    "Coraia": [
+      "Marcoard",
+      "Petraov"
+    ],
+    "Arloina": [],
+    "Tomas": [
+      "Marcoard",
+      "Petraov"
+    ],
+    "Halimael": [],
+    "Elsaov": [],
+    "Marcoel": [
+      "Elsaov",
+      "Marcoard"
+    ],
+    "Felixus": [
+      "Coraina",
+      "Darioel"
+    ],
+    "Corael": [],
+    "Sofia": [
+      "Coraina",
+      "Darioel"
+    ],
+    "Marcoette": [],
+    "Nadiaia": [
+      "Coraina",
+      "Darioel"
+    ],
+    "Nadiaov": [
+      "Arloina",
+      "Coraia"
+    ],
+    "Hugoov": [],
+    "Irissen": [],
+    "Noraov": [
+      "Arloina",
+      "Irissen"
+    ],
+    "Sofiako": [
+      "Halimael",
+      "Tomas"
+    ],
+    "Delphine": [
+      "Halimael",
+      "Tomas"
+    ],
+    "Nilsette": [],
+    "Anoukia": [],
+    "Biancasen": [
+      "Anoukia",
+      "Tomas"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (31): Anoukia, Arloina, Biancasen, Corael, Coraia, Coraina, Corasen, Darioard, Darioel, Delphine, Delphinesen, Elsaov, Felixus, Gustavko, Halimael, Hugoov, Irissen, Marcoard, Marcoel, Marcoette, Nadiaia, Nadiaov, Nilsette, Noraov, Norasen, Petraov, Piotr, Sofia, Sofiako, Tomas, Viktor.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Marcoel and Tomas share at least one parent.\n  - Marcoard is a grandparent of Biancasen.\n  - Nadiaia and Sofia have the same two parents.\n  - Darioel has exactly 3 children in this list.\n  - Delphinesen has exactly 3 children in this list.\n  - Arloina is a parent of Noraov or of Tomas.\n  - Marcoel is an aunt or uncle of Nadiaov.\n  - Piotr is an aunt or uncle of Sofia.\n  - Arloina has exactly 2 children in this list.\n  - Halimael is a parent of Delphine or of Tomas.\n  - Corasen has exactly 2 children in this list.\n  - Darioard is a parent of Corasen or of Sofiako.\n  - Norasen and Petraov have the same two parents.\n  - Petraov has exactly 2 children in this list.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Coraia has exactly 1 child in this list.\n  - Irissen has exactly 1 child in this list.\n  - Viktor is a grandparent of Felixus.\n  - Petraov is a parent of Tomas or of Noraov.\n  - Elsaov is a parent of Marcoel or of Delphinesen.\n  - Darioard has exactly 3 children in this list.\n  - Darioard is a parent of Norasen or of Noraov.\n  - Anoukia is a parent of Biancasen or of Elsaov.\n  - Biancasen and Sofiako share at least one parent.\n  - Delphine and Sofiako have the same two parents.\n  - Delphinesen is a grandparent of Darioel.\n  - Felixus and Sofia have the same two parents.\n  - Delphinesen is a grandparent of Coraia.\n  - Marcoard has exactly 3 children in this list.\n  - Gustavko is a parent of Piotr or of Viktor.\n  - Coraina has exactly 3 children in this list.\n  - Tomas has exactly 3 children in this list.\n  - Petraov is a grandparent of Biancasen.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 31,
+    "n_founders": 15,
+    "n_edges": 32,
+    "n_clues": 33,
+    "n_direct": 0,
+    "n_nonlocal": 12,
+    "n_indirect": 21
+  }
+}

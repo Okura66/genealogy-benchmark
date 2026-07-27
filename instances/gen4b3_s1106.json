@@ -1,0 +1,347 @@
+{
+  "id": "gen4b3_s1106",
+  "created": "2026-07-27T10:51:38.276845+00:00",
+  "generator": {
+    "seed": 1106,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 248,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukard",
+    "Anoukov",
+    "Biancasen",
+    "Bruno",
+    "Coraia",
+    "Delphineia",
+    "Felixina",
+    "Freya",
+    "Gustavard",
+    "Gustavel",
+    "Hugosen",
+    "Ingridard",
+    "Irisel",
+    "Karlko",
+    "Luciaov",
+    "Marco",
+    "Marcoette",
+    "Miraus",
+    "Nadiael",
+    "Nadiaov",
+    "Nils",
+    "Nilsov",
+    "Nilsus",
+    "Noraus",
+    "Rafaelina",
+    "Sofia",
+    "Sofiaina",
+    "Svensen",
+    "Viktorsen"
+  ],
+  "clues_text": [
+    "Nils and Sofiaina have the same two parents.",
+    "Nadiaov is a parent of Anoukov or of Marco.",
+    "Viktorsen has no children in this list.",
+    "Ingridard is NOT a parent of Viktorsen.",
+    "Hugosen has exactly 1 child in this list.",
+    "Nadiael and Nils have the same two parents.",
+    "Nadiaov has exactly 3 children in this list.",
+    "Nadiael is a grandparent of Gustavel.",
+    "Exactly 13 of the people listed have no parents in this list.",
+    "Rafaelina is a grandparent of Nilsus.",
+    "Ingridard has exactly 1 child in this list.",
+    "Anoukov has no children in this list.",
+    "Delphineia is a parent of Bruno or of Sofiaina.",
+    "Felixina is a parent of Nilsov or of Marcoette.",
+    "Nilsov is a parent of Svensen or of Felixina.",
+    "Coraia and Nadiael share at least one parent.",
+    "Biancasen and Luciaov have the same two parents.",
+    "Marcoette is a grandparent of Sofia.",
+    "Karlko is a parent of Gustavel or of Biancasen.",
+    "Miraus is a parent of Noraus or of Anoukard.",
+    "Nadiael has exactly 3 children in this list.",
+    "Gustavard and Sofia have the same two parents.",
+    "Biancasen is a parent of Gustavel or of Coraia.",
+    "Nadiael is a grandparent of Anoukov.",
+    "Sofiaina has exactly 1 child in this list.",
+    "Svensen and Viktorsen share exactly one parent (half-siblings).",
+    "Sofiaina is a parent of Nilsus or of Irisel.",
+    "Coraia has no children in this list.",
+    "Bruno is an aunt or uncle of Sofia.",
+    "Nilsov has exactly 2 children in this list.",
+    "Sofiaina is a grandparent of Noraus.",
+    "Miraus is a parent of Gustavard or of Anoukard.",
+    "Felixina is a parent of Luciaov or of Delphineia.",
+    "Irisel has exactly 3 children in this list."
+  ],
+  "clues_structured": [
+    [
+      "sameparents",
+      "Nils",
+      "Sofiaina"
+    ],
+    [
+      "or_parent",
+      "Nadiaov",
+      "Anoukov",
+      "Marco"
+    ],
+    [
+      "childless",
+      "Viktorsen"
+    ],
+    [
+      "notparent",
+      "Ingridard",
+      "Viktorsen"
+    ],
+    [
+      "n_children",
+      "Hugosen",
+      1
+    ],
+    [
+      "sameparents",
+      "Nadiael",
+      "Nils"
+    ],
+    [
+      "n_children",
+      "Nadiaov",
+      3
+    ],
+    [
+      "grand",
+      "Nadiael",
+      "Gustavel"
+    ],
+    [
+      "n_founders",
+      13
+    ],
+    [
+      "grand",
+      "Rafaelina",
+      "Nilsus"
+    ],
+    [
+      "n_children",
+      "Ingridard",
+      1
+    ],
+    [
+      "childless",
+      "Anoukov"
+    ],
+    [
+      "or_parent",
+      "Delphineia",
+      "Bruno",
+      "Sofiaina"
+    ],
+    [
+      "or_parent",
+      "Felixina",
+      "Nilsov",
+      "Marcoette"
+    ],
+    [
+      "or_parent",
+      "Nilsov",
+      "Svensen",
+      "Felixina"
+    ],
+    [
+      "sibling",
+      "Coraia",
+      "Nadiael"
+    ],
+    [
+      "sameparents",
+      "Biancasen",
+      "Luciaov"
+    ],
+    [
+      "grand",
+      "Marcoette",
+      "Sofia"
+    ],
+    [
+      "or_parent",
+      "Karlko",
+      "Gustavel",
+      "Biancasen"
+    ],
+    [
+      "or_parent",
+      "Miraus",
+      "Noraus",
+      "Anoukard"
+    ],
+    [
+      "n_children",
+      "Nadiael",
+      3
+    ],
+    [
+      "sameparents",
+      "Gustavard",
+      "Sofia"
+    ],
+    [
+      "or_parent",
+      "Biancasen",
+      "Gustavel",
+      "Coraia"
+    ],
+    [
+      "grand",
+      "Nadiael",
+      "Anoukov"
+    ],
+    [
+      "n_children",
+      "Sofiaina",
+      1
+    ],
+    [
+      "halfsib",
+      "Svensen",
+      "Viktorsen"
+    ],
+    [
+      "or_parent",
+      "Sofiaina",
+      "Nilsus",
+      "Irisel"
+    ],
+    [
+      "childless",
+      "Coraia"
+    ],
+    [
+      "auncle",
+      "Bruno",
+      "Sofia"
+    ],
+    [
+      "n_children",
+      "Nilsov",
+      2
+    ],
+    [
+      "grand",
+      "Sofiaina",
+      "Noraus"
+    ],
+    [
+      "or_parent",
+      "Miraus",
+      "Gustavard",
+      "Anoukard"
+    ],
+    [
+      "or_parent",
+      "Felixina",
+      "Luciaov",
+      "Delphineia"
+    ],
+    [
+      "n_children",
+      "Irisel",
+      3
+    ]
+  ],
+  "truth": {
+    "Rafaelina": [],
+    "Irisel": [],
+    "Nadiael": [
+      "Irisel",
+      "Rafaelina"
+    ],
+    "Felixina": [],
+    "Sofiaina": [
+      "Irisel",
+      "Rafaelina"
+    ],
+    "Marcoette": [],
+    "Nils": [
+      "Irisel",
+      "Rafaelina"
+    ],
+    "Ingridard": [],
+    "Coraia": [
+      "Ingridard",
+      "Rafaelina"
+    ],
+    "Biancasen": [
+      "Felixina",
+      "Nadiael"
+    ],
+    "Karlko": [],
+    "Nilsov": [
+      "Felixina",
+      "Nadiael"
+    ],
+    "Nadiaov": [],
+    "Luciaov": [
+      "Felixina",
+      "Nadiael"
+    ],
+    "Nilsus": [
+      "Marcoette",
+      "Sofiaina"
+    ],
+    "Miraus": [],
+    "Delphineia": [],
+    "Bruno": [
+      "Delphineia",
+      "Marcoette"
+    ],
+    "Gustavel": [
+      "Biancasen",
+      "Karlko"
+    ],
+    "Freya": [],
+    "Svensen": [
+      "Nadiaov",
+      "Nilsov"
+    ],
+    "Anoukov": [
+      "Nadiaov",
+      "Nilsov"
+    ],
+    "Hugosen": [],
+    "Viktorsen": [
+      "Hugosen",
+      "Nadiaov"
+    ],
+    "Gustavard": [
+      "Miraus",
+      "Nilsus"
+    ],
+    "Anoukard": [],
+    "Noraus": [
+      "Miraus",
+      "Nilsus"
+    ],
+    "Marco": [],
+    "Sofia": [
+      "Miraus",
+      "Nilsus"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (29): Anoukard, Anoukov, Biancasen, Bruno, Coraia, Delphineia, Felixina, Freya, Gustavard, Gustavel, Hugosen, Ingridard, Irisel, Karlko, Luciaov, Marco, Marcoette, Miraus, Nadiael, Nadiaov, Nils, Nilsov, Nilsus, Noraus, Rafaelina, Sofia, Sofiaina, Svensen, Viktorsen.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Nils and Sofiaina have the same two parents.\n  - Nadiaov is a parent of Anoukov or of Marco.\n  - Viktorsen has no children in this list.\n  - Ingridard is NOT a parent of Viktorsen.\n  - Hugosen has exactly 1 child in this list.\n  - Nadiael and Nils have the same two parents.\n  - Nadiaov has exactly 3 children in this list.\n  - Nadiael is a grandparent of Gustavel.\n  - Exactly 13 of the people listed have no parents in this list.\n  - Rafaelina is a grandparent of Nilsus.\n  - Ingridard has exactly 1 child in this list.\n  - Anoukov has no children in this list.\n  - Delphineia is a parent of Bruno or of Sofiaina.\n  - Felixina is a parent of Nilsov or of Marcoette.\n  - Nilsov is a parent of Svensen or of Felixina.\n  - Coraia and Nadiael share at least one parent.\n  - Biancasen and Luciaov have the same two parents.\n  - Marcoette is a grandparent of Sofia.\n  - Karlko is a parent of Gustavel or of Biancasen.\n  - Miraus is a parent of Noraus or of Anoukard.\n  - Nadiael has exactly 3 children in this list.\n  - Gustavard and Sofia have the same two parents.\n  - Biancasen is a parent of Gustavel or of Coraia.\n  - Nadiael is a grandparent of Anoukov.\n  - Sofiaina has exactly 1 child in this list.\n  - Svensen and Viktorsen share exactly one parent (half-siblings).\n  - Sofiaina is a parent of Nilsus or of Irisel.\n  - Coraia has no children in this list.\n  - Bruno is an aunt or uncle of Sofia.\n  - Nilsov has exactly 2 children in this list.\n  - Sofiaina is a grandparent of Noraus.\n  - Miraus is a parent of Gustavard or of Anoukard.\n  - Felixina is a parent of Luciaov or of Delphineia.\n  - Irisel has exactly 3 children in this list.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 29,
+    "n_founders": 13,
+    "n_edges": 32,
+    "n_clues": 34,
+    "n_direct": 0,
+    "n_nonlocal": 11,
+    "n_indirect": 23
+  }
+}

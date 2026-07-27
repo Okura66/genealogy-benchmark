@@ -1,0 +1,60 @@
+name: pages
+
+# Publishes cards/study_report.html as the repository's GitHub Pages site.
+#
+# One-time setup: repo Settings -> Pages -> Build and deployment -> Source:
+# "GitHub Actions". Nothing else to configure; this workflow does the rest.
+#
+# Deliberately an Actions deploy rather than "deploy from a branch": a branch
+# deploy would upload the whole checkout, i.e. the ~148 MB of raw run files in
+# runs/, on every push. This ships only cards/ (a few hundred KB).
+
+on:
+  push:
+    branches: [main, master]
+    # only rebuild when the published artifacts actually change
+    paths:
+      - 'cards/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never let two deploys race; let a newer commit supersede an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/cards
+          # The report is fully self-contained (data blob inlined, no CDN, no
+          # fonts, no fetch), so serving it is a plain file copy.
+          cp cards/study_report.html _site/index.html
+          cp cards/study_report.html _site/cards/study_report.html
+          # Served alongside so the underlying per-run data is linkable too.
+          cp cards/study_data.json  _site/cards/study_data.json
+          # No Jekyll: nothing here needs templating, and this avoids Jekyll
+          # silently dropping files whose names begin with an underscore.
+          touch _site/.nojekyll
+          ls -lR _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:47:59.065903+00:00",
+  "instance_id": "gen4b3_s1138",
+  "instance_file": "instances\\gen4b3_s1138.json",
+  "run_index": 1,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "low",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 2.2,
+  "thinking_param": {
+    "thinking_level": "LOW"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Antonel\": [],\n    \"Antonko\": [],\n    \"Coraus\": [],\n    \"Darioina\": [],\n    \"Dariosen\": [],\n    \"Elsaina\": [],\n    \"Emilard\": [],\n    \"Emilina\": [],\n    \"Felixina\": [],\n    \"Gretael\": [],\n    \"Gretako\": [],\n    \"Gretaus\": [],\n    \"Gustavina\": [],\n    \"Halimaard\": [],\n    \"Halimael\": [],\n    \"Halimaov\": [],\n    \"Hugous\": [],\n    \"Ingrid\": [],\n    \"Ingridel\": [],\n    \"Ingridus\": [],\n    \"Ivanina\": [],\n    \"Junoard\": [],\n    \"Karlard\": [],\n    \"Lena\": [],\n    \"Miraard\": [],\n    \"Piotria\": [],\n    \"Tomasard\": [],\n    \"Tomasel\": [],\n    \"Vera\": [],\n    \"Veraov\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 659,
+    "output_tokens": 246,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 246,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 659,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 659
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 905,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anouk\": [],\n    \"Antonel\": [],\n    \"Antonko\": [],\n    \"Coraus\": [],\n    \"Darioina\": [],\n    \"Dariosen\": [],\n    \"Elsaina\": [],\n    \"Emilard\": [],\n    \"Emilina\": [],\n    \"Felixina\": [],\n    \"Gretael\": [],\n    \"Gretako\": [],\n    \"Gretaus\": [],\n    \"Gustavina\": [],\n    \"Halimaard\": [],\n    \"Halimael\": [],\n    \"Halimaov\": [],\n    \"Hugous\": [],\n    \"Ingrid\": [],\n    \"Ingridel\": [],\n    \"Ingridus\": [],\n    \"Ivanina\": [],\n    \"Junoard\": [],\n    \"Karlard\": [],\n    \"Lena\": [],\n    \"Miraard\": [],\n    \"Piotria\": [],\n    \"Tomasard\": [],\n    \"Tomasel\": [],\n    \"Vera\": [],\n    \"Veraov\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x124\\n2\\x01\\x11M2\\x0f\\x06\\xa7K\\x0c\\rTNQ~\\xa8\\xeb\\xcf\\xfc.\\x98\\x8f\\xe6\\x97i+P\\x0f3F\\x8e\\xdf]\\xfb\\x80%dO\\xdd\\xa7\\x1a\\x82\\xae\\xae\\xd8 \\r\\xb8WA\\xbc'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "v4tnaoG6EOPQvdIPr5O10AU",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.0,
+    "correct": 0,
+    "missing": 30,
+    "wrong": 0,
+    "total": 30,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "either Piotria Anouk Miraard"
+  },
+  "batch_id": "20260727_164345",
+  "tag": "sweep36"
+}

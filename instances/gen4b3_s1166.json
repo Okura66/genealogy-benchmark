@@ -1,0 +1,459 @@
+{
+  "id": "gen4b3_s1166",
+  "created": "2026-07-27T11:00:47.854313+00:00",
+  "generator": {
+    "seed": 1166,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 281,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukko",
+    "Antonard",
+    "Biancaina",
+    "Brunoard",
+    "Brunoko",
+    "Darioette",
+    "Freyaard",
+    "Gretako",
+    "Gustav",
+    "Halimaia",
+    "Hugoina",
+    "Hugoko",
+    "Hugous",
+    "Ingridina",
+    "Ingridov",
+    "Ivanette",
+    "Karlsen",
+    "Lena",
+    "Leon",
+    "Leonia",
+    "Luciaina",
+    "Marco",
+    "Marcoov",
+    "Nadiako",
+    "Nadiasen",
+    "Noraard",
+    "Olgasen",
+    "Petra",
+    "Petrael",
+    "Piotrard",
+    "Sofia",
+    "Sofiaard",
+    "Veraus"
+  ],
+  "clues_text": [
+    "Petra is a grandparent of Veraus.",
+    "Leon has exactly 3 children in this list.",
+    "Lena has exactly 3 children in this list.",
+    "Hugous is a grandparent of Marco.",
+    "Ivanette and Karlsen share exactly one parent (half-siblings).",
+    "Ivanette has no children in this list.",
+    "Antonard and Hugoina have the same two parents.",
+    "Petra is a grandparent of Brunoko.",
+    "Anoukko has no children in this list.",
+    "Gretako and Hugoina have the same two parents.",
+    "Petrael has no children in this list.",
+    "Nadiako is an aunt or uncle of Hugoina.",
+    "Leonia has exactly 2 children in this list.",
+    "Veraus has no children in this list.",
+    "Brunoard and Ivanette have the same two parents.",
+    "Marcoov has no children in this list.",
+    "Ingridina and Olgasen have the same two parents.",
+    "Noraard has exactly 3 children in this list.",
+    "Olgasen is a parent of Noraard or of Luciaina.",
+    "Nadiako has no children in this list.",
+    "Hugous has exactly 4 children in this list.",
+    "Lena is a parent of Ivanette or of Anoukko.",
+    "Gustav has exactly 1 child in this list.",
+    "Sofia has exactly 1 child in this list.",
+    "Ingridov is a parent of Nadiako or of Hugoina.",
+    "Nadiasen has no children in this list.",
+    "Hugoina has no children in this list.",
+    "Hugous is a parent of Veraus or of Petra.",
+    "Darioette has no children in this list.",
+    "Gustav is a grandparent of Darioette.",
+    "Darioette and Karlsen share exactly one parent (half-siblings).",
+    "Antonard has no children in this list.",
+    "Biancaina and Marco have the same two parents.",
+    "Marco has no children in this list.",
+    "Nadiako and Veraus share exactly one parent (half-siblings).",
+    "Karlsen has no children in this list.",
+    "Brunoko has exactly 3 children in this list.",
+    "Luciaina has no children in this list.",
+    "Biancaina has no children in this list.",
+    "Freyaard has no children in this list.",
+    "Brunoard has no children in this list.",
+    "Leonia is a parent of Olgasen or of Petra.",
+    "Sofiaard has exactly 3 children in this list.",
+    "Halimaia has no children in this list.",
+    "Hugoko has no children in this list.",
+    "Gretako has no children in this list.",
+    "Petra has exactly 2 children in this list.",
+    "Ingridina has exactly 1 child in this list.",
+    "Piotrard has exactly 4 children in this list.",
+    "Noraard is an aunt or uncle of Marcoov.",
+    "Sofiaard is a parent of Marcoov or of Lena.",
+    "Ingridov has exactly 1 child in this list.",
+    "Olgasen has exactly 3 children in this list.",
+    "Olgasen is an aunt or uncle of Lena."
+  ],
+  "clues_structured": [
+    [
+      "grand",
+      "Petra",
+      "Veraus"
+    ],
+    [
+      "n_children",
+      "Leon",
+      3
+    ],
+    [
+      "n_children",
+      "Lena",
+      3
+    ],
+    [
+      "grand",
+      "Hugous",
+      "Marco"
+    ],
+    [
+      "halfsib",
+      "Ivanette",
+      "Karlsen"
+    ],
+    [
+      "childless",
+      "Ivanette"
+    ],
+    [
+      "sameparents",
+      "Antonard",
+      "Hugoina"
+    ],
+    [
+      "grand",
+      "Petra",
+      "Brunoko"
+    ],
+    [
+      "childless",
+      "Anoukko"
+    ],
+    [
+      "sameparents",
+      "Gretako",
+      "Hugoina"
+    ],
+    [
+      "childless",
+      "Petrael"
+    ],
+    [
+      "auncle",
+      "Nadiako",
+      "Hugoina"
+    ],
+    [
+      "n_children",
+      "Leonia",
+      2
+    ],
+    [
+      "childless",
+      "Veraus"
+    ],
+    [
+      "sameparents",
+      "Brunoard",
+      "Ivanette"
+    ],
+    [
+      "childless",
+      "Marcoov"
+    ],
+    [
+      "sameparents",
+      "Ingridina",
+      "Olgasen"
+    ],
+    [
+      "n_children",
+      "Noraard",
+      3
+    ],
+    [
+      "or_parent",
+      "Olgasen",
+      "Noraard",
+      "Luciaina"
+    ],
+    [
+      "childless",
+      "Nadiako"
+    ],
+    [
+      "n_children",
+      "Hugous",
+      4
+    ],
+    [
+      "or_parent",
+      "Lena",
+      "Ivanette",
+      "Anoukko"
+    ],
+    [
+      "n_children",
+      "Gustav",
+      1
+    ],
+    [
+      "n_children",
+      "Sofia",
+      1
+    ],
+    [
+      "or_parent",
+      "Ingridov",
+      "Nadiako",
+      "Hugoina"
+    ],
+    [
+      "childless",
+      "Nadiasen"
+    ],
+    [
+      "childless",
+      "Hugoina"
+    ],
+    [
+      "or_parent",
+      "Hugous",
+      "Veraus",
+      "Petra"
+    ],
+    [
+      "childless",
+      "Darioette"
+    ],
+    [
+      "grand",
+      "Gustav",
+      "Darioette"
+    ],
+    [
+      "halfsib",
+      "Darioette",
+      "Karlsen"
+    ],
+    [
+      "childless",
+      "Antonard"
+    ],
+    [
+      "sameparents",
+      "Biancaina",
+      "Marco"
+    ],
+    [
+      "childless",
+      "Marco"
+    ],
+    [
+      "halfsib",
+      "Nadiako",
+      "Veraus"
+    ],
+    [
+      "childless",
+      "Karlsen"
+    ],
+    [
+      "n_children",
+      "Brunoko",
+      3
+    ],
+    [
+      "childless",
+      "Luciaina"
+    ],
+    [
+      "childless",
+      "Biancaina"
+    ],
+    [
+      "childless",
+      "Freyaard"
+    ],
+    [
+      "childless",
+      "Brunoard"
+    ],
+    [
+      "or_parent",
+      "Leonia",
+      "Olgasen",
+      "Petra"
+    ],
+    [
+      "n_children",
+      "Sofiaard",
+      3
+    ],
+    [
+      "childless",
+      "Halimaia"
+    ],
+    [
+      "childless",
+      "Hugoko"
+    ],
+    [
+      "childless",
+      "Gretako"
+    ],
+    [
+      "n_children",
+      "Petra",
+      2
+    ],
+    [
+      "n_children",
+      "Ingridina",
+      1
+    ],
+    [
+      "n_children",
+      "Piotrard",
+      4
+    ],
+    [
+      "auncle",
+      "Noraard",
+      "Marcoov"
+    ],
+    [
+      "or_parent",
+      "Sofiaard",
+      "Marcoov",
+      "Lena"
+    ],
+    [
+      "n_children",
+      "Ingridov",
+      1
+    ],
+    [
+      "n_children",
+      "Olgasen",
+      3
+    ],
+    [
+      "auncle",
+      "Olgasen",
+      "Lena"
+    ]
+  ],
+  "truth": {
+    "Leonia": [],
+    "Petra": [],
+    "Ingridina": [
+      "Leonia",
+      "Petra"
+    ],
+    "Gustav": [],
+    "Olgasen": [
+      "Leonia",
+      "Petra"
+    ],
+    "Hugous": [],
+    "Lena": [
+      "Gustav",
+      "Ingridina"
+    ],
+    "Piotrard": [],
+    "Noraard": [
+      "Hugous",
+      "Olgasen"
+    ],
+    "Leon": [],
+    "Veraus": [
+      "Hugous",
+      "Olgasen"
+    ],
+    "Brunoko": [
+      "Hugous",
+      "Olgasen"
+    ],
+    "Sofiaard": [],
+    "Ingridov": [],
+    "Nadiako": [
+      "Hugous",
+      "Ingridov"
+    ],
+    "Ivanette": [
+      "Lena",
+      "Piotrard"
+    ],
+    "Halimaia": [],
+    "Brunoard": [
+      "Lena",
+      "Piotrard"
+    ],
+    "Petrael": [],
+    "Darioette": [
+      "Lena",
+      "Piotrard"
+    ],
+    "Nadiasen": [],
+    "Sofia": [],
+    "Karlsen": [
+      "Piotrard",
+      "Sofia"
+    ],
+    "Gretako": [
+      "Leon",
+      "Noraard"
+    ],
+    "Hugoko": [],
+    "Antonard": [
+      "Leon",
+      "Noraard"
+    ],
+    "Luciaina": [],
+    "Hugoina": [
+      "Leon",
+      "Noraard"
+    ],
+    "Freyaard": [],
+    "Marcoov": [
+      "Brunoko",
+      "Sofiaard"
+    ],
+    "Marco": [
+      "Brunoko",
+      "Sofiaard"
+    ],
+    "Anoukko": [],
+    "Biancaina": [
+      "Brunoko",
+      "Sofiaard"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (33): Anoukko, Antonard, Biancaina, Brunoard, Brunoko, Darioette, Freyaard, Gretako, Gustav, Halimaia, Hugoina, Hugoko, Hugous, Ingridina, Ingridov, Ivanette, Karlsen, Lena, Leon, Leonia, Luciaina, Marco, Marcoov, Nadiako, Nadiasen, Noraard, Olgasen, Petra, Petrael, Piotrard, Sofia, Sofiaard, Veraus.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Petra is a grandparent of Veraus.\n  - Leon has exactly 3 children in this list.\n  - Lena has exactly 3 children in this list.\n  - Hugous is a grandparent of Marco.\n  - Ivanette and Karlsen share exactly one parent (half-siblings).\n  - Ivanette has no children in this list.\n  - Antonard and Hugoina have the same two parents.\n  - Petra is a grandparent of Brunoko.\n  - Anoukko has no children in this list.\n  - Gretako and Hugoina have the same two parents.\n  - Petrael has no children in this list.\n  - Nadiako is an aunt or uncle of Hugoina.\n  - Leonia has exactly 2 children in this list.\n  - Veraus has no children in this list.\n  - Brunoard and Ivanette have the same two parents.\n  - Marcoov has no children in this list.\n  - Ingridina and Olgasen have the same two parents.\n  - Noraard has exactly 3 children in this list.\n  - Olgasen is a parent of Noraard or of Luciaina.\n  - Nadiako has no children in this list.\n  - Hugous has exactly 4 children in this list.\n  - Lena is a parent of Ivanette or of Anoukko.\n  - Gustav has exactly 1 child in this list.\n  - Sofia has exactly 1 child in this list.\n  - Ingridov is a parent of Nadiako or of Hugoina.\n  - Nadiasen has no children in this list.\n  - Hugoina has no children in this list.\n  - Hugous is a parent of Veraus or of Petra.\n  - Darioette has no children in this list.\n  - Gustav is a grandparent of Darioette.\n  - Darioette and Karlsen share exactly one parent (half-siblings).\n  - Antonard has no children in this list.\n  - Biancaina and Marco have the same two parents.\n  - Marco has no children in this list.\n  - Nadiako and Veraus share exactly one parent (half-siblings).\n  - Karlsen has no children in this list.\n  - Brunoko has exactly 3 children in this list.\n  - Luciaina has no children in this list.\n  - Biancaina has no children in this list.\n  - Freyaard has no children in this list.\n  - Brunoard has no children in this list.\n  - Leonia is a parent of Olgasen or of Petra.\n  - Sofiaard has exactly 3 children in this list.\n  - Halimaia has no children in this list.\n  - Hugoko has no children in this list.\n  - Gretako has no children in this list.\n  - Petra has exactly 2 children in this list.\n  - Ingridina has exactly 1 child in this list.\n  - Piotrard has exactly 4 children in this list.\n  - Noraard is an aunt or uncle of Marcoov.\n  - Sofiaard is a parent of Marcoov or of Lena.\n  - Ingridov has exactly 1 child in this list.\n  - Olgasen has exactly 3 children in this list.\n  - Olgasen is an aunt or uncle of Lena.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 33,
+    "n_founders": 16,
+    "n_edges": 34,
+    "n_clues": 54,
+    "n_direct": 0,
+    "n_nonlocal": 33,
+    "n_indirect": 21
+  }
+}

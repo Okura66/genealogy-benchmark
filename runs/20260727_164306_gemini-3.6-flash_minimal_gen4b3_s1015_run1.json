@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:11.456928+00:00",
+  "instance_id": "gen4b3_s1015",
+  "instance_file": "instances\\gen4b3_s1015.json",
+  "run_index": 1,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 3.3,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Antonus\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Arlous\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Biancaia\": [],\n    \"Biancako\": [],\n    \"Brunoel\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Cora\": [\n      \"Hugoina\",\n      \"Tomasard\"\n    ],\n    \"Cyrusard\": [],\n    \"Cyrusina\": [],\n    \"Darioia\": [],\n    \"Delphineard\": [\n      \"Hugoina\",\n      \"Tomasard\"\n    ],\n    \"Delphineia\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Felixko\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Freyaette\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Freyaia\": [\n      \"Ingridia\",\n      \"Nilsel\"\n    ],\n    \"Gustavko\": [\n      \"Cyrusard\",\n      \"Freyaette\"\n    ],\n    \"Halimael\": [],\n    \"Hugo\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Hugoina\": [],\n    \"Hugoko\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Ingridia\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Ivansen\": [],\n    \"Nadiasen\": [],\n    \"Nilsel\": [],\n    \"Olgaard\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Olgako\": [],\n    \"Petraia\": [],\n    \"Sofiael\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Svenia\": [],\n    \"Tomasard\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Verasen\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Viktorard\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 714,
+    "output_tokens": 524,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 524,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 714,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 714
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1238,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Antonus\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Arlous\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Biancaia\": [],\n    \"Biancako\": [],\n    \"Brunoel\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Cora\": [\n      \"Hugoina\",\n      \"Tomasard\"\n    ],\n    \"Cyrusard\": [],\n    \"Cyrusina\": [],\n    \"Darioia\": [],\n    \"Delphineard\": [\n      \"Hugoina\",\n      \"Tomasard\"\n    ],\n    \"Delphineia\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Felixko\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Freyaette\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Freyaia\": [\n      \"Ingridia\",\n      \"Nilsel\"\n    ],\n    \"Gustavko\": [\n      \"Cyrusard\",\n      \"Freyaette\"\n    ],\n    \"Halimael\": [],\n    \"Hugo\": [\n      \"Biancako\",\n      \"Ivansen\"\n    ],\n    \"Hugoina\": [],\n    \"Hugoko\": [\n      \"Brunoel\",\n      \"Petraia\"\n    ],\n    \"Ingridia\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Ivansen\": [],\n    \"Nadiasen\": [],\n    \"Nilsel\": [],\n    \"Olgaard\": [\n      \"Biancaia\",\n      \"Darioia\"\n    ],\n    \"Olgako\": [],\n    \"Petraia\": [],\n    \"Sofiael\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Svenia\": [],\n    \"Tomasard\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Verasen\": [\n      \"Nadiasen\",\n      \"Viktorard\"\n    ],\n    \"Viktorard\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x124\\n2\\x01\\x11M2\\x0f\\x80\\xe1\\xd7\\xb7\\x05\\xd6\\x00\\xde\\xdc\\xf2\\xbd\\x98\\x021\\xa0\\xcf\\xcf\\xdf\\xdd\\x9b\\xac+uJ\\xc6\\xb7:,\\xab\\x94@;7\\x06\\xfb\\x91Ph\\xd10\\x13b\\x92\\xed\\x12'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "n4pnapm7JePQvdIPr5O10AU",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.188,
+    "correct": 6,
+    "missing": 26,
+    "wrong": 28,
+    "total": 32,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "either Olgaard Antonus Sofiael"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

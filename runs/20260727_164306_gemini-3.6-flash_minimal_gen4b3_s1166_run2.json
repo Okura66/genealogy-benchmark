@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:38.180092+00:00",
+  "instance_id": "gen4b3_s1166",
+  "instance_file": "instances\\gen4b3_s1166.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 3.3,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anoukko\": [\n      \"Brunoko\",\n      \"Lena\"\n    ],\n    \"Antonard\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Biancaina\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Brunoard\": [\n      \"Brunoko\",\n      \"Leon\"\n    ],\n    \"Brunoko\": [\n      \"Petra\",\n      \"Piotrard\"\n    ],\n    \"Darioette\": [\n      \"Ingridina\",\n      \"Petra\"\n    ],\n    \"Freyaard\": [\n      \"Leon\",\n      \"Olgasen\"\n    ],\n    \"Gretako\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Gustav\": [],\n    \"Halimaia\": [\n      \"Olgasen\",\n      \"Piotrard\"\n    ],\n    \"Hugoina\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Hugoko\": [\n      \"Brunoko\",\n      \"Lena\"\n    ],\n    \"Hugous\": [],\n    \"Ingridina\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Ingridov\": [],\n    \"Ivanette\": [\n      \"Brunoko\",\n      \"Leon\"\n    ],\n    \"Karlsen\": [\n      \"Brunoko\",\n      \"Petra\"\n    ],\n    \"Lena\": [\n      \"Leonia\",\n      \"Sofia\"\n    ],\n    \"Leon\": [],\n    \"Leonia\": [],\n    \"Luciaina\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Marco\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Marcoov\": [\n      \"Olgasen\",\n      \"Piotrard\"\n    ],\n    \"Nadiako\": [\n      \"Hugous\",\n      \"Piotrard\"\n    ],\n    \"Nadiasen\": [\n      \"Lena\",\n      \"Noraard\"\n    ],\n    \"Noraard\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Olgasen\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Petra\": [],\n    \"Petrael\": [\n      \"Hugous\",\n      \"Petra\"\n    ],\n    \"Piotrard\": [],\n    \"Sofia\": [],\n    \"Sofiaard\": [],\n    \"Veraus\": [\n      \"Hugous\",\n      \"Piotrard\"\n    ]\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 965,
+    "output_tokens": 623,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 623,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 965,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 965
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1588,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anoukko\": [\n      \"Brunoko\",\n      \"Lena\"\n    ],\n    \"Antonard\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Biancaina\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Brunoard\": [\n      \"Brunoko\",\n      \"Leon\"\n    ],\n    \"Brunoko\": [\n      \"Petra\",\n      \"Piotrard\"\n    ],\n    \"Darioette\": [\n      \"Ingridina\",\n      \"Petra\"\n    ],\n    \"Freyaard\": [\n      \"Leon\",\n      \"Olgasen\"\n    ],\n    \"Gretako\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Gustav\": [],\n    \"Halimaia\": [\n      \"Olgasen\",\n      \"Piotrard\"\n    ],\n    \"Hugoina\": [\n      \"Hugous\",\n      \"Ingridov\"\n    ],\n    \"Hugoko\": [\n      \"Brunoko\",\n      \"Lena\"\n    ],\n    \"Hugous\": [],\n    \"Ingridina\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Ingridov\": [],\n    \"Ivanette\": [\n      \"Brunoko\",\n      \"Leon\"\n    ],\n    \"Karlsen\": [\n      \"Brunoko\",\n      \"Petra\"\n    ],\n    \"Lena\": [\n      \"Leonia\",\n      \"Sofia\"\n    ],\n    \"Leon\": [],\n    \"Leonia\": [],\n    \"Luciaina\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Marco\": [\n      \"Noraard\",\n      \"Sofiaard\"\n    ],\n    \"Marcoov\": [\n      \"Olgasen\",\n      \"Piotrard\"\n    ],\n    \"Nadiako\": [\n      \"Hugous\",\n      \"Piotrard\"\n    ],\n    \"Nadiasen\": [\n      \"Lena\",\n      \"Noraard\"\n    ],\n    \"Noraard\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Olgasen\": [\n      \"Gustav\",\n      \"Leonia\"\n    ],\n    \"Petra\": [],\n    \"Petrael\": [\n      \"Hugous\",\n      \"Petra\"\n    ],\n    \"Piotrard\": [],\n    \"Sofia\": [],\n    \"Sofiaard\": [],\n    \"Veraus\": [\n      \"Hugous\",\n      \"Piotrard\"\n    ]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x124\\n2\\x01\\x11M2\\x0f\\xb5M\\x96O~Q?\\x01\\x9e\\xa4\\x8cI5\\xec\\x98\\xff\\x06,\\xd1B\\xf3\\xb3\\xea\\xa7\\xf6\\xa1\\xb4?\\xa3\\x9f\\x93\\x1fH}i\\xfdbq\\xe9e\\xcd\\x0f)\\xa16'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "uopnar2FFOLxnsEPu8nR0QQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.176,
+    "correct": 6,
+    "missing": 28,
+    "wrong": 42,
+    "total": 34,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "grand Petra Veraus"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

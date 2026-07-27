@@ -1,0 +1,370 @@
+{
+  "id": "gen4b3_s1104",
+  "created": "2026-07-27T10:51:07.606918+00:00",
+  "generator": {
+    "seed": 1104,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 274,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Arlous",
+    "Biancaov",
+    "Brunoette",
+    "Coraette",
+    "Cyrusus",
+    "Elsaard",
+    "Elsako",
+    "Emilina",
+    "Felixard",
+    "Felixette",
+    "Freyael",
+    "Freyaus",
+    "Gretako",
+    "Gustavov",
+    "Halimaette",
+    "Hugo",
+    "Ivanard",
+    "Ivansen",
+    "Lenaette",
+    "Leonard",
+    "Leonov",
+    "Miraus",
+    "Nadiaia",
+    "Nora",
+    "Noraov",
+    "Olgaard",
+    "Olgaus",
+    "Ottoette",
+    "Petraia",
+    "Rafaelard",
+    "Sofiaette",
+    "Viktor",
+    "Viktorette"
+  ],
+  "clues_text": [
+    "Halimaette has exactly 2 children in this list.",
+    "Biancaov is a parent of Emilina or of Viktorette.",
+    "Leonard is NOT a parent of Hugo.",
+    "Cyrusus and Hugo share exactly one parent (half-siblings).",
+    "Ottoette has exactly 2 children in this list.",
+    "Freyaus is a grandparent of Ottoette.",
+    "Petraia is a parent of Elsaard or of Sofiaette.",
+    "Freyaus is a parent of Rafaelard or of Halimaette.",
+    "Ivansen has exactly 3 children in this list.",
+    "Nora is a grandparent of Ivanard.",
+    "Coraette is an aunt or uncle of Cyrusus.",
+    "Petraia has exactly 3 children in this list.",
+    "Biancaov is a parent of Leonov or of Coraette.",
+    "Coraette is a parent of Lenaette or of Cyrusus.",
+    "Felixette is a grandparent of Emilina.",
+    "Felixard is a grandparent of Ivansen.",
+    "Leonard has exactly 1 child in this list.",
+    "Felixette is a grandparent of Lenaette.",
+    "Coraette has exactly 1 child in this list.",
+    "Sofiaette has exactly 3 children in this list.",
+    "Nadiaia is a parent of Gretako or of Leonard.",
+    "Viktor has exactly 3 children in this list.",
+    "Ivanard and Noraov have the same two parents.",
+    "Felixette and Olgaus have the same two parents.",
+    "Sofiaette is a grandparent of Lenaette.",
+    "Felixard is a grandparent of Halimaette.",
+    "Halimaette is a parent of Cyrusus or of Freyaus.",
+    "Rafaelard is a grandparent of Elsaard.",
+    "Cyrusus and Olgaard have the same two parents.",
+    "Freyael has exactly 1 child in this list.",
+    "Sofiaette is a grandparent of Leonov.",
+    "Halimaette and Ottoette have the same two parents.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Felixard has exactly 4 children in this list.",
+    "Rafaelard has exactly 1 child in this list.",
+    "Felixette and Gretako share exactly one parent (half-siblings)."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Halimaette",
+      2
+    ],
+    [
+      "or_parent",
+      "Biancaov",
+      "Emilina",
+      "Viktorette"
+    ],
+    [
+      "notparent",
+      "Leonard",
+      "Hugo"
+    ],
+    [
+      "halfsib",
+      "Cyrusus",
+      "Hugo"
+    ],
+    [
+      "n_children",
+      "Ottoette",
+      2
+    ],
+    [
+      "grand",
+      "Freyaus",
+      "Ottoette"
+    ],
+    [
+      "or_parent",
+      "Petraia",
+      "Elsaard",
+      "Sofiaette"
+    ],
+    [
+      "or_parent",
+      "Freyaus",
+      "Rafaelard",
+      "Halimaette"
+    ],
+    [
+      "n_children",
+      "Ivansen",
+      3
+    ],
+    [
+      "grand",
+      "Nora",
+      "Ivanard"
+    ],
+    [
+      "auncle",
+      "Coraette",
+      "Cyrusus"
+    ],
+    [
+      "n_children",
+      "Petraia",
+      3
+    ],
+    [
+      "or_parent",
+      "Biancaov",
+      "Leonov",
+      "Coraette"
+    ],
+    [
+      "or_parent",
+      "Coraette",
+      "Lenaette",
+      "Cyrusus"
+    ],
+    [
+      "grand",
+      "Felixette",
+      "Emilina"
+    ],
+    [
+      "grand",
+      "Felixard",
+      "Ivansen"
+    ],
+    [
+      "n_children",
+      "Leonard",
+      1
+    ],
+    [
+      "grand",
+      "Felixette",
+      "Lenaette"
+    ],
+    [
+      "n_children",
+      "Coraette",
+      1
+    ],
+    [
+      "n_children",
+      "Sofiaette",
+      3
+    ],
+    [
+      "or_parent",
+      "Nadiaia",
+      "Gretako",
+      "Leonard"
+    ],
+    [
+      "n_children",
+      "Viktor",
+      3
+    ],
+    [
+      "sameparents",
+      "Ivanard",
+      "Noraov"
+    ],
+    [
+      "sameparents",
+      "Felixette",
+      "Olgaus"
+    ],
+    [
+      "grand",
+      "Sofiaette",
+      "Lenaette"
+    ],
+    [
+      "grand",
+      "Felixard",
+      "Halimaette"
+    ],
+    [
+      "or_parent",
+      "Halimaette",
+      "Cyrusus",
+      "Freyaus"
+    ],
+    [
+      "grand",
+      "Rafaelard",
+      "Elsaard"
+    ],
+    [
+      "sameparents",
+      "Cyrusus",
+      "Olgaard"
+    ],
+    [
+      "n_children",
+      "Freyael",
+      1
+    ],
+    [
+      "grand",
+      "Sofiaette",
+      "Leonov"
+    ],
+    [
+      "sameparents",
+      "Halimaette",
+      "Ottoette"
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "n_children",
+      "Felixard",
+      4
+    ],
+    [
+      "n_children",
+      "Rafaelard",
+      1
+    ],
+    [
+      "halfsib",
+      "Felixette",
+      "Gretako"
+    ]
+  ],
+  "truth": {
+    "Felixard": [],
+    "Freyaus": [],
+    "Olgaus": [
+      "Felixard",
+      "Freyaus"
+    ],
+    "Rafaelard": [
+      "Felixard",
+      "Freyaus"
+    ],
+    "Nora": [],
+    "Felixette": [
+      "Felixard",
+      "Freyaus"
+    ],
+    "Sofiaette": [],
+    "Nadiaia": [],
+    "Gretako": [
+      "Felixard",
+      "Nadiaia"
+    ],
+    "Ivansen": [
+      "Nora",
+      "Rafaelard"
+    ],
+    "Petraia": [],
+    "Coraette": [
+      "Felixette",
+      "Sofiaette"
+    ],
+    "Leonard": [],
+    "Ottoette": [
+      "Felixette",
+      "Sofiaette"
+    ],
+    "Biancaov": [],
+    "Halimaette": [
+      "Felixette",
+      "Sofiaette"
+    ],
+    "Viktor": [],
+    "Noraov": [
+      "Ivansen",
+      "Petraia"
+    ],
+    "Viktorette": [],
+    "Ivanard": [
+      "Ivansen",
+      "Petraia"
+    ],
+    "Miraus": [],
+    "Elsaard": [
+      "Ivansen",
+      "Petraia"
+    ],
+    "Arlous": [],
+    "Lenaette": [
+      "Coraette",
+      "Leonard"
+    ],
+    "Brunoette": [],
+    "Emilina": [
+      "Biancaov",
+      "Ottoette"
+    ],
+    "Elsako": [],
+    "Leonov": [
+      "Biancaov",
+      "Ottoette"
+    ],
+    "Cyrusus": [
+      "Halimaette",
+      "Viktor"
+    ],
+    "Olgaard": [
+      "Halimaette",
+      "Viktor"
+    ],
+    "Gustavov": [],
+    "Freyael": [],
+    "Hugo": [
+      "Freyael",
+      "Viktor"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (33): Arlous, Biancaov, Brunoette, Coraette, Cyrusus, Elsaard, Elsako, Emilina, Felixard, Felixette, Freyael, Freyaus, Gretako, Gustavov, Halimaette, Hugo, Ivanard, Ivansen, Lenaette, Leonard, Leonov, Miraus, Nadiaia, Nora, Noraov, Olgaard, Olgaus, Ottoette, Petraia, Rafaelard, Sofiaette, Viktor, Viktorette.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Halimaette has exactly 2 children in this list.\n  - Biancaov is a parent of Emilina or of Viktorette.\n  - Leonard is NOT a parent of Hugo.\n  - Cyrusus and Hugo share exactly one parent (half-siblings).\n  - Ottoette has exactly 2 children in this list.\n  - Freyaus is a grandparent of Ottoette.\n  - Petraia is a parent of Elsaard or of Sofiaette.\n  - Freyaus is a parent of Rafaelard or of Halimaette.\n  - Ivansen has exactly 3 children in this list.\n  - Nora is a grandparent of Ivanard.\n  - Coraette is an aunt or uncle of Cyrusus.\n  - Petraia has exactly 3 children in this list.\n  - Biancaov is a parent of Leonov or of Coraette.\n  - Coraette is a parent of Lenaette or of Cyrusus.\n  - Felixette is a grandparent of Emilina.\n  - Felixard is a grandparent of Ivansen.\n  - Leonard has exactly 1 child in this list.\n  - Felixette is a grandparent of Lenaette.\n  - Coraette has exactly 1 child in this list.\n  - Sofiaette has exactly 3 children in this list.\n  - Nadiaia is a parent of Gretako or of Leonard.\n  - Viktor has exactly 3 children in this list.\n  - Ivanard and Noraov have the same two parents.\n  - Felixette and Olgaus have the same two parents.\n  - Sofiaette is a grandparent of Lenaette.\n  - Felixard is a grandparent of Halimaette.\n  - Halimaette is a parent of Cyrusus or of Freyaus.\n  - Rafaelard is a grandparent of Elsaard.\n  - Cyrusus and Olgaard have the same two parents.\n  - Freyael has exactly 1 child in this list.\n  - Sofiaette is a grandparent of Leonov.\n  - Halimaette and Ottoette have the same two parents.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Felixard has exactly 4 children in this list.\n  - Rafaelard has exactly 1 child in this list.\n  - Felixette and Gretako share exactly one parent (half-siblings).\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 33,
+    "n_founders": 16,
+    "n_edges": 34,
+    "n_clues": 36,
+    "n_direct": 0,
+    "n_nonlocal": 12,
+    "n_indirect": 24
+  }
+}

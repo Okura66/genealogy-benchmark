@@ -1,0 +1,353 @@
+{
+  "id": "gen4b3_s1031",
+  "created": "2026-07-27T10:44:12.508545+00:00",
+  "generator": {
+    "seed": 1031,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 267,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anouk",
+    "Anoukette",
+    "Antonia",
+    "Arlo",
+    "Arloard",
+    "Biancaov",
+    "Biancaus",
+    "Coraov",
+    "Cyrus",
+    "Delphineina",
+    "Freyaus",
+    "Halimaina",
+    "Ingridia",
+    "Ingridko",
+    "Ingridsen",
+    "Irisia",
+    "Ivanus",
+    "Karlette",
+    "Lenaov",
+    "Nadiaette",
+    "Nilsette",
+    "Nora",
+    "Ottoette",
+    "Ottoia",
+    "Ottoina",
+    "Ottous",
+    "Petraette",
+    "Piotr",
+    "Rafaelina",
+    "Viktorina"
+  ],
+  "clues_text": [
+    "Anouk is a parent of Arloard or of Nadiaette.",
+    "Halimaina has exactly 2 children in this list.",
+    "Ivanus is a parent of Lenaov or of Ottoette.",
+    "Antonia is a grandparent of Coraov.",
+    "Nadiaette has exactly 2 children in this list.",
+    "Ingridia and Ingridko share at least one parent.",
+    "Biancaov and Irisia have the same two parents.",
+    "Petraette is a parent of Lenaov or of Piotr.",
+    "Biancaus is a grandparent of Ottoette.",
+    "Nadiaette is a parent of Ottoina or of Biancaus.",
+    "Exactly 13 of the people listed have no parents in this list.",
+    "Karlette and Ottoette have the same two parents.",
+    "Ingridia has exactly 3 children in this list.",
+    "Ivanus is a grandparent of Nilsette.",
+    "Anoukette and Karlette have the same two parents.",
+    "Karlette has exactly 2 children in this list.",
+    "Biancaus is a grandparent of Coraov.",
+    "Ivanus is a parent of Coraov or of Halimaina.",
+    "Ivanus is a grandparent of Delphineina.",
+    "Ottous has exactly 3 children in this list.",
+    "Cyrus and Nilsette have the same two parents.",
+    "Ivanus and Nora share at least one parent.",
+    "Arloard and Delphineina share exactly one parent (half-siblings).",
+    "Petraette has exactly 4 children in this list.",
+    "Ottoette is a parent of Rafaelina or of Nadiaette.",
+    "Ottoette has exactly 2 children in this list.",
+    "Arlo has exactly 4 children in this list.",
+    "Ingridko and Lenaov share exactly one parent (half-siblings).",
+    "Petraette is a parent of Coraov or of Anoukette.",
+    "Ivanus has exactly 3 children in this list.",
+    "Ottoina and Rafaelina share at least one parent.",
+    "Arloard and Cyrus share exactly one parent (half-siblings).",
+    "Piotr is a parent of Ingridko or of Freyaus.",
+    "Antonia is a grandparent of Ottoette."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Anouk",
+      "Arloard",
+      "Nadiaette"
+    ],
+    [
+      "n_children",
+      "Halimaina",
+      2
+    ],
+    [
+      "or_parent",
+      "Ivanus",
+      "Lenaov",
+      "Ottoette"
+    ],
+    [
+      "grand",
+      "Antonia",
+      "Coraov"
+    ],
+    [
+      "n_children",
+      "Nadiaette",
+      2
+    ],
+    [
+      "sibling",
+      "Ingridia",
+      "Ingridko"
+    ],
+    [
+      "sameparents",
+      "Biancaov",
+      "Irisia"
+    ],
+    [
+      "or_parent",
+      "Petraette",
+      "Lenaov",
+      "Piotr"
+    ],
+    [
+      "grand",
+      "Biancaus",
+      "Ottoette"
+    ],
+    [
+      "or_parent",
+      "Nadiaette",
+      "Ottoina",
+      "Biancaus"
+    ],
+    [
+      "n_founders",
+      13
+    ],
+    [
+      "sameparents",
+      "Karlette",
+      "Ottoette"
+    ],
+    [
+      "n_children",
+      "Ingridia",
+      3
+    ],
+    [
+      "grand",
+      "Ivanus",
+      "Nilsette"
+    ],
+    [
+      "sameparents",
+      "Anoukette",
+      "Karlette"
+    ],
+    [
+      "n_children",
+      "Karlette",
+      2
+    ],
+    [
+      "grand",
+      "Biancaus",
+      "Coraov"
+    ],
+    [
+      "or_parent",
+      "Ivanus",
+      "Coraov",
+      "Halimaina"
+    ],
+    [
+      "grand",
+      "Ivanus",
+      "Delphineina"
+    ],
+    [
+      "n_children",
+      "Ottous",
+      3
+    ],
+    [
+      "sameparents",
+      "Cyrus",
+      "Nilsette"
+    ],
+    [
+      "sibling",
+      "Ivanus",
+      "Nora"
+    ],
+    [
+      "halfsib",
+      "Arloard",
+      "Delphineina"
+    ],
+    [
+      "n_children",
+      "Petraette",
+      4
+    ],
+    [
+      "or_parent",
+      "Ottoette",
+      "Rafaelina",
+      "Nadiaette"
+    ],
+    [
+      "n_children",
+      "Ottoette",
+      2
+    ],
+    [
+      "n_children",
+      "Arlo",
+      4
+    ],
+    [
+      "halfsib",
+      "Ingridko",
+      "Lenaov"
+    ],
+    [
+      "or_parent",
+      "Petraette",
+      "Coraov",
+      "Anoukette"
+    ],
+    [
+      "n_children",
+      "Ivanus",
+      3
+    ],
+    [
+      "sibling",
+      "Ottoina",
+      "Rafaelina"
+    ],
+    [
+      "halfsib",
+      "Arloard",
+      "Cyrus"
+    ],
+    [
+      "or_parent",
+      "Piotr",
+      "Ingridko",
+      "Freyaus"
+    ],
+    [
+      "grand",
+      "Antonia",
+      "Ottoette"
+    ]
+  ],
+  "truth": {
+    "Antonia": [],
+    "Biancaus": [],
+    "Ivanus": [
+      "Antonia",
+      "Biancaus"
+    ],
+    "Petraette": [],
+    "Nora": [
+      "Antonia",
+      "Biancaus"
+    ],
+    "Ottous": [],
+    "Ingridia": [
+      "Ivanus",
+      "Petraette"
+    ],
+    "Arlo": [],
+    "Coraov": [
+      "Ivanus",
+      "Petraette"
+    ],
+    "Lenaov": [
+      "Ivanus",
+      "Petraette"
+    ],
+    "Piotr": [],
+    "Ingridko": [
+      "Petraette",
+      "Piotr"
+    ],
+    "Anoukette": [
+      "Nora",
+      "Ottous"
+    ],
+    "Karlette": [
+      "Nora",
+      "Ottous"
+    ],
+    "Halimaina": [],
+    "Ottoette": [
+      "Nora",
+      "Ottous"
+    ],
+    "Nadiaette": [],
+    "Cyrus": [
+      "Arlo",
+      "Ingridia"
+    ],
+    "Freyaus": [],
+    "Nilsette": [
+      "Arlo",
+      "Ingridia"
+    ],
+    "Delphineina": [
+      "Arlo",
+      "Ingridia"
+    ],
+    "Ottoia": [],
+    "Anouk": [],
+    "Arloard": [
+      "Anouk",
+      "Arlo"
+    ],
+    "Biancaov": [
+      "Halimaina",
+      "Karlette"
+    ],
+    "Viktorina": [],
+    "Irisia": [
+      "Halimaina",
+      "Karlette"
+    ],
+    "Ottoina": [
+      "Nadiaette",
+      "Ottoette"
+    ],
+    "Ingridsen": [],
+    "Rafaelina": [
+      "Nadiaette",
+      "Ottoette"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (30): Anouk, Anoukette, Antonia, Arlo, Arloard, Biancaov, Biancaus, Coraov, Cyrus, Delphineina, Freyaus, Halimaina, Ingridia, Ingridko, Ingridsen, Irisia, Ivanus, Karlette, Lenaov, Nadiaette, Nilsette, Nora, Ottoette, Ottoia, Ottoina, Ottous, Petraette, Piotr, Rafaelina, Viktorina.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Anouk is a parent of Arloard or of Nadiaette.\n  - Halimaina has exactly 2 children in this list.\n  - Ivanus is a parent of Lenaov or of Ottoette.\n  - Antonia is a grandparent of Coraov.\n  - Nadiaette has exactly 2 children in this list.\n  - Ingridia and Ingridko share at least one parent.\n  - Biancaov and Irisia have the same two parents.\n  - Petraette is a parent of Lenaov or of Piotr.\n  - Biancaus is a grandparent of Ottoette.\n  - Nadiaette is a parent of Ottoina or of Biancaus.\n  - Exactly 13 of the people listed have no parents in this list.\n  - Karlette and Ottoette have the same two parents.\n  - Ingridia has exactly 3 children in this list.\n  - Ivanus is a grandparent of Nilsette.\n  - Anoukette and Karlette have the same two parents.\n  - Karlette has exactly 2 children in this list.\n  - Biancaus is a grandparent of Coraov.\n  - Ivanus is a parent of Coraov or of Halimaina.\n  - Ivanus is a grandparent of Delphineina.\n  - Ottous has exactly 3 children in this list.\n  - Cyrus and Nilsette have the same two parents.\n  - Ivanus and Nora share at least one parent.\n  - Arloard and Delphineina share exactly one parent (half-siblings).\n  - Petraette has exactly 4 children in this list.\n  - Ottoette is a parent of Rafaelina or of Nadiaette.\n  - Ottoette has exactly 2 children in this list.\n  - Arlo has exactly 4 children in this list.\n  - Ingridko and Lenaov share exactly one parent (half-siblings).\n  - Petraette is a parent of Coraov or of Anoukette.\n  - Ivanus has exactly 3 children in this list.\n  - Ottoina and Rafaelina share at least one parent.\n  - Arloard and Cyrus share exactly one parent (half-siblings).\n  - Piotr is a parent of Ingridko or of Freyaus.\n  - Antonia is a grandparent of Ottoette.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 30,
+    "n_founders": 13,
+    "n_edges": 34,
+    "n_clues": 34,
+    "n_direct": 0,
+    "n_nonlocal": 10,
+    "n_indirect": 24
+  }
+}

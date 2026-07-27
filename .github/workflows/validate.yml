@@ -1,0 +1,54 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    # both, so the first push lands green whichever name the default branch has
+    branches: [main, master]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+
+      # NB: `uv run --no-project python <script>` deliberately runs the scripts
+      # with a bare interpreter — every script invoked here is stdlib-only. That
+      # form does NOT honour the PEP 723 `dependencies` headers, so if you ever
+      # give one of these scripts a third-party dependency, drop `--no-project
+      # python` and invoke it as `uv run <script>.py` instead.
+      - name: Scorer self-test (XL reference)
+        run: uv run --no-project python score_xl.py
+
+      - name: Validate all run files (schema + traceability + score recomputation)
+        run: uv run --no-project python validate_contribution.py
+
+      # Stricter than validate_contribution.py, which compares only the headline
+      # metrics and ignores the diagnostic `problems` list. Catches a score block
+      # that drifted from its own raw output_text for any reason at all.
+      - name: Scores match the raw outputs exactly
+        run: |
+          out=$(uv run --no-project python rescore.py --dry-run)
+          echo "$out"
+          echo "$out" | grep -q '^0 run file(s) would change$' || {
+            echo "::error::a stored score does not match the score recomputed from its raw output_text — run 'uv run rescore.py' and commit the result";
+            exit 1;
+          }
+
+      - name: Derived artifacts are up to date
+        # -I ignores the volatile "generated <date>" lines. Two checks, because
+        # `git diff` alone cannot see a card that was never committed at all.
+        run: |
+          uv run --no-project python model_card.py
+          uv run --no-project python report_data.py
+          missing=$(git ls-files --others --exclude-standard -- cards)
+          if [ -n "$missing" ]; then
+            echo "$missing"
+            echo "::error::cards/ is missing generated files (listed above) — run 'uv run model_card.py' and 'uv run report_data.py', then commit them";
+            exit 1
+          fi
+          git diff -I '[Gg]enerated ' --exit-code -- cards || {
+            echo "::error::cards/ is stale — run 'uv run model_card.py' and 'uv run report_data.py' and commit";
+            exit 1;
+          }

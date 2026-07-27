@@ -1,0 +1,334 @@
+{
+  "id": "gen4b3_s1149",
+  "created": "2026-07-27T10:59:12.958838+00:00",
+  "generator": {
+    "seed": 1149,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 230,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukus",
+    "Brunosen",
+    "Cora",
+    "Coraard",
+    "Cyrusel",
+    "Dario",
+    "Elsa",
+    "Elsaina",
+    "Elsaus",
+    "Emilette",
+    "Felixko",
+    "Freyaina",
+    "Halimasen",
+    "Ingridov",
+    "Irisov",
+    "Ivanus",
+    "Junoko",
+    "Leonette",
+    "Leonko",
+    "Marcoia",
+    "Nilsel",
+    "Noraette",
+    "Petraov",
+    "Petrasen",
+    "Sofiaia",
+    "Svenard",
+    "Veraard",
+    "Viktoria",
+    "Viktorov"
+  ],
+  "clues_text": [
+    "Leonette is a parent of Felixko or of Dario.",
+    "Cyrusel is an aunt or uncle of Coraard.",
+    "Cyrusel is a grandparent of Brunosen.",
+    "Coraard has exactly 2 children in this list.",
+    "Elsa is a grandparent of Petrasen.",
+    "Sofiaia is a parent of Dario or of Leonette.",
+    "Emilette is a grandparent of Cora.",
+    "Noraette is a parent of Junoko or of Cyrusel.",
+    "Junoko and Leonko have the same two parents.",
+    "Freyaina is a grandparent of Felixko.",
+    "Ivanus is a parent of Cyrusel or of Ingridov.",
+    "Petraov has exactly 1 child in this list.",
+    "Viktorov is a parent of Petrasen or of Marcoia.",
+    "Ivanus is a parent of Emilette or of Veraard.",
+    "Petrasen has exactly 3 children in this list.",
+    "Elsa is a grandparent of Irisov.",
+    "Elsaina and Veraard have the same two parents.",
+    "Elsa has exactly 3 children in this list.",
+    "Sofiaia is a parent of Brunosen or of Emilette.",
+    "Nilsel is a parent of Halimasen or of Leonette.",
+    "Exactly 14 of the people listed have no parents in this list.",
+    "Leonko has exactly 2 children in this list.",
+    "Ivanus has exactly 3 children in this list.",
+    "Ivanus is a grandparent of Petrasen.",
+    "Leonette has exactly 3 children in this list.",
+    "Cyrusel is a grandparent of Dario.",
+    "Anoukus is NOT a parent of Irisov.",
+    "Cyrusel and Freyaina share at least one parent.",
+    "Anoukus has exactly 1 child in this list.",
+    "Cyrusel has exactly 3 children in this list.",
+    "Elsa is a parent of Emilette or of Sofiaia.",
+    "Cora and Halimasen have the same two parents."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Leonette",
+      "Felixko",
+      "Dario"
+    ],
+    [
+      "auncle",
+      "Cyrusel",
+      "Coraard"
+    ],
+    [
+      "grand",
+      "Cyrusel",
+      "Brunosen"
+    ],
+    [
+      "n_children",
+      "Coraard",
+      2
+    ],
+    [
+      "grand",
+      "Elsa",
+      "Petrasen"
+    ],
+    [
+      "or_parent",
+      "Sofiaia",
+      "Dario",
+      "Leonette"
+    ],
+    [
+      "grand",
+      "Emilette",
+      "Cora"
+    ],
+    [
+      "or_parent",
+      "Noraette",
+      "Junoko",
+      "Cyrusel"
+    ],
+    [
+      "sameparents",
+      "Junoko",
+      "Leonko"
+    ],
+    [
+      "grand",
+      "Freyaina",
+      "Felixko"
+    ],
+    [
+      "or_parent",
+      "Ivanus",
+      "Cyrusel",
+      "Ingridov"
+    ],
+    [
+      "n_children",
+      "Petraov",
+      1
+    ],
+    [
+      "or_parent",
+      "Viktorov",
+      "Petrasen",
+      "Marcoia"
+    ],
+    [
+      "or_parent",
+      "Ivanus",
+      "Emilette",
+      "Veraard"
+    ],
+    [
+      "n_children",
+      "Petrasen",
+      3
+    ],
+    [
+      "grand",
+      "Elsa",
+      "Irisov"
+    ],
+    [
+      "sameparents",
+      "Elsaina",
+      "Veraard"
+    ],
+    [
+      "n_children",
+      "Elsa",
+      3
+    ],
+    [
+      "or_parent",
+      "Sofiaia",
+      "Brunosen",
+      "Emilette"
+    ],
+    [
+      "or_parent",
+      "Nilsel",
+      "Halimasen",
+      "Leonette"
+    ],
+    [
+      "n_founders",
+      14
+    ],
+    [
+      "n_children",
+      "Leonko",
+      2
+    ],
+    [
+      "n_children",
+      "Ivanus",
+      3
+    ],
+    [
+      "grand",
+      "Ivanus",
+      "Petrasen"
+    ],
+    [
+      "n_children",
+      "Leonette",
+      3
+    ],
+    [
+      "grand",
+      "Cyrusel",
+      "Dario"
+    ],
+    [
+      "notparent",
+      "Anoukus",
+      "Irisov"
+    ],
+    [
+      "sibling",
+      "Cyrusel",
+      "Freyaina"
+    ],
+    [
+      "n_children",
+      "Anoukus",
+      1
+    ],
+    [
+      "n_children",
+      "Cyrusel",
+      3
+    ],
+    [
+      "or_parent",
+      "Elsa",
+      "Emilette",
+      "Sofiaia"
+    ],
+    [
+      "sameparents",
+      "Cora",
+      "Halimasen"
+    ]
+  ],
+  "truth": {
+    "Ivanus": [],
+    "Elsa": [],
+    "Freyaina": [
+      "Elsa",
+      "Ivanus"
+    ],
+    "Viktorov": [],
+    "Cyrusel": [
+      "Elsa",
+      "Ivanus"
+    ],
+    "Noraette": [],
+    "Emilette": [
+      "Elsa",
+      "Ivanus"
+    ],
+    "Anoukus": [],
+    "Petrasen": [
+      "Freyaina",
+      "Viktorov"
+    ],
+    "Leonette": [],
+    "Junoko": [
+      "Cyrusel",
+      "Noraette"
+    ],
+    "Leonko": [
+      "Cyrusel",
+      "Noraette"
+    ],
+    "Sofiaia": [],
+    "Petraov": [],
+    "Irisov": [
+      "Cyrusel",
+      "Petraov"
+    ],
+    "Coraard": [
+      "Anoukus",
+      "Emilette"
+    ],
+    "Nilsel": [],
+    "Elsaina": [
+      "Leonette",
+      "Petrasen"
+    ],
+    "Svenard": [],
+    "Felixko": [
+      "Leonette",
+      "Petrasen"
+    ],
+    "Elsaus": [],
+    "Veraard": [
+      "Leonette",
+      "Petrasen"
+    ],
+    "Dario": [
+      "Leonko",
+      "Sofiaia"
+    ],
+    "Ingridov": [],
+    "Brunosen": [
+      "Leonko",
+      "Sofiaia"
+    ],
+    "Cora": [
+      "Coraard",
+      "Nilsel"
+    ],
+    "Marcoia": [],
+    "Halimasen": [
+      "Coraard",
+      "Nilsel"
+    ],
+    "Viktoria": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (29): Anoukus, Brunosen, Cora, Coraard, Cyrusel, Dario, Elsa, Elsaina, Elsaus, Emilette, Felixko, Freyaina, Halimasen, Ingridov, Irisov, Ivanus, Junoko, Leonette, Leonko, Marcoia, Nilsel, Noraette, Petraov, Petrasen, Sofiaia, Svenard, Veraard, Viktoria, Viktorov.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Leonette is a parent of Felixko or of Dario.\n  - Cyrusel is an aunt or uncle of Coraard.\n  - Cyrusel is a grandparent of Brunosen.\n  - Coraard has exactly 2 children in this list.\n  - Elsa is a grandparent of Petrasen.\n  - Sofiaia is a parent of Dario or of Leonette.\n  - Emilette is a grandparent of Cora.\n  - Noraette is a parent of Junoko or of Cyrusel.\n  - Junoko and Leonko have the same two parents.\n  - Freyaina is a grandparent of Felixko.\n  - Ivanus is a parent of Cyrusel or of Ingridov.\n  - Petraov has exactly 1 child in this list.\n  - Viktorov is a parent of Petrasen or of Marcoia.\n  - Ivanus is a parent of Emilette or of Veraard.\n  - Petrasen has exactly 3 children in this list.\n  - Elsa is a grandparent of Irisov.\n  - Elsaina and Veraard have the same two parents.\n  - Elsa has exactly 3 children in this list.\n  - Sofiaia is a parent of Brunosen or of Emilette.\n  - Nilsel is a parent of Halimasen or of Leonette.\n  - Exactly 14 of the people listed have no parents in this list.\n  - Leonko has exactly 2 children in this list.\n  - Ivanus has exactly 3 children in this list.\n  - Ivanus is a grandparent of Petrasen.\n  - Leonette has exactly 3 children in this list.\n  - Cyrusel is a grandparent of Dario.\n  - Anoukus is NOT a parent of Irisov.\n  - Cyrusel and Freyaina share at least one parent.\n  - Anoukus has exactly 1 child in this list.\n  - Cyrusel has exactly 3 children in this list.\n  - Elsa is a parent of Emilette or of Sofiaia.\n  - Cora and Halimasen have the same two parents.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 29,
+    "n_founders": 14,
+    "n_edges": 30,
+    "n_clues": 32,
+    "n_direct": 0,
+    "n_nonlocal": 10,
+    "n_indirect": 22
+  }
+}

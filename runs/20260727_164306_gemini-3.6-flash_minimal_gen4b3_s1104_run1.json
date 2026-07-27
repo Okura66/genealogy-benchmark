@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:20.517406+00:00",
+  "instance_id": "gen4b3_s1104",
+  "instance_file": "instances\\gen4b3_s1104.json",
+  "run_index": 1,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 2.9,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Arlous\": [],\n    \"Biancaov\": [],\n    \"Brunoette\": [],\n    \"Coraette\": [\n      \"Biancaov\",\n      \"Sofiaette\"\n    ],\n    \"Cyrusus\": [\n      \"Coraette\",\n      \"Halimaette\"\n    ],\n    \"Elsaard\": [\n      \"Ottoette\",\n      \"Petraia\"\n    ],\n    \"Elsako\": [],\n    \"Emilina\": [\n      \"Halimaette\",\n      \"Ivansen\"\n    ],\n    \"Felixard\": [],\n    \"Felixette\": [\n      \"Nadiaia\",\n      \"Viktor\"\n    ],\n    \"Freyael\": [],\n    \"Freyaus\": [\n      \"Felixard\",\n      \"Freyael\"\n    ],\n    \"Gretako\": [\n      \"Nadiaia\",\n      \"Petraia\"\n    ],\n    \"Gustavov\": [],\n    \"Halimaette\": [\n      \"Rafaelard\",\n      \"Sofiaette\"\n    ],\n    \"Hugo\": [\n      \"Halimaette\",\n      \"Leonard\"\n    ],\n    \"Ivanard\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Ivansen\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Lenaette\": [\n      \"Ivansen\",\n      \"Olgaus\"\n    ],\n    \"Leonard\": [\n      \"Nadiaia\",\n      \"Petraia\"\n    ],\n    \"Leonov\": [\n      \"Biancaov\",\n      \"Sofiaette\"\n    ],\n    \"Miraus\": [],\n    \"Nadiaia\": [],\n    \"Nora\": [],\n    \"Noraov\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Olgaard\": [\n      \"Coraette\",\n      \"Halimaette\"\n    ],\n    \"Olgaus\": [\n      \"Nadiaia\",\n      \"Viktor\"\n    ],\n    \"Ottoette\": [\n      \"Rafaelard\",\n      \"Sofiaette\"\n    ],\n    \"Petraia\": [],\n    \"Rafaelard\": [\n      \"Freyaus\",\n      \"Viktor\"\n    ],\n    \"Sofiaette\": [],\n    \"Viktor\": [],\n    \"Viktorette\": [\n      \"Ivansen\",\n      \"Olgaus\"\n    ]\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 744,
+    "output_tokens": 575,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 575,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 744,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 744
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1319,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Arlous\": [],\n    \"Biancaov\": [],\n    \"Brunoette\": [],\n    \"Coraette\": [\n      \"Biancaov\",\n      \"Sofiaette\"\n    ],\n    \"Cyrusus\": [\n      \"Coraette\",\n      \"Halimaette\"\n    ],\n    \"Elsaard\": [\n      \"Ottoette\",\n      \"Petraia\"\n    ],\n    \"Elsako\": [],\n    \"Emilina\": [\n      \"Halimaette\",\n      \"Ivansen\"\n    ],\n    \"Felixard\": [],\n    \"Felixette\": [\n      \"Nadiaia\",\n      \"Viktor\"\n    ],\n    \"Freyael\": [],\n    \"Freyaus\": [\n      \"Felixard\",\n      \"Freyael\"\n    ],\n    \"Gretako\": [\n      \"Nadiaia\",\n      \"Petraia\"\n    ],\n    \"Gustavov\": [],\n    \"Halimaette\": [\n      \"Rafaelard\",\n      \"Sofiaette\"\n    ],\n    \"Hugo\": [\n      \"Halimaette\",\n      \"Leonard\"\n    ],\n    \"Ivanard\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Ivansen\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Lenaette\": [\n      \"Ivansen\",\n      \"Olgaus\"\n    ],\n    \"Leonard\": [\n      \"Nadiaia\",\n      \"Petraia\"\n    ],\n    \"Leonov\": [\n      \"Biancaov\",\n      \"Sofiaette\"\n    ],\n    \"Miraus\": [],\n    \"Nadiaia\": [],\n    \"Nora\": [],\n    \"Noraov\": [\n      \"Felixard\",\n      \"Nora\"\n    ],\n    \"Olgaard\": [\n      \"Coraette\",\n      \"Halimaette\"\n    ],\n    \"Olgaus\": [\n      \"Nadiaia\",\n      \"Viktor\"\n    ],\n    \"Ottoette\": [\n      \"Rafaelard\",\n      \"Sofiaette\"\n    ],\n    \"Petraia\": [],\n    \"Rafaelard\": [\n      \"Freyaus\",\n      \"Viktor\"\n    ],\n    \"Sofiaette\": [],\n    \"Viktor\": [],\n    \"Viktorette\": [\n      \"Ivansen\",\n      \"Olgaus\"\n    ]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b\"\\x124\\n2\\x01\\x11M2\\x0f\\x03\\xec\\xbe\\xf2!\\xc6\\xc2~\\x90\\xed\\x91\\\\\\xba\\x1088\\xe1\\xa7\\x8aHUm\\x13>\\xf0\\x0fxV\\xc5\\xe6@\\xac\\xf9\\x96\\xf5\\xb8'er 2\\x18\\xc7vu\"",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "qIpnavKEKcqykdUPg4fwuAQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.294,
+    "correct": 10,
+    "missing": 24,
+    "wrong": 30,
+    "total": 34,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Halimaette 2"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

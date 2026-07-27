@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T15:13:56.380853+00:00",
+  "instance_id": "gen4b3_s1146",
+  "instance_file": "instances\\gen4b3_s1146.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-2.5-pro",
+    "effort": "max",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 257.7,
+  "thinking_param": {
+    "thinking_budget": -1
+  },
+  "output_text": "```json\n{\n    \"parents\": {\n        \"Antonia\": [],\n        \"Antonina\": [\n            \"Emilina\",\n            \"Tomasette\"\n        ],\n        \"Biancaard\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ],\n        \"Brunoel\": [],\n        \"Brunoette\": [],\n        \"Coraard\": [\n            \"Svenia\",\n            \"Freyaia\"\n        ],\n        \"Coraette\": [\n            \"Gretaette\",\n            \"Veraus\"\n        ],\n        \"Delphineus\": [],\n        \"Emilina\": [],\n        \"Felixel\": [],\n        \"Felixina\": [\n            \"Gretaette\",\n            \"Piotrette\"\n        ],\n        \"Freya\": [],\n        \"Freyaia\": [\n            \"Gustavard\",\n            \"Leonina\"\n        ],\n        \"Gretaette\": [],\n        \"Gretako\": [\n            \"Gustavard\",\n            \"Leonina\"\n        ],\n        \"Gustavard\": [],\n        \"Irisard\": [\n            \"Antonia\",\n            \"Biancaard\"\n        ],\n        \"Karlsen\": [\n            \"Gretaette\",\n            \"Veraus\"\n        ],\n        \"Leon\": [],\n        \"Leonina\": [],\n        \"Leonko\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ],\n        \"Miraia\": [\n            \"Coraette\",\n            \"Felixel\"\n        ],\n        \"Norasen\": [\n            \"Emilina\",\n            \"Tomasette\"\n        ],\n        \"Olgael\": [\n            \"Irisard\",\n            \"Karlsen\"\n        ],\n        \"Ottoko\": [\n            \"Irisard\",\n            \"Karlsen\"\n        ],\n        \"Petraard\": [],\n        \"Piotrette\": [],\n        \"Svenia\": [],\n        \"Tomasette\": [],\n        \"Veraus\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ]\n    }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 812,
+    "output_tokens": 478,
+    "reasoning_tokens": 35207
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 478,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 812,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 812
+      }
+    ],
+    "thoughts_token_count": 35207,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 36497,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n    \"parents\": {\n        \"Antonia\": [],\n        \"Antonina\": [\n            \"Emilina\",\n            \"Tomasette\"\n        ],\n        \"Biancaard\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ],\n        \"Brunoel\": [],\n        \"Brunoette\": [],\n        \"Coraard\": [\n            \"Svenia\",\n            \"Freyaia\"\n        ],\n        \"Coraette\": [\n            \"Gretaette\",\n            \"Veraus\"\n        ],\n        \"Delphineus\": [],\n        \"Emilina\": [],\n        \"Felixel\": [],\n        \"Felixina\": [\n            \"Gretaette\",\n            \"Piotrette\"\n        ],\n        \"Freya\": [],\n        \"Freyaia\": [\n            \"Gustavard\",\n            \"Leonina\"\n        ],\n        \"Gretaette\": [],\n        \"Gretako\": [\n            \"Gustavard\",\n            \"Leonina\"\n        ],\n        \"Gustavard\": [],\n        \"Irisard\": [\n            \"Antonia\",\n            \"Biancaard\"\n        ],\n        \"Karlsen\": [\n            \"Gretaette\",\n            \"Veraus\"\n        ],\n        \"Leon\": [],\n        \"Leonina\": [],\n        \"Leonko\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ],\n        \"Miraia\": [\n            \"Coraette\",\n            \"Felixel\"\n        ],\n        \"Norasen\": [\n            \"Emilina\",\n            \"Tomasette\"\n        ],\n        \"Olgael\": [\n            \"Irisard\",\n            \"Karlsen\"\n        ],\n        \"Ottoko\": [\n            \"Irisard\",\n            \"Karlsen\"\n        ],\n        \"Petraard\": [],\n        \"Piotrette\": [],\n        \"Svenia\": [],\n        \"Tomasette\": [],\n        \"Veraus\": [\n            \"Brunoel\",\n            \"Delphineus\"\n        ]\n    }\n}\n```",
+            "thought": null,
+            "thought_signature": null,
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-2.5-pro",
+  "request_id": "tHVnapeKH9P_nsEPp9PduAQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.367,
+    "correct": 11,
+    "missing": 19,
+    "wrong": 19,
+    "total": 30,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "either Tomasette Coraard Brunoel"
+  },
+  "batch_id": "20260727_144159",
+  "tag": "gen25"
+}

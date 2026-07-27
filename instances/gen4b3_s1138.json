@@ -1,0 +1,326 @@
+{
+  "id": "gen4b3_s1138",
+  "created": "2026-07-27T10:55:32.667539+00:00",
+  "generator": {
+    "seed": 1138,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 233,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anouk",
+    "Antonel",
+    "Antonko",
+    "Coraus",
+    "Darioina",
+    "Dariosen",
+    "Elsaina",
+    "Emilard",
+    "Emilina",
+    "Felixina",
+    "Gretael",
+    "Gretako",
+    "Gretaus",
+    "Gustavina",
+    "Halimaard",
+    "Halimael",
+    "Halimaov",
+    "Hugous",
+    "Ingrid",
+    "Ingridel",
+    "Ingridus",
+    "Ivanina",
+    "Junoard",
+    "Karlard",
+    "Lena",
+    "Miraard",
+    "Piotria",
+    "Tomasard",
+    "Tomasel",
+    "Vera",
+    "Veraov"
+  ],
+  "clues_text": [
+    "Piotria is a parent of Anouk or of Miraard.",
+    "Lena is a parent of Vera or of Piotria.",
+    "Antonko and Hugous have the same two parents.",
+    "Ingrid has exactly 2 children in this list.",
+    "Emilard is a grandparent of Felixina.",
+    "Dariosen has exactly 3 children in this list.",
+    "Hugous is a grandparent of Gretako.",
+    "Veraov is a parent of Gretako or of Halimaard.",
+    "Miraard is a grandparent of Darioina.",
+    "Tomasard is a parent of Emilina or of Halimael.",
+    "Hugous has exactly 1 child in this list.",
+    "Gretael has exactly 3 children in this list.",
+    "Hugous is a grandparent of Vera.",
+    "Antonko and Junoard have the same two parents.",
+    "Tomasel is a grandparent of Emilina.",
+    "Coraus is a parent of Dariosen or of Elsaina.",
+    "Gretaus is an aunt or uncle of Anouk.",
+    "Tomasel has exactly 2 children in this list.",
+    "Lena is a parent of Ingridus or of Karlard.",
+    "Junoard is an aunt or uncle of Dariosen.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Halimaard and Halimael have the same two parents.",
+    "Junoard is a parent of Ingrid or of Anouk.",
+    "Emilard has exactly 3 children in this list.",
+    "Gretael is a parent of Halimaard or of Tomasel.",
+    "Junoard has exactly 1 child in this list.",
+    "Gretako and Ingridus share at least one parent.",
+    "Felixina has exactly 3 children in this list.",
+    "Elsaina has exactly 3 children in this list.",
+    "Halimaov is a parent of Gretaus or of Tomasard."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Piotria",
+      "Anouk",
+      "Miraard"
+    ],
+    [
+      "or_parent",
+      "Lena",
+      "Vera",
+      "Piotria"
+    ],
+    [
+      "sameparents",
+      "Antonko",
+      "Hugous"
+    ],
+    [
+      "n_children",
+      "Ingrid",
+      2
+    ],
+    [
+      "grand",
+      "Emilard",
+      "Felixina"
+    ],
+    [
+      "n_children",
+      "Dariosen",
+      3
+    ],
+    [
+      "grand",
+      "Hugous",
+      "Gretako"
+    ],
+    [
+      "or_parent",
+      "Veraov",
+      "Gretako",
+      "Halimaard"
+    ],
+    [
+      "grand",
+      "Miraard",
+      "Darioina"
+    ],
+    [
+      "or_parent",
+      "Tomasard",
+      "Emilina",
+      "Halimael"
+    ],
+    [
+      "n_children",
+      "Hugous",
+      1
+    ],
+    [
+      "n_children",
+      "Gretael",
+      3
+    ],
+    [
+      "grand",
+      "Hugous",
+      "Vera"
+    ],
+    [
+      "sameparents",
+      "Antonko",
+      "Junoard"
+    ],
+    [
+      "grand",
+      "Tomasel",
+      "Emilina"
+    ],
+    [
+      "or_parent",
+      "Coraus",
+      "Dariosen",
+      "Elsaina"
+    ],
+    [
+      "auncle",
+      "Gretaus",
+      "Anouk"
+    ],
+    [
+      "n_children",
+      "Tomasel",
+      2
+    ],
+    [
+      "or_parent",
+      "Lena",
+      "Ingridus",
+      "Karlard"
+    ],
+    [
+      "auncle",
+      "Junoard",
+      "Dariosen"
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "sameparents",
+      "Halimaard",
+      "Halimael"
+    ],
+    [
+      "or_parent",
+      "Junoard",
+      "Ingrid",
+      "Anouk"
+    ],
+    [
+      "n_children",
+      "Emilard",
+      3
+    ],
+    [
+      "or_parent",
+      "Gretael",
+      "Halimaard",
+      "Tomasel"
+    ],
+    [
+      "n_children",
+      "Junoard",
+      1
+    ],
+    [
+      "sibling",
+      "Gretako",
+      "Ingridus"
+    ],
+    [
+      "n_children",
+      "Felixina",
+      3
+    ],
+    [
+      "n_children",
+      "Elsaina",
+      3
+    ],
+    [
+      "or_parent",
+      "Halimaov",
+      "Gretaus",
+      "Tomasard"
+    ]
+  ],
+  "truth": {
+    "Emilard": [],
+    "Elsaina": [],
+    "Junoard": [
+      "Elsaina",
+      "Emilard"
+    ],
+    "Tomasel": [],
+    "Antonko": [
+      "Elsaina",
+      "Emilard"
+    ],
+    "Miraard": [],
+    "Hugous": [
+      "Elsaina",
+      "Emilard"
+    ],
+    "Coraus": [],
+    "Ingrid": [
+      "Junoard",
+      "Tomasel"
+    ],
+    "Tomasard": [],
+    "Halimaov": [],
+    "Gretaus": [
+      "Halimaov",
+      "Tomasel"
+    ],
+    "Felixina": [
+      "Antonko",
+      "Miraard"
+    ],
+    "Gretael": [],
+    "Dariosen": [
+      "Coraus",
+      "Hugous"
+    ],
+    "Lena": [],
+    "Emilina": [
+      "Ingrid",
+      "Tomasard"
+    ],
+    "Piotria": [],
+    "Anouk": [
+      "Ingrid",
+      "Piotria"
+    ],
+    "Darioina": [
+      "Felixina",
+      "Gretael"
+    ],
+    "Ingridel": [],
+    "Halimael": [
+      "Felixina",
+      "Gretael"
+    ],
+    "Gustavina": [],
+    "Halimaard": [
+      "Felixina",
+      "Gretael"
+    ],
+    "Karlard": [],
+    "Vera": [
+      "Dariosen",
+      "Lena"
+    ],
+    "Antonel": [],
+    "Ingridus": [
+      "Dariosen",
+      "Lena"
+    ],
+    "Ivanina": [],
+    "Veraov": [],
+    "Gretako": [
+      "Dariosen",
+      "Veraov"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (31): Anouk, Antonel, Antonko, Coraus, Darioina, Dariosen, Elsaina, Emilard, Emilina, Felixina, Gretael, Gretako, Gretaus, Gustavina, Halimaard, Halimael, Halimaov, Hugous, Ingrid, Ingridel, Ingridus, Ivanina, Junoard, Karlard, Lena, Miraard, Piotria, Tomasard, Tomasel, Vera, Veraov.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Piotria is a parent of Anouk or of Miraard.\n  - Lena is a parent of Vera or of Piotria.\n  - Antonko and Hugous have the same two parents.\n  - Ingrid has exactly 2 children in this list.\n  - Emilard is a grandparent of Felixina.\n  - Dariosen has exactly 3 children in this list.\n  - Hugous is a grandparent of Gretako.\n  - Veraov is a parent of Gretako or of Halimaard.\n  - Miraard is a grandparent of Darioina.\n  - Tomasard is a parent of Emilina or of Halimael.\n  - Hugous has exactly 1 child in this list.\n  - Gretael has exactly 3 children in this list.\n  - Hugous is a grandparent of Vera.\n  - Antonko and Junoard have the same two parents.\n  - Tomasel is a grandparent of Emilina.\n  - Coraus is a parent of Dariosen or of Elsaina.\n  - Gretaus is an aunt or uncle of Anouk.\n  - Tomasel has exactly 2 children in this list.\n  - Lena is a parent of Ingridus or of Karlard.\n  - Junoard is an aunt or uncle of Dariosen.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Halimaard and Halimael have the same two parents.\n  - Junoard is a parent of Ingrid or of Anouk.\n  - Emilard has exactly 3 children in this list.\n  - Gretael is a parent of Halimaard or of Tomasel.\n  - Junoard has exactly 1 child in this list.\n  - Gretako and Ingridus share at least one parent.\n  - Felixina has exactly 3 children in this list.\n  - Elsaina has exactly 3 children in this list.\n  - Halimaov is a parent of Gretaus or of Tomasard.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 31,
+    "n_founders": 16,
+    "n_edges": 30,
+    "n_clues": 30,
+    "n_direct": 0,
+    "n_nonlocal": 10,
+    "n_indirect": 20
+  }
+}

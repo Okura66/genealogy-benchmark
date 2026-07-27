@@ -1,0 +1,345 @@
+{
+  "id": "gen4b3_s1144",
+  "created": "2026-07-27T10:58:02.147877+00:00",
+  "generator": {
+    "seed": 1144,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 246,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukina",
+    "Anton",
+    "Arloko",
+    "Brunoko",
+    "Cyrus",
+    "Darioel",
+    "Darioina",
+    "Elsaia",
+    "Emilsen",
+    "Felixko",
+    "Felixov",
+    "Freyako",
+    "Gretaus",
+    "Halima",
+    "Halimaette",
+    "Halimaov",
+    "Hugous",
+    "Ingridus",
+    "Ivanette",
+    "Juno",
+    "Luciaette",
+    "Marcoko",
+    "Mirael",
+    "Nilsette",
+    "Olgaette",
+    "Otto",
+    "Ottoina",
+    "Ottoov",
+    "Tomasov",
+    "Verasen"
+  ],
+  "clues_text": [
+    "Halima has exactly 1 child in this list.",
+    "Elsaia has exactly 1 child in this list.",
+    "Ingridus has exactly 1 child in this list.",
+    "Anton and Halimaette have the same two parents.",
+    "Freyako has exactly 3 children in this list.",
+    "Mirael is a parent of Ottoina or of Ottoov.",
+    "Otto has exactly 3 children in this list.",
+    "Brunoko has exactly 3 children in this list.",
+    "Brunoko and Felixov share at least one parent.",
+    "Exactly 15 of the people listed have no parents in this list.",
+    "Anoukina and Juno share exactly one parent (half-siblings).",
+    "Ingridus is an aunt or uncle of Halima.",
+    "Emilsen and Hugous have the same two parents.",
+    "Felixko is a parent of Felixov or of Anoukina.",
+    "Mirael has exactly 3 children in this list.",
+    "Brunoko and Ingridus have the same two parents.",
+    "Elsaia is a parent of Anoukina or of Ivanette.",
+    "Emilsen is an aunt or uncle of Tomasov.",
+    "Brunoko is a parent of Hugous or of Arloko.",
+    "Ottoina has no children in this list.",
+    "Halimaov is a parent of Luciaette or of Marcoko.",
+    "Emilsen has exactly 3 children in this list.",
+    "Darioina is an aunt or uncle of Anoukina.",
+    "Darioel has exactly 1 child in this list.",
+    "Darioina and Halima share exactly one parent (half-siblings).",
+    "Luciaette has no children in this list.",
+    "Darioel is a parent of Darioina or of Cyrus.",
+    "Verasen is a grandparent of Luciaette.",
+    "Marcoko is a parent of Otto or of Arloko.",
+    "Marcoko has exactly 1 child in this list.",
+    "Cyrus has exactly 1 child in this list.",
+    "Arloko is a grandparent of Halima.",
+    "Halimaov is a parent of Juno or of Mirael.",
+    "Ingridus is a grandparent of Ottoina."
+  ],
+  "clues_structured": [
+    [
+      "n_children",
+      "Halima",
+      1
+    ],
+    [
+      "n_children",
+      "Elsaia",
+      1
+    ],
+    [
+      "n_children",
+      "Ingridus",
+      1
+    ],
+    [
+      "sameparents",
+      "Anton",
+      "Halimaette"
+    ],
+    [
+      "n_children",
+      "Freyako",
+      3
+    ],
+    [
+      "or_parent",
+      "Mirael",
+      "Ottoina",
+      "Ottoov"
+    ],
+    [
+      "n_children",
+      "Otto",
+      3
+    ],
+    [
+      "n_children",
+      "Brunoko",
+      3
+    ],
+    [
+      "sibling",
+      "Brunoko",
+      "Felixov"
+    ],
+    [
+      "n_founders",
+      15
+    ],
+    [
+      "halfsib",
+      "Anoukina",
+      "Juno"
+    ],
+    [
+      "auncle",
+      "Ingridus",
+      "Halima"
+    ],
+    [
+      "sameparents",
+      "Emilsen",
+      "Hugous"
+    ],
+    [
+      "or_parent",
+      "Felixko",
+      "Felixov",
+      "Anoukina"
+    ],
+    [
+      "n_children",
+      "Mirael",
+      3
+    ],
+    [
+      "sameparents",
+      "Brunoko",
+      "Ingridus"
+    ],
+    [
+      "or_parent",
+      "Elsaia",
+      "Anoukina",
+      "Ivanette"
+    ],
+    [
+      "auncle",
+      "Emilsen",
+      "Tomasov"
+    ],
+    [
+      "or_parent",
+      "Brunoko",
+      "Hugous",
+      "Arloko"
+    ],
+    [
+      "childless",
+      "Ottoina"
+    ],
+    [
+      "or_parent",
+      "Halimaov",
+      "Luciaette",
+      "Marcoko"
+    ],
+    [
+      "n_children",
+      "Emilsen",
+      3
+    ],
+    [
+      "auncle",
+      "Darioina",
+      "Anoukina"
+    ],
+    [
+      "n_children",
+      "Darioel",
+      1
+    ],
+    [
+      "halfsib",
+      "Darioina",
+      "Halima"
+    ],
+    [
+      "childless",
+      "Luciaette"
+    ],
+    [
+      "or_parent",
+      "Darioel",
+      "Darioina",
+      "Cyrus"
+    ],
+    [
+      "grand",
+      "Verasen",
+      "Luciaette"
+    ],
+    [
+      "or_parent",
+      "Marcoko",
+      "Otto",
+      "Arloko"
+    ],
+    [
+      "n_children",
+      "Marcoko",
+      1
+    ],
+    [
+      "n_children",
+      "Cyrus",
+      1
+    ],
+    [
+      "grand",
+      "Arloko",
+      "Halima"
+    ],
+    [
+      "or_parent",
+      "Halimaov",
+      "Juno",
+      "Mirael"
+    ],
+    [
+      "grand",
+      "Ingridus",
+      "Ottoina"
+    ]
+  ],
+  "truth": {
+    "Arloko": [],
+    "Freyako": [],
+    "Brunoko": [
+      "Arloko",
+      "Freyako"
+    ],
+    "Verasen": [],
+    "Ingridus": [
+      "Arloko",
+      "Freyako"
+    ],
+    "Marcoko": [],
+    "Felixko": [],
+    "Felixov": [
+      "Felixko",
+      "Freyako"
+    ],
+    "Hugous": [
+      "Brunoko",
+      "Verasen"
+    ],
+    "Emilsen": [
+      "Brunoko",
+      "Verasen"
+    ],
+    "Halimaov": [],
+    "Halima": [
+      "Brunoko",
+      "Verasen"
+    ],
+    "Cyrus": [],
+    "Darioel": [],
+    "Darioina": [
+      "Darioel",
+      "Verasen"
+    ],
+    "Otto": [
+      "Ingridus",
+      "Marcoko"
+    ],
+    "Mirael": [],
+    "Juno": [
+      "Emilsen",
+      "Halimaov"
+    ],
+    "Ivanette": [],
+    "Luciaette": [
+      "Emilsen",
+      "Halimaov"
+    ],
+    "Ottoov": [],
+    "Elsaia": [],
+    "Anoukina": [
+      "Elsaia",
+      "Emilsen"
+    ],
+    "Tomasov": [
+      "Cyrus",
+      "Halima"
+    ],
+    "Halimaette": [
+      "Mirael",
+      "Otto"
+    ],
+    "Nilsette": [],
+    "Ottoina": [
+      "Mirael",
+      "Otto"
+    ],
+    "Gretaus": [],
+    "Anton": [
+      "Mirael",
+      "Otto"
+    ],
+    "Olgaette": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (30): Anoukina, Anton, Arloko, Brunoko, Cyrus, Darioel, Darioina, Elsaia, Emilsen, Felixko, Felixov, Freyako, Gretaus, Halima, Halimaette, Halimaov, Hugous, Ingridus, Ivanette, Juno, Luciaette, Marcoko, Mirael, Nilsette, Olgaette, Otto, Ottoina, Ottoov, Tomasov, Verasen.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Halima has exactly 1 child in this list.\n  - Elsaia has exactly 1 child in this list.\n  - Ingridus has exactly 1 child in this list.\n  - Anton and Halimaette have the same two parents.\n  - Freyako has exactly 3 children in this list.\n  - Mirael is a parent of Ottoina or of Ottoov.\n  - Otto has exactly 3 children in this list.\n  - Brunoko has exactly 3 children in this list.\n  - Brunoko and Felixov share at least one parent.\n  - Exactly 15 of the people listed have no parents in this list.\n  - Anoukina and Juno share exactly one parent (half-siblings).\n  - Ingridus is an aunt or uncle of Halima.\n  - Emilsen and Hugous have the same two parents.\n  - Felixko is a parent of Felixov or of Anoukina.\n  - Mirael has exactly 3 children in this list.\n  - Brunoko and Ingridus have the same two parents.\n  - Elsaia is a parent of Anoukina or of Ivanette.\n  - Emilsen is an aunt or uncle of Tomasov.\n  - Brunoko is a parent of Hugous or of Arloko.\n  - Ottoina has no children in this list.\n  - Halimaov is a parent of Luciaette or of Marcoko.\n  - Emilsen has exactly 3 children in this list.\n  - Darioina is an aunt or uncle of Anoukina.\n  - Darioel has exactly 1 child in this list.\n  - Darioina and Halima share exactly one parent (half-siblings).\n  - Luciaette has no children in this list.\n  - Darioel is a parent of Darioina or of Cyrus.\n  - Verasen is a grandparent of Luciaette.\n  - Marcoko is a parent of Otto or of Arloko.\n  - Marcoko has exactly 1 child in this list.\n  - Cyrus has exactly 1 child in this list.\n  - Arloko is a grandparent of Halima.\n  - Halimaov is a parent of Juno or of Mirael.\n  - Ingridus is a grandparent of Ottoina.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 30,
+    "n_founders": 15,
+    "n_edges": 30,
+    "n_clues": 34,
+    "n_direct": 0,
+    "n_nonlocal": 14,
+    "n_indirect": 20
+  }
+}

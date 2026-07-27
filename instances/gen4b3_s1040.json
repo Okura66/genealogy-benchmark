@@ -1,0 +1,370 @@
+{
+  "id": "gen4b3_s1040",
+  "created": "2026-07-27T10:49:01.946576+00:00",
+  "generator": {
+    "seed": 1040,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 270,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anouk",
+    "Antonel",
+    "Arloia",
+    "Coraette",
+    "Delphine",
+    "Delphineette",
+    "Elsaia",
+    "Emilia",
+    "Emilus",
+    "Felixov",
+    "Felixus",
+    "Freyael",
+    "Freyaette",
+    "Greta",
+    "Gretael",
+    "Gretaina",
+    "Gustavette",
+    "Irisov",
+    "Karlard",
+    "Karlette",
+    "Leonard",
+    "Mirako",
+    "Nilsus",
+    "Nora",
+    "Otto",
+    "Ottoel",
+    "Petraov",
+    "Sofiael",
+    "Svenard",
+    "Svenel",
+    "Verako",
+    "Viktorard",
+    "Viktorel"
+  ],
+  "clues_text": [
+    "Arloia is a parent of Sofiael or of Irisov.",
+    "Felixov has no children in this list.",
+    "Coraette and Verako have the same two parents.",
+    "Gretael is an aunt or uncle of Mirako.",
+    "Gretael has exactly 3 children in this list.",
+    "Petraov is a grandparent of Coraette.",
+    "Ottoel is an aunt or uncle of Nora.",
+    "Anouk is a parent of Delphineette or of Mirako.",
+    "Coraette and Sofiael share at least one parent.",
+    "Felixus and Ottoel have the same two parents.",
+    "Svenard has exactly 2 children in this list.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Freyaette has exactly 3 children in this list.",
+    "Viktorard is a grandparent of Freyaette.",
+    "Gustavette is a parent of Mirako or of Viktorard.",
+    "Gretael and Nora have the same two parents.",
+    "Felixov and Felixus have the same two parents.",
+    "Nora has exactly 1 child in this list.",
+    "Nora is an aunt or uncle of Elsaia.",
+    "Emilia has exactly 2 children in this list.",
+    "Freyael is NOT a parent of Greta.",
+    "Karlard has exactly 2 children in this list.",
+    "Karlard is a parent of Elsaia or of Otto.",
+    "Felixus is a grandparent of Irisov.",
+    "Karlard is a parent of Greta or of Felixus.",
+    "Anouk has exactly 3 children in this list.",
+    "Delphineette is a parent of Irisov or of Svenard.",
+    "Freyael is a parent of Emilus or of Greta.",
+    "Elsaia and Nilsus share at least one parent.",
+    "Irisov and Karlette have the same two parents.",
+    "Emilus and Mirako share exactly one parent (half-siblings).",
+    "Leonard has exactly 1 child in this list.",
+    "Emilia is NOT a parent of Verako.",
+    "Anouk is a parent of Gretael or of Nilsus.",
+    "Gretaina is a grandparent of Delphineette.",
+    "Ottoel has exactly 1 child in this list."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Arloia",
+      "Sofiael",
+      "Irisov"
+    ],
+    [
+      "childless",
+      "Felixov"
+    ],
+    [
+      "sameparents",
+      "Coraette",
+      "Verako"
+    ],
+    [
+      "auncle",
+      "Gretael",
+      "Mirako"
+    ],
+    [
+      "n_children",
+      "Gretael",
+      3
+    ],
+    [
+      "grand",
+      "Petraov",
+      "Coraette"
+    ],
+    [
+      "auncle",
+      "Ottoel",
+      "Nora"
+    ],
+    [
+      "or_parent",
+      "Anouk",
+      "Delphineette",
+      "Mirako"
+    ],
+    [
+      "sibling",
+      "Coraette",
+      "Sofiael"
+    ],
+    [
+      "sameparents",
+      "Felixus",
+      "Ottoel"
+    ],
+    [
+      "n_children",
+      "Svenard",
+      2
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "n_children",
+      "Freyaette",
+      3
+    ],
+    [
+      "grand",
+      "Viktorard",
+      "Freyaette"
+    ],
+    [
+      "or_parent",
+      "Gustavette",
+      "Mirako",
+      "Viktorard"
+    ],
+    [
+      "sameparents",
+      "Gretael",
+      "Nora"
+    ],
+    [
+      "sameparents",
+      "Felixov",
+      "Felixus"
+    ],
+    [
+      "n_children",
+      "Nora",
+      1
+    ],
+    [
+      "auncle",
+      "Nora",
+      "Elsaia"
+    ],
+    [
+      "n_children",
+      "Emilia",
+      2
+    ],
+    [
+      "notparent",
+      "Freyael",
+      "Greta"
+    ],
+    [
+      "n_children",
+      "Karlard",
+      2
+    ],
+    [
+      "or_parent",
+      "Karlard",
+      "Elsaia",
+      "Otto"
+    ],
+    [
+      "grand",
+      "Felixus",
+      "Irisov"
+    ],
+    [
+      "or_parent",
+      "Karlard",
+      "Greta",
+      "Felixus"
+    ],
+    [
+      "n_children",
+      "Anouk",
+      3
+    ],
+    [
+      "or_parent",
+      "Delphineette",
+      "Irisov",
+      "Svenard"
+    ],
+    [
+      "or_parent",
+      "Freyael",
+      "Emilus",
+      "Greta"
+    ],
+    [
+      "sibling",
+      "Elsaia",
+      "Nilsus"
+    ],
+    [
+      "sameparents",
+      "Irisov",
+      "Karlette"
+    ],
+    [
+      "halfsib",
+      "Emilus",
+      "Mirako"
+    ],
+    [
+      "n_children",
+      "Leonard",
+      1
+    ],
+    [
+      "notparent",
+      "Emilia",
+      "Verako"
+    ],
+    [
+      "or_parent",
+      "Anouk",
+      "Gretael",
+      "Nilsus"
+    ],
+    [
+      "grand",
+      "Gretaina",
+      "Delphineette"
+    ],
+    [
+      "n_children",
+      "Ottoel",
+      1
+    ]
+  ],
+  "truth": {
+    "Viktorard": [],
+    "Gretaina": [],
+    "Felixov": [
+      "Gretaina",
+      "Viktorard"
+    ],
+    "Felixus": [
+      "Gretaina",
+      "Viktorard"
+    ],
+    "Anouk": [],
+    "Ottoel": [
+      "Gretaina",
+      "Viktorard"
+    ],
+    "Petraov": [],
+    "Gretael": [
+      "Anouk",
+      "Felixus"
+    ],
+    "Karlard": [],
+    "Delphineette": [
+      "Anouk",
+      "Felixus"
+    ],
+    "Emilia": [],
+    "Nora": [
+      "Anouk",
+      "Felixus"
+    ],
+    "Gustavette": [],
+    "Freyaette": [
+      "Ottoel",
+      "Petraov"
+    ],
+    "Svenard": [],
+    "Greta": [
+      "Gretael",
+      "Karlard"
+    ],
+    "Elsaia": [
+      "Gretael",
+      "Karlard"
+    ],
+    "Otto": [],
+    "Leonard": [],
+    "Nilsus": [
+      "Gretael",
+      "Leonard"
+    ],
+    "Karlette": [
+      "Delphineette",
+      "Emilia"
+    ],
+    "Delphine": [],
+    "Irisov": [
+      "Delphineette",
+      "Emilia"
+    ],
+    "Mirako": [
+      "Gustavette",
+      "Nora"
+    ],
+    "Antonel": [],
+    "Freyael": [],
+    "Emilus": [
+      "Freyael",
+      "Gustavette"
+    ],
+    "Coraette": [
+      "Freyaette",
+      "Svenard"
+    ],
+    "Viktorel": [],
+    "Verako": [
+      "Freyaette",
+      "Svenard"
+    ],
+    "Svenel": [],
+    "Arloia": [],
+    "Sofiael": [
+      "Arloia",
+      "Freyaette"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (33): Anouk, Antonel, Arloia, Coraette, Delphine, Delphineette, Elsaia, Emilia, Emilus, Felixov, Felixus, Freyael, Freyaette, Greta, Gretael, Gretaina, Gustavette, Irisov, Karlard, Karlette, Leonard, Mirako, Nilsus, Nora, Otto, Ottoel, Petraov, Sofiael, Svenard, Svenel, Verako, Viktorard, Viktorel.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Arloia is a parent of Sofiael or of Irisov.\n  - Felixov has no children in this list.\n  - Coraette and Verako have the same two parents.\n  - Gretael is an aunt or uncle of Mirako.\n  - Gretael has exactly 3 children in this list.\n  - Petraov is a grandparent of Coraette.\n  - Ottoel is an aunt or uncle of Nora.\n  - Anouk is a parent of Delphineette or of Mirako.\n  - Coraette and Sofiael share at least one parent.\n  - Felixus and Ottoel have the same two parents.\n  - Svenard has exactly 2 children in this list.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Freyaette has exactly 3 children in this list.\n  - Viktorard is a grandparent of Freyaette.\n  - Gustavette is a parent of Mirako or of Viktorard.\n  - Gretael and Nora have the same two parents.\n  - Felixov and Felixus have the same two parents.\n  - Nora has exactly 1 child in this list.\n  - Nora is an aunt or uncle of Elsaia.\n  - Emilia has exactly 2 children in this list.\n  - Freyael is NOT a parent of Greta.\n  - Karlard has exactly 2 children in this list.\n  - Karlard is a parent of Elsaia or of Otto.\n  - Felixus is a grandparent of Irisov.\n  - Karlard is a parent of Greta or of Felixus.\n  - Anouk has exactly 3 children in this list.\n  - Delphineette is a parent of Irisov or of Svenard.\n  - Freyael is a parent of Emilus or of Greta.\n  - Elsaia and Nilsus share at least one parent.\n  - Irisov and Karlette have the same two parents.\n  - Emilus and Mirako share exactly one parent (half-siblings).\n  - Leonard has exactly 1 child in this list.\n  - Emilia is NOT a parent of Verako.\n  - Anouk is a parent of Gretael or of Nilsus.\n  - Gretaina is a grandparent of Delphineette.\n  - Ottoel has exactly 1 child in this list.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 33,
+    "n_founders": 16,
+    "n_edges": 34,
+    "n_clues": 36,
+    "n_direct": 0,
+    "n_nonlocal": 11,
+    "n_indirect": 25
+  }
+}

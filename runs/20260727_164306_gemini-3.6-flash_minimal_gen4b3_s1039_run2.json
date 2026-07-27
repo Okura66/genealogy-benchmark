@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-07-27T16:43:17.700629+00:00",
+  "instance_id": "gen4b3_s1039",
+  "instance_file": "instances\\gen4b3_s1039.json",
+  "run_index": 2,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "effort": "minimal",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 3.8,
+  "thinking_param": {
+    "thinking_level": "MINIMAL"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Anoukard\": [\n      \"Ivan\",\n      \"Petraov\"\n    ],\n    \"Anoukov\": [],\n    \"Antonel\": [\n      \"Brunoov\",\n      \"Nilsia\"\n    ],\n    \"Antonov\": [],\n    \"Brunoina\": [\n      \"Cyrusia\",\n      \"Leonov\"\n    ],\n    \"Brunoov\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ],\n    \"Coraard\": [\n      \"Ivan\",\n      \"Petrako\"\n    ],\n    \"Cyrusia\": [\n      \"Emilia\",\n      \"Gustav\"\n    ],\n    \"Dario\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Elsaia\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Emilia\": [],\n    \"Gretaov\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Gustav\": [],\n    \"Halimasen\": [\n      \"Anoukov\",\n      \"Petraov\"\n    ],\n    \"Ivan\": [],\n    \"Lenaia\": [],\n    \"Lenako\": [\n      \"Cyrusia\",\n      \"Leonov\"\n    ],\n    \"Leonel\": [\n      \"Brunoov\",\n      \"Nilsia\"\n    ],\n    \"Leonov\": [],\n    \"Leonsen\": [\n      \"Ivan\",\n      \"Petrako\"\n    ],\n    \"Marcosen\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ],\n    \"Miraard\": [],\n    \"Nadiaus\": [\n      \"Antonov\",\n      \"Emilia\"\n    ],\n    \"Nilsette\": [\n      \"Anoukov\",\n      \"Petraov\"\n    ],\n    \"Nilsia\": [\n      \"Miraard\",\n      \"Piotrov\"\n    ],\n    \"Ottoov\": [],\n    \"Petrako\": [\n      \"Leonov\",\n      \"Miraard\"\n    ],\n    \"Petraov\": [],\n    \"Piotrov\": [],\n    \"Piotrsen\": [\n      \"Lenako\",\n      \"Sofiaette\"\n    ],\n    \"Sofiaette\": [],\n    \"Tomassen\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ]\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 764,
+    "output_tokens": 557,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 557,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 764,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 764
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1321,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Anoukard\": [\n      \"Ivan\",\n      \"Petraov\"\n    ],\n    \"Anoukov\": [],\n    \"Antonel\": [\n      \"Brunoov\",\n      \"Nilsia\"\n    ],\n    \"Antonov\": [],\n    \"Brunoina\": [\n      \"Cyrusia\",\n      \"Leonov\"\n    ],\n    \"Brunoov\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ],\n    \"Coraard\": [\n      \"Ivan\",\n      \"Petrako\"\n    ],\n    \"Cyrusia\": [\n      \"Emilia\",\n      \"Gustav\"\n    ],\n    \"Dario\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Elsaia\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Emilia\": [],\n    \"Gretaov\": [\n      \"Lenako\",\n      \"Ottoov\"\n    ],\n    \"Gustav\": [],\n    \"Halimasen\": [\n      \"Anoukov\",\n      \"Petraov\"\n    ],\n    \"Ivan\": [],\n    \"Lenaia\": [],\n    \"Lenako\": [\n      \"Cyrusia\",\n      \"Leonov\"\n    ],\n    \"Leonel\": [\n      \"Brunoov\",\n      \"Nilsia\"\n    ],\n    \"Leonov\": [],\n    \"Leonsen\": [\n      \"Ivan\",\n      \"Petrako\"\n    ],\n    \"Marcosen\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ],\n    \"Miraard\": [],\n    \"Nadiaus\": [\n      \"Antonov\",\n      \"Emilia\"\n    ],\n    \"Nilsette\": [\n      \"Anoukov\",\n      \"Petraov\"\n    ],\n    \"Nilsia\": [\n      \"Miraard\",\n      \"Piotrov\"\n    ],\n    \"Ottoov\": [],\n    \"Petrako\": [\n      \"Leonov\",\n      \"Miraard\"\n    ],\n    \"Petraov\": [],\n    \"Piotrov\": [],\n    \"Piotrsen\": [\n      \"Lenako\",\n      \"Sofiaette\"\n    ],\n    \"Sofiaette\": [],\n    \"Tomassen\": [\n      \"Gustav\",\n      \"Lenaia\"\n    ]\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b\"\\x124\\n2\\x01\\x11M2\\x0fh\\xa1\\xc2ld}.g\\xd0\\x9e.\\xe6\\xf1\\x93\\xb7\\x1c\\xacX\\xc4\\xd7HA\\xd3\\xce\\x84\\\\\\x1d\\xf1\\xab\\xa2\\xdd\\x8d*\\xf2\\xa0\\xea\\x9d\\xc4\\xdf\\xce'\\xbb\\x8dL\\x1f\"",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.6-flash",
+  "request_id": "pYpnaoLYM8m_nsEPpceauAQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.353,
+    "correct": 12,
+    "missing": 22,
+    "wrong": 28,
+    "total": 34,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Petraov 4"
+  },
+  "batch_id": "20260727_164306",
+  "tag": "sweep36"
+}

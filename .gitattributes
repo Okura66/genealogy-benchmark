@@ -1,0 +1,10 @@
+# Normalise line endings so the CI freshness check on cards/ cannot go red just
+# because a contributor's Git is configured differently (a Windows checkout with
+# core.autocrlf=false would otherwise commit CRLF cards, while model_card.py on
+# the Linux runner regenerates them with LF).
+* text=auto eol=lf
+
+# Raw evidence: never normalise, never touch. These files are the benchmark's
+# primary data and must round-trip byte-for-byte.
+runs/**       -text
+instances/**  -text

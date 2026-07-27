@@ -1,0 +1,415 @@
+{
+  "id": "gen4b3_s1006",
+  "created": "2026-07-27T10:38:44.246936+00:00",
+  "generator": {
+    "seed": 1006,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 278,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Anoukina",
+    "Bruno",
+    "Darioko",
+    "Darioov",
+    "Elsaette",
+    "Elsaov",
+    "Emilina",
+    "Emilov",
+    "Freyaia",
+    "Freyako",
+    "Gustav",
+    "Hugoette",
+    "Ingridsen",
+    "Irisia",
+    "Junoko",
+    "Junosen",
+    "Karl",
+    "Lenako",
+    "Leonus",
+    "Luciael",
+    "Norael",
+    "Norako",
+    "Olgaette",
+    "Olgaina",
+    "Piotrette",
+    "Piotria",
+    "Sofiael",
+    "Sofiaia",
+    "Verako",
+    "Viktorov"
+  ],
+  "clues_text": [
+    "Elsaov is a parent of Olgaina or of Anoukina.",
+    "Piotrette has exactly 3 children in this list.",
+    "Elsaov is a grandparent of Elsaette.",
+    "Elsaov has exactly 4 children in this list.",
+    "Elsaov is a grandparent of Junoko.",
+    "Elsaov is a grandparent of Norako.",
+    "Verako is a parent of Elsaette or of Karl.",
+    "Viktorov is a parent of Ingridsen or of Luciael.",
+    "Olgaette has exactly 3 children in this list.",
+    "Olgaette is a grandparent of Freyaia.",
+    "Exactly 13 of the people listed have no parents in this list.",
+    "Olgaina has exactly 1 child in this list.",
+    "Olgaina is a parent of Ingridsen or of Elsaette.",
+    "Norael has no children in this list.",
+    "Norako is an aunt or uncle of Emilov.",
+    "Darioov is a parent of Freyaia or of Olgaina.",
+    "Sofiael is a parent of Hugoette or of Norako.",
+    "Verako is a grandparent of Luciael.",
+    "Emilov has no children in this list.",
+    "Piotrette is a grandparent of Anoukina.",
+    "Anoukina has no children in this list.",
+    "Gustav and Irisia share at least one parent.",
+    "Piotrette is a grandparent of Ingridsen.",
+    "Hugoette has no children in this list.",
+    "Leonus has exactly 1 child in this list.",
+    "Sofiael has exactly 1 child in this list.",
+    "Olgaette is a parent of Junoko or of Gustav.",
+    "Luciael and Norael have the same two parents.",
+    "Freyako has exactly 1 child in this list.",
+    "Bruno is a parent of Irisia or of Darioov.",
+    "Anoukina and Elsaette have the same two parents.",
+    "Piotrette is a parent of Gustav or of Verako.",
+    "Emilina is an aunt or uncle of Ingridsen.",
+    "Norako has exactly 1 child in this list.",
+    "Gustav is an aunt or uncle of Piotria.",
+    "Sofiaia has exactly 3 children in this list.",
+    "Freyako and Hugoette share at least one parent.",
+    "Hugoette and Norako share exactly one parent (half-siblings).",
+    "Gustav has exactly 4 children in this list.",
+    "Olgaette is a grandparent of Emilov.",
+    "Sofiaia is a parent of Lenako or of Freyaia.",
+    "Viktorov has exactly 1 child in this list.",
+    "Emilina is a grandparent of Lenako.",
+    "Elsaette has no children in this list.",
+    "Luciael has no children in this list."
+  ],
+  "clues_structured": [
+    [
+      "or_parent",
+      "Elsaov",
+      "Olgaina",
+      "Anoukina"
+    ],
+    [
+      "n_children",
+      "Piotrette",
+      3
+    ],
+    [
+      "grand",
+      "Elsaov",
+      "Elsaette"
+    ],
+    [
+      "n_children",
+      "Elsaov",
+      4
+    ],
+    [
+      "grand",
+      "Elsaov",
+      "Junoko"
+    ],
+    [
+      "grand",
+      "Elsaov",
+      "Norako"
+    ],
+    [
+      "or_parent",
+      "Verako",
+      "Elsaette",
+      "Karl"
+    ],
+    [
+      "or_parent",
+      "Viktorov",
+      "Ingridsen",
+      "Luciael"
+    ],
+    [
+      "n_children",
+      "Olgaette",
+      3
+    ],
+    [
+      "grand",
+      "Olgaette",
+      "Freyaia"
+    ],
+    [
+      "n_founders",
+      13
+    ],
+    [
+      "n_children",
+      "Olgaina",
+      1
+    ],
+    [
+      "or_parent",
+      "Olgaina",
+      "Ingridsen",
+      "Elsaette"
+    ],
+    [
+      "childless",
+      "Norael"
+    ],
+    [
+      "auncle",
+      "Norako",
+      "Emilov"
+    ],
+    [
+      "or_parent",
+      "Darioov",
+      "Freyaia",
+      "Olgaina"
+    ],
+    [
+      "or_parent",
+      "Sofiael",
+      "Hugoette",
+      "Norako"
+    ],
+    [
+      "grand",
+      "Verako",
+      "Luciael"
+    ],
+    [
+      "childless",
+      "Emilov"
+    ],
+    [
+      "grand",
+      "Piotrette",
+      "Anoukina"
+    ],
+    [
+      "childless",
+      "Anoukina"
+    ],
+    [
+      "sibling",
+      "Gustav",
+      "Irisia"
+    ],
+    [
+      "grand",
+      "Piotrette",
+      "Ingridsen"
+    ],
+    [
+      "childless",
+      "Hugoette"
+    ],
+    [
+      "n_children",
+      "Leonus",
+      1
+    ],
+    [
+      "n_children",
+      "Sofiael",
+      1
+    ],
+    [
+      "or_parent",
+      "Olgaette",
+      "Junoko",
+      "Gustav"
+    ],
+    [
+      "sameparents",
+      "Luciael",
+      "Norael"
+    ],
+    [
+      "n_children",
+      "Freyako",
+      1
+    ],
+    [
+      "or_parent",
+      "Bruno",
+      "Irisia",
+      "Darioov"
+    ],
+    [
+      "sameparents",
+      "Anoukina",
+      "Elsaette"
+    ],
+    [
+      "or_parent",
+      "Piotrette",
+      "Gustav",
+      "Verako"
+    ],
+    [
+      "auncle",
+      "Emilina",
+      "Ingridsen"
+    ],
+    [
+      "n_children",
+      "Norako",
+      1
+    ],
+    [
+      "auncle",
+      "Gustav",
+      "Piotria"
+    ],
+    [
+      "n_children",
+      "Sofiaia",
+      3
+    ],
+    [
+      "sibling",
+      "Freyako",
+      "Hugoette"
+    ],
+    [
+      "halfsib",
+      "Hugoette",
+      "Norako"
+    ],
+    [
+      "n_children",
+      "Gustav",
+      4
+    ],
+    [
+      "grand",
+      "Olgaette",
+      "Emilov"
+    ],
+    [
+      "or_parent",
+      "Sofiaia",
+      "Lenako",
+      "Freyaia"
+    ],
+    [
+      "n_children",
+      "Viktorov",
+      1
+    ],
+    [
+      "grand",
+      "Emilina",
+      "Lenako"
+    ],
+    [
+      "childless",
+      "Elsaette"
+    ],
+    [
+      "childless",
+      "Luciael"
+    ]
+  ],
+  "truth": {
+    "Piotrette": [],
+    "Elsaov": [],
+    "Gustav": [
+      "Elsaov",
+      "Piotrette"
+    ],
+    "Olgaette": [],
+    "Olgaina": [
+      "Elsaov",
+      "Piotrette"
+    ],
+    "Viktorov": [],
+    "Emilina": [
+      "Elsaov",
+      "Piotrette"
+    ],
+    "Verako": [],
+    "Bruno": [],
+    "Irisia": [
+      "Bruno",
+      "Elsaov"
+    ],
+    "Junoko": [
+      "Gustav",
+      "Olgaette"
+    ],
+    "Norako": [
+      "Gustav",
+      "Olgaette"
+    ],
+    "Darioov": [],
+    "Freyako": [
+      "Gustav",
+      "Olgaette"
+    ],
+    "Leonus": [],
+    "Sofiael": [],
+    "Hugoette": [
+      "Gustav",
+      "Sofiael"
+    ],
+    "Ingridsen": [
+      "Olgaina",
+      "Viktorov"
+    ],
+    "Piotria": [
+      "Emilina",
+      "Verako"
+    ],
+    "Sofiaia": [],
+    "Anoukina": [
+      "Emilina",
+      "Verako"
+    ],
+    "Elsaette": [
+      "Emilina",
+      "Verako"
+    ],
+    "Freyaia": [
+      "Darioov",
+      "Norako"
+    ],
+    "Karl": [],
+    "Emilov": [
+      "Freyako",
+      "Leonus"
+    ],
+    "Junosen": [],
+    "Luciael": [
+      "Piotria",
+      "Sofiaia"
+    ],
+    "Norael": [
+      "Piotria",
+      "Sofiaia"
+    ],
+    "Darioko": [],
+    "Lenako": [
+      "Piotria",
+      "Sofiaia"
+    ]
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (30): Anoukina, Bruno, Darioko, Darioov, Elsaette, Elsaov, Emilina, Emilov, Freyaia, Freyako, Gustav, Hugoette, Ingridsen, Irisia, Junoko, Junosen, Karl, Lenako, Leonus, Luciael, Norael, Norako, Olgaette, Olgaina, Piotrette, Piotria, Sofiael, Sofiaia, Verako, Viktorov.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Elsaov is a parent of Olgaina or of Anoukina.\n  - Piotrette has exactly 3 children in this list.\n  - Elsaov is a grandparent of Elsaette.\n  - Elsaov has exactly 4 children in this list.\n  - Elsaov is a grandparent of Junoko.\n  - Elsaov is a grandparent of Norako.\n  - Verako is a parent of Elsaette or of Karl.\n  - Viktorov is a parent of Ingridsen or of Luciael.\n  - Olgaette has exactly 3 children in this list.\n  - Olgaette is a grandparent of Freyaia.\n  - Exactly 13 of the people listed have no parents in this list.\n  - Olgaina has exactly 1 child in this list.\n  - Olgaina is a parent of Ingridsen or of Elsaette.\n  - Norael has no children in this list.\n  - Norako is an aunt or uncle of Emilov.\n  - Darioov is a parent of Freyaia or of Olgaina.\n  - Sofiael is a parent of Hugoette or of Norako.\n  - Verako is a grandparent of Luciael.\n  - Emilov has no children in this list.\n  - Piotrette is a grandparent of Anoukina.\n  - Anoukina has no children in this list.\n  - Gustav and Irisia share at least one parent.\n  - Piotrette is a grandparent of Ingridsen.\n  - Hugoette has no children in this list.\n  - Leonus has exactly 1 child in this list.\n  - Sofiael has exactly 1 child in this list.\n  - Olgaette is a parent of Junoko or of Gustav.\n  - Luciael and Norael have the same two parents.\n  - Freyako has exactly 1 child in this list.\n  - Bruno is a parent of Irisia or of Darioov.\n  - Anoukina and Elsaette have the same two parents.\n  - Piotrette is a parent of Gustav or of Verako.\n  - Emilina is an aunt or uncle of Ingridsen.\n  - Norako has exactly 1 child in this list.\n  - Gustav is an aunt or uncle of Piotria.\n  - Sofiaia has exactly 3 children in this list.\n  - Freyako and Hugoette share at least one parent.\n  - Hugoette and Norako share exactly one parent (half-siblings).\n  - Gustav has exactly 4 children in this list.\n  - Olgaette is a grandparent of Emilov.\n  - Sofiaia is a parent of Lenako or of Freyaia.\n  - Viktorov has exactly 1 child in this list.\n  - Emilina is a grandparent of Lenako.\n  - Elsaette has no children in this list.\n  - Luciael has no children in this list.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 30,
+    "n_founders": 13,
+    "n_edges": 34,
+    "n_clues": 45,
+    "n_direct": 0,
+    "n_nonlocal": 18,
+    "n_indirect": 27
+  }
+}

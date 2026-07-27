@@ -1,0 +1,358 @@
+{
+  "id": "gen4b3_s1169",
+  "created": "2026-07-27T11:03:07.340538+00:00",
+  "generator": {
+    "seed": 1169,
+    "generations": 4,
+    "branching": 3,
+    "remarriage": 0.35,
+    "sat_budget": 700,
+    "sat_calls_used": 292,
+    "uniqueness": "SAT-proven (model found, blocking clause, UNSAT)"
+  },
+  "people": [
+    "Antonia",
+    "Antonov",
+    "Arloette",
+    "Biancaia",
+    "Biancasen",
+    "Cyrusia",
+    "Cyrusko",
+    "Darioard",
+    "Delphineina",
+    "Delphinesen",
+    "Elsaov",
+    "Emil",
+    "Emilard",
+    "Felix",
+    "Freyaus",
+    "Ingridard",
+    "Ingridette",
+    "Iris",
+    "Junoia",
+    "Leonsen",
+    "Marcosen",
+    "Miraia",
+    "Mirasen",
+    "Olgael",
+    "Ottoko",
+    "Ottous",
+    "Petraov",
+    "Piotrette",
+    "Piotrov",
+    "Rafaelel",
+    "Veraia",
+    "Verako",
+    "Viktorko"
+  ],
+  "clues_text": [
+    "Ingridard is a grandparent of Emil.",
+    "Junoia is a parent of Delphinesen or of Ottous.",
+    "Viktorko is an aunt or uncle of Ingridette.",
+    "Elsaov has exactly 4 children in this list.",
+    "Darioard and Delphinesen have the same two parents.",
+    "Piotrov is a parent of Petraov or of Ottoko.",
+    "Leonsen is a grandparent of Ingridette.",
+    "Antonia has exactly 3 children in this list.",
+    "Ingridard has exactly 3 children in this list.",
+    "Leonsen has exactly 3 children in this list.",
+    "Cyrusko is an aunt or uncle of Viktorko.",
+    "Felix has exactly 3 children in this list.",
+    "Exactly 16 of the people listed have no parents in this list.",
+    "Leonsen is a grandparent of Biancasen.",
+    "Cyrusko and Leonsen have the same two parents.",
+    "Ingridard is a grandparent of Arloette.",
+    "Emil and Ingridette share at least one parent.",
+    "Antonia is a parent of Arloette or of Verako.",
+    "Cyrusia and Rafaelel have the same two parents.",
+    "Olgael is a parent of Petraov or of Delphinesen.",
+    "Miraia has exactly 4 children in this list.",
+    "Emil and Petraov have the same two parents.",
+    "Emilard has exactly 1 child in this list.",
+    "Biancaia and Iris share exactly one parent (half-siblings).",
+    "Ottous is a parent of Biancasen or of Emilard.",
+    "Olgael is an aunt or uncle of Arloette.",
+    "Viktorko has exactly 3 children in this list.",
+    "Piotrette is a parent of Biancaia or of Viktorko.",
+    "Viktorko is an aunt or uncle of Arloette.",
+    "Viktorko is an aunt or uncle of Biancasen.",
+    "Cyrusko and Iris have the same two parents.",
+    "Delphinesen and Freyaus have the same two parents.",
+    "Miraia is a parent of Iris or of Junoia.",
+    "Ingridard is a grandparent of Freyaus."
+  ],
+  "clues_structured": [
+    [
+      "grand",
+      "Ingridard",
+      "Emil"
+    ],
+    [
+      "or_parent",
+      "Junoia",
+      "Delphinesen",
+      "Ottous"
+    ],
+    [
+      "auncle",
+      "Viktorko",
+      "Ingridette"
+    ],
+    [
+      "n_children",
+      "Elsaov",
+      4
+    ],
+    [
+      "sameparents",
+      "Darioard",
+      "Delphinesen"
+    ],
+    [
+      "or_parent",
+      "Piotrov",
+      "Petraov",
+      "Ottoko"
+    ],
+    [
+      "grand",
+      "Leonsen",
+      "Ingridette"
+    ],
+    [
+      "n_children",
+      "Antonia",
+      3
+    ],
+    [
+      "n_children",
+      "Ingridard",
+      3
+    ],
+    [
+      "n_children",
+      "Leonsen",
+      3
+    ],
+    [
+      "auncle",
+      "Cyrusko",
+      "Viktorko"
+    ],
+    [
+      "n_children",
+      "Felix",
+      3
+    ],
+    [
+      "n_founders",
+      16
+    ],
+    [
+      "grand",
+      "Leonsen",
+      "Biancasen"
+    ],
+    [
+      "sameparents",
+      "Cyrusko",
+      "Leonsen"
+    ],
+    [
+      "grand",
+      "Ingridard",
+      "Arloette"
+    ],
+    [
+      "sibling",
+      "Emil",
+      "Ingridette"
+    ],
+    [
+      "or_parent",
+      "Antonia",
+      "Arloette",
+      "Verako"
+    ],
+    [
+      "sameparents",
+      "Cyrusia",
+      "Rafaelel"
+    ],
+    [
+      "or_parent",
+      "Olgael",
+      "Petraov",
+      "Delphinesen"
+    ],
+    [
+      "n_children",
+      "Miraia",
+      4
+    ],
+    [
+      "sameparents",
+      "Emil",
+      "Petraov"
+    ],
+    [
+      "n_children",
+      "Emilard",
+      1
+    ],
+    [
+      "halfsib",
+      "Biancaia",
+      "Iris"
+    ],
+    [
+      "or_parent",
+      "Ottous",
+      "Biancasen",
+      "Emilard"
+    ],
+    [
+      "auncle",
+      "Olgael",
+      "Arloette"
+    ],
+    [
+      "n_children",
+      "Viktorko",
+      3
+    ],
+    [
+      "or_parent",
+      "Piotrette",
+      "Biancaia",
+      "Viktorko"
+    ],
+    [
+      "auncle",
+      "Viktorko",
+      "Arloette"
+    ],
+    [
+      "auncle",
+      "Viktorko",
+      "Biancasen"
+    ],
+    [
+      "sameparents",
+      "Cyrusko",
+      "Iris"
+    ],
+    [
+      "sameparents",
+      "Delphinesen",
+      "Freyaus"
+    ],
+    [
+      "or_parent",
+      "Miraia",
+      "Iris",
+      "Junoia"
+    ],
+    [
+      "grand",
+      "Ingridard",
+      "Freyaus"
+    ]
+  ],
+  "truth": {
+    "Felix": [],
+    "Miraia": [],
+    "Cyrusko": [
+      "Felix",
+      "Miraia"
+    ],
+    "Iris": [
+      "Felix",
+      "Miraia"
+    ],
+    "Leonsen": [
+      "Felix",
+      "Miraia"
+    ],
+    "Ingridard": [],
+    "Piotrette": [],
+    "Biancaia": [
+      "Miraia",
+      "Piotrette"
+    ],
+    "Elsaov": [
+      "Ingridard",
+      "Leonsen"
+    ],
+    "Antonia": [],
+    "Olgael": [
+      "Ingridard",
+      "Leonsen"
+    ],
+    "Piotrov": [],
+    "Viktorko": [
+      "Ingridard",
+      "Leonsen"
+    ],
+    "Junoia": [],
+    "Rafaelel": [
+      "Antonia",
+      "Elsaov"
+    ],
+    "Cyrusia": [
+      "Antonia",
+      "Elsaov"
+    ],
+    "Verako": [],
+    "Arloette": [
+      "Antonia",
+      "Elsaov"
+    ],
+    "Delphineina": [],
+    "Ottous": [],
+    "Biancasen": [
+      "Elsaov",
+      "Ottous"
+    ],
+    "Emil": [
+      "Olgael",
+      "Piotrov"
+    ],
+    "Veraia": [],
+    "Petraov": [
+      "Olgael",
+      "Piotrov"
+    ],
+    "Marcosen": [],
+    "Emilard": [],
+    "Ingridette": [
+      "Emilard",
+      "Olgael"
+    ],
+    "Darioard": [
+      "Junoia",
+      "Viktorko"
+    ],
+    "Mirasen": [],
+    "Freyaus": [
+      "Junoia",
+      "Viktorko"
+    ],
+    "Antonov": [],
+    "Delphinesen": [
+      "Junoia",
+      "Viktorko"
+    ],
+    "Ottoko": []
+  },
+  "prompt": "Reconstruct the family tree from the clues below.\nPeople (33): Antonia, Antonov, Arloette, Biancaia, Biancasen, Cyrusia, Cyrusko, Darioard, Delphineina, Delphinesen, Elsaov, Emil, Emilard, Felix, Freyaus, Ingridard, Ingridette, Iris, Junoia, Leonsen, Marcosen, Miraia, Mirasen, Olgael, Ottoko, Ottous, Petraov, Piotrette, Piotrov, Rafaelel, Veraia, Verako, Viktorko.\nEach person either has exactly two parents (both named in this list), or has no parents in this list. Parents are an unordered pair; no sexes are involved. Nobody can be their own ancestor. Some people are half-siblings (sharing exactly one parent), so 'sharing a parent' does NOT imply having the same two parents.\n\nClues (in no particular order):\n  - Ingridard is a grandparent of Emil.\n  - Junoia is a parent of Delphinesen or of Ottous.\n  - Viktorko is an aunt or uncle of Ingridette.\n  - Elsaov has exactly 4 children in this list.\n  - Darioard and Delphinesen have the same two parents.\n  - Piotrov is a parent of Petraov or of Ottoko.\n  - Leonsen is a grandparent of Ingridette.\n  - Antonia has exactly 3 children in this list.\n  - Ingridard has exactly 3 children in this list.\n  - Leonsen has exactly 3 children in this list.\n  - Cyrusko is an aunt or uncle of Viktorko.\n  - Felix has exactly 3 children in this list.\n  - Exactly 16 of the people listed have no parents in this list.\n  - Leonsen is a grandparent of Biancasen.\n  - Cyrusko and Leonsen have the same two parents.\n  - Ingridard is a grandparent of Arloette.\n  - Emil and Ingridette share at least one parent.\n  - Antonia is a parent of Arloette or of Verako.\n  - Cyrusia and Rafaelel have the same two parents.\n  - Olgael is a parent of Petraov or of Delphinesen.\n  - Miraia has exactly 4 children in this list.\n  - Emil and Petraov have the same two parents.\n  - Emilard has exactly 1 child in this list.\n  - Biancaia and Iris share exactly one parent (half-siblings).\n  - Ottous is a parent of Biancasen or of Emilard.\n  - Olgael is an aunt or uncle of Arloette.\n  - Viktorko has exactly 3 children in this list.\n  - Piotrette is a parent of Biancaia or of Viktorko.\n  - Viktorko is an aunt or uncle of Arloette.\n  - Viktorko is an aunt or uncle of Biancasen.\n  - Cyrusko and Iris have the same two parents.\n  - Delphinesen and Freyaus have the same two parents.\n  - Miraia is a parent of Iris or of Junoia.\n  - Ingridard is a grandparent of Freyaus.\n\nOutput ONLY JSON: {\"parents\": {\"Name\": [\"P1\", \"P2\"], ...}} for every person (order irrelevant; empty list if the person has no parents in the list).",
+  "stats": {
+    "n_people": 33,
+    "n_founders": 16,
+    "n_edges": 34,
+    "n_clues": 34,
+    "n_direct": 0,
+    "n_nonlocal": 9,
+    "n_indirect": 25
+  }
+}
