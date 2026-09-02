@@ -17,7 +17,7 @@ from pathlib import Path
 from model_card import PRICING, run_cost
 
 ROOT = Path(__file__).parent
-CAMPAIGNS = ("study", "gen25")
+CAMPAIGNS = ("study", "gen25", "gen38")
 
 # satgen's structured clue kinds -> the names indep_check/parse emits
 KIND_ALIAS = {"or_parent": "either", "sameparents": "sametwo",

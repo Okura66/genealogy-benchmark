@@ -263,7 +263,7 @@ model (per-campaign, per-instance and per-run tables). Built from `cards/` by
 | `instances/*.json` | Self-contained benchmark instances: people, clues, ground truth, prompt, generator seed/params, SAT proof metadata. **Replayability lives here.** |
 | `runs/*.json` | One file per run: full raw data (output, reasoning summary, token usage, timing, cost basis, served model version, timestamp). |
 | `cards/*.md` | Generated model cards and cross-model comparison. |
-| `cards/study_data.json` | Generated compact per-run blob (campaigns `study` + `gen25`) used by the report. |
+| `cards/study_data.json` | Generated compact per-run blob (campaigns `study` + `gen25` + `gen38` — the `CAMPAIGNS` tuple in `report_data.py`) used by the report. |
 | `cards/study_report.html` | Interactive standalone report. Hand-maintained; embeds a copy of `study_data.json`. |
 | `eval_harness.py` | Provider-agnostic runner (`--instances`, `--runs`, `--parallel`). |
 | `providers.py` | Normalized adapters: Anthropic / OpenAI / Gemini. |

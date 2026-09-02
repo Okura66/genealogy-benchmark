@@ -40,7 +40,8 @@ scores and cards are derived artifacts that CI can recompute and verify.
    ```
 
    `cards/study_report.html` is hand-maintained and embeds a copy of
-   `study_data.json` inline; if your runs land in campaign `study` or `gen25`,
+   `study_data.json` inline; if your runs land in a campaign listed in
+   `CAMPAIGNS` in `report_data.py` (`study`, `gen25`, `gen38`),
    re-paste that file into its `const DATA = …` assignment too.
 6. Self-check before pushing:
 
@@ -92,7 +93,9 @@ CI (`.github/workflows/validate.yml`) runs the `score_xl.py` self-test, then
 - [ ] `uv run validate_contribution.py` passes locally
 - [ ] `uv run rescore.py --dry-run` reports 0 files would change
 - [ ] Derived artifacts regenerated (`uv run model_card.py`, `uv run report_data.py`)
-- [ ] `cards/study_report.html` re-embedded, if you touched `study` or `gen25`
+- [ ] `cards/study_report.html` re-embedded, if you touched a campaign in
+      `CAMPAIGNS` (`study`, `gen25`, `gen38`) — and its MODELS/GENS arrays
+      extended if you added a model or a campaign to that tuple
 - [ ] Pricing entry added with a source and a date
 - [ ] PR description states: model, served version(s), date(s), total cost,
       the `--tag` used, and anything unusual (rate limiting, retries, refusals)
