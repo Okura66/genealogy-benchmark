@@ -213,6 +213,14 @@ Paired per instance (n=20, df=19; |t|>2.093 significant at 95%): 3.7 − 3.6
 **+0.071** (t=2.68, wins 16/20); 3.8 − 3.6 **+0.203** (t=6.60, 19/20);
 3.8 − 3.7 **+0.132** (t=3.79, 15/20) — all three significant.
 
+Same basis as the tables above: mean of per-instance means, ± sd across the 20
+instances, so every model is weighted identically per puzzle. The per-campaign
+rows in `cards/` average **runs** instead and therefore read slightly
+differently (3.8-flash: 0.774 ± 0.215 there against 0.775 ± 0.160 here) — the
+cards say so in their own notes; neither figure is wrong, they answer different
+questions. The `solved exactly` and `delivered` columns use all 60 runs as
+their denominator.
+
 **3.8-flash is the first model here past 0.75, and it gets there as a Flash.**
 It also doubles the exact-solve count of the best previous model (20/60 against
 3.1-pro's 10/60) — the first real movement in the `identical` column, which is
