@@ -216,6 +216,18 @@
     so <b>a cross-model comparison that does not hold the thinking setting fixed means little</b>. Returns
     diminish but never turn negative: the first step costs about half as much per point of score as the last.
     Campaign <code>sweep36</code>, one model — not shown on this page's charts.</p>
+  <p class="note"><b>Why the <code>3.8-flash</code> panel makes a right angle.</b> That shape is in the data,
+    not in the plotting. Its 60 runs fall into two groups with nothing between them: <b>19 runs stopped
+    between 26,727 and 59,391 thinking tokens and every one of them reconstructed the tree exactly</b>
+    (the flat arm at y&nbsp;=&nbsp;1.0), while <b>39 runs pile into a 7-token window around 61,440</b>
+    &mdash; an internal thinking limit, not a budget this repo sets &mdash; <b>and none of those is exact</b>
+    (the vertical arm, spanning 0.294 to 0.969). Two further runs overran the plateau, at 79,674 and 86,987,
+    and split one each way. So the model appears to stop as soon as it has the answer and otherwise to run
+    until it gives up. No other model here clusters like that: their largest 10-token bucket holds 2 runs
+    (3&nbsp;%) against 42&nbsp;% for 3.8-flash. Read the arrow the right way round &mdash; the token count is
+    an <i>outcome</i> of solving, not the cause of it, so this is not evidence that thinking longer helps or
+    hurts. It does mean that for this model, on this benchmark, <b>where a run stopped tells you whether it
+    is right</b>, without looking at its answer.</p>
   <div class="card"><div id="facets"></div></div>
 
   <h2>Cost efficiency</h2>

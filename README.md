@@ -235,10 +235,35 @@ generation axis.
 
 **Read 3.8's delivery rate.** Its single unscored run out of 60 is a truncation,
 not a reasoning failure: `MAX_TOKENS` at 63,996 of the 64,000 budget — 61,438
-thinking tokens against 2,558 of answer. This model spends its whole budget by
-default and its own ceiling (65,536) sits only 1,536 tokens further out, so
-raising the cap would not have saved that run. Expect occasional truncation on
-3.8 and report it rather than dropping it.
+thinking tokens against 2,558 of answer. Three runs in all stopped on
+`MAX_TOKENS`; the other two still delivered a parsable tree (one of them a
+perfect one). Expect occasional truncation on 3.8, and report it rather than
+dropping it.
+
+**3.8-flash stops thinking when it has solved the puzzle, and otherwise runs
+into a plateau.** Its 60 runs split into two groups with nothing in between:
+
+| reasoning tokens | runs | exact solves | edge_acc range |
+|---|---|---|---|
+| 26,727 – 59,391 | 19 | **19/19** | 1.000 throughout |
+| 61,436 – 61,443 | 39 | **0/39** | 0.294 – 0.969 |
+| 79,674 and 86,987 | 2 | 1/2 | 0.633 and 1.000 |
+
+39 of 60 runs land inside a **7-token window** around 61,440 (= 60 × 1024), an
+internal thinking limit rather than anything this repo sets — the other three
+models in this comparison show no such clustering (their largest 10-token
+bucket holds 2 runs, 3 %, against 42 % for 3.8). Every run that finished below
+that plateau reconstructed the tree exactly; no run that hit it did. The two
+that overran it split one each way.
+
+The direction of that arrow matters: token count is an **outcome** of solving,
+not a lever that causes it. This says nothing about whether making 3.8 think
+longer would help — `sweep36` is the only controlled evidence on that question
+and it covers a different model. What it does give is a **free reject signal**:
+for this model, on this benchmark, whether a run stopped early tells you
+whether it is right, without looking at the answer or the clues. That is
+cheaper than the clue check described under *No tools — and no harness either*,
+and it is exactly the kind of signal a harness would exploit.
 
 Prices: 3.7 and 3.8 are entered in `PRICING` at their **standard** rate
 ($1.50/$7.50 per Mtok), the same basis as the 3.6-flash entry above. Both list

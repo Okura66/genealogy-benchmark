@@ -1,6 +1,6 @@
 # Model comparison — mean edge_accuracy per instance
 
-Generated 2026-09-02 18:56 UTC. First one table with every model side by side on the shared instance pool, then one section per campaign (tag). Apart from that first table, which states the campaign and reasoning parameter behind each column, campaigns are **not** pooled: they can differ in reasoning configuration and instance coverage. Per-model detail in `cards/<model>.md`.
+Generated 2026-09-02 19:12 UTC. First one table with every model side by side on the shared instance pool, then one section per campaign (tag). Apart from that first table, which states the campaign and reasoning parameter behind each column, campaigns are **not** pooled: they can differ in reasoning configuration and instance coverage. Per-model detail in `cards/<model>.md`.
 
 ## All models — the 20 shared instances
 
