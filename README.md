@@ -205,18 +205,18 @@ here: it predates `thinking_param` and sent the legacy budget.
 
 | Model | edge_acc (mean ± sd) | solved exactly | delivered | reasoning tokens/run | $/run |
 |---|---|---|---|---|---|
-| gemini-3.6-flash (`sweep36` HIGH) | 0.572 ± 0.110 | 2/60 | 60/60 | 37,477 | $0.285 |
-| gemini-3.7-flash | 0.643 ± 0.159 | 7/60 | 60/60 | 40,306 | $0.307 |
-| **gemini-3.8-flash** | **0.775 ± 0.160** | **20/60** | 59/60 | 56,506 | $0.429 |
+| gemini-3.6-flash (`sweep36` HIGH) | 0.572 ± 0.113 | 2/60 | 60/60 | 37,477 | $0.285 |
+| gemini-3.7-flash | 0.643 ± 0.163 | 7/60 | 60/60 | 40,306 | $0.307 |
+| **gemini-3.8-flash** | **0.775 ± 0.164** | **20/60** | 59/60 | 56,506 | $0.429 |
 
 Paired per instance (n=20, df=19; |t|>2.093 significant at 95%): 3.7 − 3.6
 **+0.071** (t=2.68, wins 16/20); 3.8 − 3.6 **+0.203** (t=6.60, 19/20);
 3.8 − 3.7 **+0.132** (t=3.79, 15/20) — all three significant.
 
-Same basis as the tables above: mean of per-instance means, ± sd across the 20
-instances, so every model is weighted identically per puzzle. The per-campaign
+Same basis as the tables above: mean of per-instance means, ± sample sd
+across the 20 instances, so every model is weighted identically per puzzle. The per-campaign
 rows in `cards/` average **runs** instead and therefore read slightly
-differently (3.8-flash: 0.774 ± 0.215 there against 0.775 ± 0.160 here) — the
+differently (3.8-flash: 0.774 ± 0.215 there against 0.775 ± 0.164 here) — the
 cards say so in their own notes; neither figure is wrong, they answer different
 questions. The `solved exactly` and `delivered` columns use all 60 runs as
 their denominator.
@@ -246,7 +246,10 @@ at a promotional half price through 2026-12-31, so the actual bill for this
 campaign was about half the $44.13 the `$/run` column implies.
 
 Full details: [`cards/`](cards/) (per-model cards + paired comparison) and the
-interactive report `cards/study_report.html`.
+interactive report `cards/study_report.html`. For **all models side by side on
+the 20 shared instances** — the only table in the repo that puts campaigns in
+one grid, with each column's campaign and reasoning parameter named above it —
+see the first section of [`cards/comparison.md`](cards/comparison.md).
 
 📊 **Browse it all online: <https://okura66.github.io/genealogy-benchmark/>** —
 the interactive report, the paired cross-model comparison, and one page per

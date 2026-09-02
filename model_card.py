@@ -293,6 +293,129 @@ def build_card(model: str, runs: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+SHARED_POOL = sorted(p.stem for p in INSTANCES_DIR.glob("*.json"))
+
+# Priority used to pick ONE run group per model for the all-models table below.
+# Lower is better. A recorded thinking_level=HIGH wins, because that is the
+# ceiling of the Gemini 3 ladder and the setting the standard campaign asks for;
+# then the 2.5 family's uncapped dynamic budget; then the original `study` runs,
+# whose parameter was never recorded.
+def _basis_rank(param: dict | None) -> tuple[int, int]:
+    if param and param.get("thinking_level") == "HIGH":
+        return (0, 0)
+    if param and param.get("thinking_budget") == -1:
+        return (1, 0)
+    if not param:
+        return (2, 0)
+    return (3, 0)
+
+
+def pick_basis(runs: list[dict]) -> tuple[str, str, list[dict]] | None:
+    """Pick the single (campaign, param) group of `runs` that best represents a
+    model on the shared instance pool: full coverage of all 20 instances first,
+    then the ranking above, then the larger group.
+
+    Returns (tag, param label, runs) or None when no group covers the pool.
+    """
+    groups: dict[tuple[str, str], list[dict]] = {}
+    for r in runs:
+        if not r.get("instance_id"):
+            continue
+        param = r.get("thinking_param")
+        k = (r.get("tag") or "(none)",
+             json.dumps(param, sort_keys=True) if param else "not recorded")
+        groups.setdefault(k, []).append(r)
+    full = {k: rs for k, rs in groups.items()
+            if {r["instance_id"] for r in rs} >= set(SHARED_POOL)}
+    if not full:
+        return None
+    (tag, plabel), rs = min(
+        full.items(),
+        key=lambda kv: (_basis_rank((kv[1][0].get("thinking_param"))),
+                        -len(kv[1]), kv[0][0]))
+    return tag, plabel, rs
+
+
+def build_overall(by_model: dict[str, list[dict]]) -> list[str]:
+    """One table with every model side by side on the 20 shared instances.
+
+    This is the only place in the repo that puts runs from different campaigns
+    in one table, so each column states the campaign and the reasoning
+    parameter it came from and the caveat sits directly above it. It exists
+    because the per-campaign sections below, taken alone, never let you see all
+    models at once — and the README already pools `study` with `gen25` in its
+    generational table, so refusing to do it here only hid the mixing.
+    """
+    chosen = {m: pick_basis(rs) for m, rs in by_model.items()}
+    chosen = {m: c for m, c in chosen.items() if c}
+    if len(chosen) < 2:
+        return []
+
+    def cell_mean(m: str, inst: str) -> float | None:
+        accs = [r["score"]["edge_accuracy"] for r in chosen[m][2]
+                if r["instance_id"] == inst
+                and "edge_accuracy" in (r.get("score") or {})]
+        return statistics.mean(accs) if accs else None
+
+    models = sorted(chosen, key=lambda m: -statistics.mean(
+        [v for v in (cell_mean(m, i) for i in SHARED_POOL) if v is not None]))
+    params = {c[1] for c in chosen.values()}
+
+    lines = [
+        "",
+        "## All models — the 20 shared instances",
+        "",
+        f"{len(models)} models, {len(SHARED_POOL)} instances, one column per "
+        "model. Unlike every section below, this table **does** put different "
+        "campaigns side by side — the only way to see all models at once.",
+        "",
+    ]
+    if len(params) > 1:
+        lines += [
+            "⚠️ **The reasoning configuration is not identical across columns** "
+            "(see the per-column basis below), and campaign `sweep36` measured "
+            "that this setting moves `edge_accuracy` by up to +0.295 on a single "
+            "model — comparable to the whole spread between models. So read "
+            "differences between columns with different parameters as "
+            "*configuration + model*, never as model alone. Columns sharing a "
+            "parameter are directly comparable.",
+            "",
+        ]
+    lines += ["Basis of each column:", ""]
+    for m in models:
+        tag, plabel, rs = chosen[m]
+        lines.append(f"- `{m}` — campaign `{tag}`, "
+                     + (f"parameter `{plabel}`" if plabel != "not recorded"
+                        else "**parameter not recorded**")
+                     + f", {len(rs)} runs")
+    lines += [
+        "",
+        "| instance | " + " | ".join(models) + " |",
+        "|---|" + "---|" * len(models),
+    ]
+    for i in SHARED_POOL:
+        row = []
+        for m in models:
+            accs = [r["score"]["edge_accuracy"] for r in chosen[m][2]
+                    if r["instance_id"] == i
+                    and "edge_accuracy" in (r.get("score") or {})]
+            row.append(f"{statistics.mean(accs):.3f} (n={len(accs)})"
+                       if accs else "–")
+        lines.append(f"| {i} | " + " | ".join(row) + " |")
+    lines += [
+        "| **mean of the cells above (± sd across instances)** | " + " | ".join(
+            mean_sd([v for v in (cell_mean(m, i) for i in SHARED_POOL)
+                     if v is not None]) for m in models) + " |",
+        "| *exact solves, out of all runs* | " + " | ".join(
+            f"{sum(1 for r in chosen[m][2] if (r.get('score') or {}).get('identical'))}"
+            f"/{len(chosen[m][2])}" for m in models) + " |",
+        "| *delivered (parsable answers)* | " + " | ".join(
+            f"{sum(1 for r in chosen[m][2] if 'edge_accuracy' in (r.get('score') or {}))}"
+            f"/{len(chosen[m][2])}" for m in models) + " |",
+    ]
+    return lines
+
+
 def build_comparison(by_model: dict[str, list[dict]]) -> str:
     """Cross-model paired tables, one section per campaign.
 
@@ -304,10 +427,14 @@ def build_comparison(by_model: dict[str, list[dict]]) -> str:
         "# Model comparison — mean edge_accuracy per instance",
         "",
         f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}. "
-        "One section per campaign (tag) — campaigns are **not** pooled, because "
-        "they can differ in reasoning configuration and instance coverage. "
-        "Per-model detail in `cards/<model>.md`.",
+        "First one table with every model side by side on the shared instance "
+        "pool, then one section per campaign (tag). Apart from that first "
+        "table, which states the campaign and reasoning parameter behind each "
+        "column, campaigns are **not** pooled: they can differ in reasoning "
+        "configuration and instance coverage. Per-model detail in "
+        "`cards/<model>.md`.",
     ]
+    lines += build_overall(by_model)
 
     all_tags = sorted({r.get("tag") or "(none)" for runs in by_model.values()
                        for r in runs})

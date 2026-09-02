@@ -5,7 +5,7 @@
 - **Served model version(s)**: gemini-3.6-flash — providers can retune a model behind a stable name (model drift); check periods and served versions before pooling or comparing runs
 - **Benchmark**: Genealogy — 21 instances: 29–33 people, 30–54 clues (0 direct, 9–33 non-local), 30–34 edges to find; uniqueness SAT-proven per instance
 - **Condition**: pure model via API, no tools, single turn
-- **Runs**: 314 (0 errored) — generated 2026-09-02 18:27 UTC
+- **Runs**: 314 (0 errored) — generated 2026-09-02 18:42 UTC
 
 ## Summary by effort
 
