@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-09-02T17:06:14.537258+00:00",
+  "instance_id": "xl_reference",
+  "instance_file": "score_xl.py",
+  "run_index": 0,
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "effort": "low",
+    "max_tokens": 64000,
+    "condition": "pure-model, no tools"
+  },
+  "duration_s": 4.5,
+  "thinking_param": {
+    "thinking_level": "LOW"
+  },
+  "output_text": "```json\n{\n  \"parents\": {\n    \"Antonel\": [\"Brunous\", \"Gustavina\"],\n    \"Antonina\": [\"Irisina\", \"Tomasus\"],\n    \"Arloko\": [],\n    \"Arlous\": [\"Petraov\", \"Tomasard\"],\n    \"Brunous\": [\"Arloko\", \"Nilsina\"],\n    \"Cyrusko\": [\"Antonina\", \"Leonov\"],\n    \"Darioel\": [\"Arloko\", \"Irisette\"],\n    \"Felixsen\": [\"Petraov\", \"Tomasard\"],\n    \"Freya\": [\"Brunous\", \"Gustavina\"],\n    \"Gretaard\": [\"Juno\", \"Tomasard\"],\n    \"Gretaette\": [],\n    \"Gustavina\": [],\n    \"Halimasen\": [\"Antonina\", \"Petraov\"],\n    \"Irisette\": [],\n    \"Irisina\": [\"Petraina\", \"Tomasus\"],\n    \"Juno\": [],\n    \"Junoina\": [\"Arlous\", \"Junoko\"],\n    \"Junoko\": [],\n    \"Junosen\": [\"Arloko\", \"Irisette\"],\n    \"Lenaus\": [\"Juno\", \"Petraov\"],\n    \"Leonov\": [],\n    \"Nadiaard\": [\"Brunous\", \"Nilsina\"],\n    \"Nadiasen\": [\"Arloko\", \"Irisette\"],\n    \"Nilsina\": [],\n    \"Ottoia\": [\"Arloko\", \"Irisette\"],\n    \"Ottoko\": [],\n    \"Petraina\": [],\n    \"Petraov\": [\"Irisina\", \"Tomasus\"],\n    \"Piotrov\": [\"Antonina\", \"Petraov\"],\n    \"Tomasard\": [\"Nadiaard\", \"Petraina\"],\n    \"Tomasus\": []\n  }\n}\n```",
+  "reasoning_text": "",
+  "usage": {
+    "input_tokens": 787,
+    "output_tokens": 398,
+    "reasoning_tokens": null
+  },
+  "raw_usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 398,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 787,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 787
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1185,
+    "traffic_type": null
+  },
+  "raw_content": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "```json\n{\n  \"parents\": {\n    \"Antonel\": [\"Brunous\", \"Gustavina\"],\n    \"Antonina\": [\"Irisina\", \"Tomasus\"],\n    \"Arloko\": [],\n    \"Arlous\": [\"Petraov\", \"Tomasard\"],\n    \"Brunous\": [\"Arloko\", \"Nilsina\"],\n    \"Cyrusko\": [\"Antonina\", \"Leonov\"],\n    \"Darioel\": [\"Arloko\", \"Irisette\"],\n    \"Felixsen\": [\"Petraov\", \"Tomasard\"],\n    \"Freya\": [\"Brunous\", \"Gustavina\"],\n    \"Gretaard\": [\"Juno\", \"Tomasard\"],\n    \"Gretaette\": [],\n    \"Gustavina\": [],\n    \"Halimasen\": [\"Antonina\", \"Petraov\"],\n    \"Irisette\": [],\n    \"Irisina\": [\"Petraina\", \"Tomasus\"],\n    \"Juno\": [],\n    \"Junoina\": [\"Arlous\", \"Junoko\"],\n    \"Junoko\": [],\n    \"Junosen\": [\"Arloko\", \"Irisette\"],\n    \"Lenaus\": [\"Juno\", \"Petraov\"],\n    \"Leonov\": [],\n    \"Nadiaard\": [\"Brunous\", \"Nilsina\"],\n    \"Nadiasen\": [\"Arloko\", \"Irisette\"],\n    \"Nilsina\": [],\n    \"Ottoia\": [\"Arloko\", \"Irisette\"],\n    \"Ottoko\": [],\n    \"Petraina\": [],\n    \"Petraov\": [\"Irisina\", \"Tomasus\"],\n    \"Piotrov\": [\"Antonina\", \"Petraov\"],\n    \"Tomasard\": [\"Nadiaard\", \"Petraina\"],\n    \"Tomasus\": []\n  }\n}\n```",
+            "thought": null,
+            "thought_signature": "b'\\x12^\\n\\\\\\x01\\x11M2\\x0fZ\\xae\\xea\\xc0P\\x1e \\xf3\\xba\\xb4\\xd9\\\\k\\xf7#\\xac\\x02B?yET\\xb51\\x1a\\xe0\\xf4\\x1c\\xa60\\xab\\xaa\\xaa3\\xb1\\xfd\\x1eX%S\\xf7\\x96\\xbb<\\x9a\\x8f\\x1b\\xd4u\\x8f\\xf0\\xe8\\xfb\\x1f!u\\xc8\\xdf\\xc9\\x7f\\x12\\xac\\x94\\xb2\\xd8\\xa1\\x96o\\xeb:\\xdfW`U\\x0bS\\x96\\x11\\xc2\\xdb\\\\`\\xe2\\x80#\\xcc\\xc3'",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null
+    }
+  ],
+  "stop_reason": "FinishReason.STOP",
+  "response_model": "gemini-3.8-flash",
+  "request_id": "iVeYaoTkCZClkdUPqZOOSQ",
+  "refused": false,
+  "parsed_ok": true,
+  "score": {
+    "edge_accuracy": 0.265,
+    "correct": 9,
+    "missing": 25,
+    "wrong": 31,
+    "total": 34,
+    "legal": true,
+    "valid": false,
+    "identical": false,
+    "verdict": "model error",
+    "first_violated_clue": "n_children Irisette 2"
+  },
+  "batch_id": "20260902_170614",
+  "tag": "smoke38"
+}

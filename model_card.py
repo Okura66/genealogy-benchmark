@@ -44,6 +44,14 @@ PRICING: dict[str, tuple[float, float]] = {
     "claude-opus-5": (5.00, 25.00),
     "claude-haiku-4-5": (1.00, 5.00),
     "gemini-3.6-flash": (1.50, 7.50),
+    # 3.7/3.8 read 2026-09-02 from https://ai.google.dev/gemini-api/docs/pricing
+    # They list at a promotional $0.75/$3.75 through 2026-12-31, reverting to the
+    # figures below on 2027-01-01. Priced here at that standard rate because the
+    # gemini-3.6-flash entry above already is, and the three Flash models share an
+    # identical price list — one basis keeps $/run comparable between them. Switch
+    # all three together or not at all.
+    "gemini-3.7-flash": (1.50, 7.50),
+    "gemini-3.8-flash": (1.50, 7.50),
     "gemini-3.5-flash": (1.50, 9.00),
     "gemini-3.5-flash-lite": (0.30, 2.50),
     "gemini-3.1-pro-preview": (2.00, 12.00),  # <=200K-token prompts

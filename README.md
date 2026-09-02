@@ -41,6 +41,15 @@ measure 3.6 above 3.5 by +0.031, **not** significant), so both sources support
 the same weaker statement: 3.6-flash brings no measurable intelligence gain over
 3.5-flash — which is also Artificial Analysis' finding.
 
+**That agreement no longer holds at the top** (campaign `gen38`, below):
+`gemini-3.8-flash` scores 0.775 against `3.1-pro`'s 0.659 — a Flash above the
+Pro of its own era, which none of the third-party orderings quoted here
+predicts. Two things stop it being a clean refutation: the two numbers come from
+campaigns with different reasoning parameters (`gen38` records
+`thinking_level=HIGH`, `study` predates the field and sent a legacy budget), and
+no 3.1-pro run exists at a *recorded* HIGH. Treat the cross-generation ordering
+as open until one does.
+
 **It does not predict** agentic or tool-use ability, coding, retrieval/RAG,
 knowledge, long-context recall, or latency-sensitive UX. Concretely: our study
 puts 3.1-pro first, while AA's agentic-weighted composite index puts it third
@@ -57,6 +66,57 @@ different questions.
 still gets most puzzles *not exactly right*. If your task has no use for a
 partially correct answer, look at `identical` (exact solves) instead — the gap
 between the two columns is large and is the honest picture.
+
+### No tools — and no harness either
+
+Those are two different exclusions and this benchmark applies both. Beyond the
+code-interpreter argument above, the runs carry no scaffolding of any kind: one
+API call, one sample, no majority vote, no best-of-N, no self-critique loop, no
+retry on a malformed answer, no prompt decomposition. Every number in this repo
+is therefore a property of **a single model call**, not of a system built around
+one.
+
+That distinction bites harder here than in most benchmarks, because **an answer
+can be checked without the ground truth**. Uniqueness is SAT-proven, so a tree
+satisfying every clue *is* the reference tree — and clue satisfaction is
+mechanical (`indep_check.py`: no solver, no truth file). A harness can thus
+verify its own candidate and resample when it fails. The 3 samples per instance
+in campaigns `study`, `gen25` and `gen38` are exactly a best-of-3 draw, so that
+harness can be simulated on the stored runs at no extra cost:
+
+| Model | 1 sample, exact | best-of-3 + clue rejection | expected if independent |
+|---|---|---|---|
+| gemini-3.8-flash | 20/60 = 0.333 | **12/20 = 0.600** | 0.704 |
+| gemini-3.1-pro-preview | 10/60 = 0.167 | **8/20 = 0.400** | 0.421 |
+| gemini-3.7-flash | 7/60 = 0.117 | 6/20 = 0.300 | 0.311 |
+| gemini-3.6-flash | 2/60 = 0.033 | 2/20 = 0.100 | 0.097 |
+| gemini-3.5-flash | 2/60 = 0.033 | 2/20 = 0.100 | 0.097 |
+| flash-lite, 2.5-flash, 2.5-pro | 0/60 = 0.000 | 0/20 = 0.000 | 0.000 |
+
+Three readings. First, **the headline numbers are a floor, not a ceiling**:
+3.8-flash solves 60 % of the puzzles outright, and 3.1-pro 40 %, for up to 3×
+the token bill (less in practice — a verified first sample stops the loop),
+against apparent single-sample rates of 33 % and 17 %. Second, the weaker models
+land where independent resampling predicts (0.400 vs 0.421 expected; 0.300 vs
+0.311), but **3.8-flash falls clearly short of it** (0.600 against 0.704), which
+is what you see when a model's failures are concentrated on instances it cannot
+do at all rather than spread as bad luck — resampling cannot rescue those. On
+n=20 all of this is suggestive, not established. Third, **rejection sampling
+amplifies a capability, it cannot create one**: three of the eight models never
+produced a single clue-satisfying tree in 60 attempts, and best-of-3 leaves them
+at exactly zero.
+
+The selection rule is honest — it reads the clues only, never `truth` — and the
+verification it leans on is exact: across the 475 scored runs of those three
+campaigns, 41 are clue-valid and **all 41 are identical to the reference** (zero
+`BENCH BUG`). That is the uniqueness proof holding up against real model output,
+not just against the solver that produced it.
+
+**Not measured, and deliberately out of scope:** ranking *invalid* answers by
+how many clues they violate (which could lift `edge_accuracy` as well, not only
+exact solves), and any multi-turn self-critique. Both are tool-free harnesses.
+If you report a harnessed score, say so — it is not comparable with the tables
+below.
 
 ## Current results (2026-07-27)
 
@@ -133,6 +193,49 @@ reasoning tokens of any model (47,657) for the second worst score, while
 is a comparison **between different models**, so it is fully confounded by model
 quality and says nothing about what a given model gains from thinking longer —
 see the open question on thinking length under Method notes.
+
+### The Flash generation that followed (campaign `gen38`, 2026-09-02)
+
+`gemini-3.7-flash` and `gemini-3.8-flash`, standard campaign (20 shared
+instances × 3 runs, effort `high` → `thinking_level=HIGH`, 120 runs). The
+baseline row is the `HIGH` cell of `sweep36` — the only 3.6-flash batch run at
+that same recorded `thinking_level`, so the reasoning setting is held fixed
+across all three rows. The `study` campaign is deliberately *not* the baseline
+here: it predates `thinking_param` and sent the legacy budget.
+
+| Model | edge_acc (mean ± sd) | solved exactly | delivered | reasoning tokens/run | $/run |
+|---|---|---|---|---|---|
+| gemini-3.6-flash (`sweep36` HIGH) | 0.572 ± 0.110 | 2/60 | 60/60 | 37,477 | $0.285 |
+| gemini-3.7-flash | 0.643 ± 0.159 | 7/60 | 60/60 | 40,306 | $0.307 |
+| **gemini-3.8-flash** | **0.775 ± 0.160** | **20/60** | 59/60 | 56,506 | $0.429 |
+
+Paired per instance (n=20, df=19; |t|>2.093 significant at 95%): 3.7 − 3.6
+**+0.071** (t=2.68, wins 16/20); 3.8 − 3.6 **+0.203** (t=6.60, 19/20);
+3.8 − 3.7 **+0.132** (t=3.79, 15/20) — all three significant.
+
+**3.8-flash is the first model here past 0.75, and it gets there as a Flash.**
+It also doubles the exact-solve count of the best previous model (20/60 against
+3.1-pro's 10/60) — the first real movement in the `identical` column, which is
+the metric this README asks you to read when partial credit is no use to you.
+
+**The cost per point of score differs sharply between the two.** 3.7 buys +0.071
+for +$0.022/run — **$0.31 per point**, cheaper than any lever `sweep36` measured
+on 3.6 (MINIMAL→LOW cost $0.52 per point, MEDIUM→HIGH $0.83). 3.8 buys its
+further +0.132 for +$0.122/run, i.e. **$0.92 per point**. The
+diminishing-returns shape found on the thinking axis reappears on the
+generation axis.
+
+**Read 3.8's delivery rate.** Its single unscored run out of 60 is a truncation,
+not a reasoning failure: `MAX_TOKENS` at 63,996 of the 64,000 budget — 61,438
+thinking tokens against 2,558 of answer. This model spends its whole budget by
+default and its own ceiling (65,536) sits only 1,536 tokens further out, so
+raising the cap would not have saved that run. Expect occasional truncation on
+3.8 and report it rather than dropping it.
+
+Prices: 3.7 and 3.8 are entered in `PRICING` at their **standard** rate
+($1.50/$7.50 per Mtok), the same basis as the 3.6-flash entry above. Both list
+at a promotional half price through 2026-12-31, so the actual bill for this
+campaign was about half the $44.13 the `$/run` column implies.
 
 Full details: [`cards/`](cards/) (per-model cards + paired comparison) and the
 interactive report `cards/study_report.html`.
@@ -214,6 +317,9 @@ Never pool runs across periods without checking these.
 
 - **Condition**: pure model via API, single turn, no tools. With tools the
   task collapses into "write a SAT solver" — a different (and easier) skill.
+  No harness either: one sample, no best-of-N, no self-critique, no retry —
+  see [No tools — and no harness either](#no-tools--and-no-harness-either)
+  for what a tool-free harness would be worth here (measured: a lot).
 - **Effort** is expressed on the Anthropic scale (low…max) and mapped per
   provider (`providers.py`); mappings are approximate by nature. Runs record the
   parameter actually sent in `thinking_param` — but **only since the field was

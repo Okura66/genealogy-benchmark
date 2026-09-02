@@ -1,6 +1,6 @@
 # Model comparison — mean edge_accuracy per instance
 
-Generated 2026-07-27 19:29 UTC. One section per campaign (tag) — campaigns are **not** pooled, because they can differ in reasoning configuration and instance coverage. Per-model detail in `cards/<model>.md`.
+Generated 2026-09-02 18:27 UTC. One section per campaign (tag) — campaigns are **not** pooled, because they can differ in reasoning configuration and instance coverage. Per-model detail in `cards/<model>.md`.
 
 ## Campaign `baseline`
 
@@ -51,6 +51,45 @@ Generated 2026-07-27 19:29 UTC. One section per campaign (tag) — campaigns are
 | **mean of the cells above (± sd across instances)** | 0.292 ± 0.073 | 0.445 ± 0.082 |
 | *for reference: mean ± sd over all scored runs* | 0.292 ± 0.118 | 0.444 ± 0.130 |
 
+## Campaign `gen38`
+
+2 model(s), 20 instance(s). Reasoning parameter: `{"thinking_level": "HIGH"}`.
+
+| instance | gemini-3.7-flash | gemini-3.8-flash |
+|---|---|---|
+| gen4b3_s1002 | 0.583 (n=3) | 0.729 (n=3) |
+| gen4b3_s1006 | 0.627 (n=3) | 0.598 (n=3) |
+| gen4b3_s1015 | 0.750 (n=3) | 0.875 (n=3) |
+| gen4b3_s1027 | 0.666 (n=3) | 0.698 (n=3) |
+| gen4b3_s1031 | 0.637 (n=3) | 0.892 (n=3) |
+| gen4b3_s1039 | 0.510 (n=3) | 0.490 (n=3) |
+| gen4b3_s1040 | 0.814 (n=3) | 0.961 (n=3) |
+| gen4b3_s1104 | 0.647 (n=3) | 1.000 (n=3) |
+| gen4b3_s1106 | 0.625 (n=3) | 0.615 (n=3) |
+| gen4b3_s1112 | 0.636 (n=3) | 0.917 (n=3) |
+| gen4b3_s1114 | 0.708 (n=3) | 0.833 (n=3) |
+| gen4b3_s1138 | 0.622 (n=3) | 0.817 (n=2) |
+| gen4b3_s1142 | 0.302 (n=3) | 0.531 (n=3) |
+| gen4b3_s1144 | 0.422 (n=3) | 0.833 (n=3) |
+| gen4b3_s1146 | 0.533 (n=3) | 0.656 (n=3) |
+| gen4b3_s1149 | 0.467 (n=3) | 0.656 (n=3) |
+| gen4b3_s1165 | 0.959 (n=3) | 1.000 (n=3) |
+| gen4b3_s1166 | 0.598 (n=3) | 0.892 (n=3) |
+| gen4b3_s1169 | 0.804 (n=3) | 0.559 (n=3) |
+| gen4b3_s1206 | 0.958 (n=3) | 0.948 (n=3) |
+| **mean of the cells above (± sd across instances)** | 0.643 ± 0.163 | 0.775 ± 0.164 |
+| *for reference: mean ± sd over all scored runs* | 0.643 ± 0.202 | 0.774 ± 0.215 |
+
+## Campaign `probe38`
+
+1 model(s), 1 instance(s). Reasoning parameter: `{"thinking_level": "HIGH"}`.
+
+| instance | gemini-3.8-flash |
+|---|---|
+| xl_reference | 0.559 (n=1) |
+| **mean of the cells above (± sd across instances)** | 0.559 |
+| *for reference: mean ± sd over all scored runs* | 0.559 |
+
 ## Campaign `smoke`
 
 1 model(s), 1 instance(s). Reasoning parameter not recorded.
@@ -70,6 +109,26 @@ Generated 2026-07-27 19:29 UTC. One section per campaign (tag) — campaigns are
 | gen4b3_s1002 | 0.188 (n=2) |
 | **mean of the cells above (± sd across instances)** | 0.188 |
 | *for reference: mean ± sd over all scored runs* | 0.188 ± 0.045 |
+
+## Campaign `smoke37`
+
+1 model(s), 1 instance(s). Reasoning parameter: `{"thinking_level": "LOW"}`.
+
+| instance | gemini-3.7-flash |
+|---|---|
+| xl_reference | 0.559 (n=1) |
+| **mean of the cells above (± sd across instances)** | 0.559 |
+| *for reference: mean ± sd over all scored runs* | 0.559 |
+
+## Campaign `smoke38`
+
+1 model(s), 1 instance(s). Reasoning parameter: `{"thinking_level": "LOW"}`.
+
+| instance | gemini-3.8-flash |
+|---|---|
+| xl_reference | 0.265 (n=1) |
+| **mean of the cells above (± sd across instances)** | 0.265 |
+| *for reference: mean ± sd over all scored runs* | 0.265 |
 
 ## Campaign `study`
 

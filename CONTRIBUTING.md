@@ -59,7 +59,8 @@ scores and cards are derived artifacts that CI can recompute and verify.
 Cards and the comparison are **broken out per campaign and never pooled**,
 because campaigns can differ in reasoning configuration and instance coverage.
 Current tags in `runs/`: `study` (240), `sweep36` (240), `gen25` (120),
-`baseline` (20), `effortcheck` (6), `smoke25` (2), `sweepsmoke` (2), `smoke` (1).
+`gen38` (120), `baseline` (20), `effortcheck` (6), `smoke25` (2),
+`sweepsmoke` (2), `smoke` (1), `smoke37` (1), `smoke38` (1), `probe38` (1).
 Reuse `study` only for a genuine standard-campaign run (20 shared instances × 3,
 effort `high`); anything else gets a new tag. Note that the four original `study`
 models predate the `thinking_param` field — see *Method notes* in the README for
